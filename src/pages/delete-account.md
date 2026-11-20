@@ -11,7 +11,7 @@ app or by email. You don't need to reinstall the app to ask us.
 ## Option 1: from the app
 
 1. Open **Owloud** and sign in.
-2. Go to the **Profile** tab.
+2. Go to the **Profile** tab and tap the gear (**Settings**).
 3. Tap **Delete account** and confirm.
 
 Your account is deleted right away.
@@ -33,9 +33,9 @@ and never later than 30 days.
 - **Your account:** email address, name, sign-in method (email and password,
   Google or Apple) and account ID. If you signed in with Apple, we also ask
   Apple to revoke Owloud's access to your Apple ID.
-- **Your learning data:** saved words, collections, progress, streak, quiz
-  scores and downloaded chapters. This data is stored on your phone, not on
-  our servers. Deleting your account from the app clears it from that phone,
+- **Your learning data:** saved words, collections, progress (including the
+  learning path), streak and quiz scores. This data is stored on your phone,
+  not on our servers. Deleting your account from the app clears it from that phone,
   and uninstalling the app removes it too. If you ask us by email, uninstall
   the app to remove it.
 
@@ -47,7 +47,8 @@ and never later than 30 days.
 - **Purchase records.** Subscriptions are processed by Apple or Google Play
   through our payment provider, RevenueCat. They keep the billing records
   that tax and accounting laws require, linked to an anonymous ID, not to your
-  email.
+  email. The purchase notices we receive on Telegram (plan, price and country)
+  carry that same ID.
 - **Usage statistics and crash reports** (PostHog and Sentry) are not linked to
   your email or name, and are deleted according to those providers' retention
   policies.
@@ -74,7 +75,7 @@ por correo. No necesitas volver a instalar la app para pedírnoslo.
 ## Opción 1: desde la app
 
 1. Abre **Owloud** e inicia sesión.
-2. Ve a la pestaña **Perfil**.
+2. Ve a la pestaña **Perfil** y toca el engrane (**Ajustes**).
 3. Toca **Eliminar cuenta** y confirma.
 
 Tu cuenta se elimina en ese momento.
@@ -96,9 +97,9 @@ dos días hábiles y nunca después de 30 días.
   contraseña, Google o Apple) e identificador de la cuenta. Si entraste con
   Apple, también le pedimos a Apple que retire el acceso de Owloud a tu
   Apple ID.
-- **Tus datos de aprendizaje:** palabras guardadas, colecciones, progreso,
-  racha, resultados de quizzes y capítulos descargados. Estos datos están en tu
-  teléfono, no en nuestros servidores. Al eliminar tu cuenta desde la app se
+- **Tus datos de aprendizaje:** palabras guardadas, colecciones, progreso
+  (incluida la ruta de aprendizaje), racha y resultados de quizzes. Estos datos
+  están en tu teléfono, no en nuestros servidores. Al eliminar tu cuenta desde la app se
   borran de ese teléfono, y desinstalar la app también los borra. Si nos lo
   pides por correo, desinstala la app para borrarlos.
 
@@ -110,7 +111,8 @@ dos días hábiles y nunca después de 30 días.
 - **Registros de compra.** Las suscripciones las procesan Apple o Google Play a
   través de nuestro proveedor de pagos, RevenueCat. Ellos guardan los
   registros de cobro que exigen las leyes fiscales y contables, ligados a un
-  identificador anónimo, no a tu correo.
+  identificador anónimo, no a tu correo. Los avisos de compra que recibimos en
+  Telegram (plan, precio y país) llevan ese mismo identificador.
 - **Estadísticas de uso y reportes de errores** (PostHog y Sentry) no están
   ligados a tu correo ni a tu nombre, y se borran según las políticas de
   conservación de esos proveedores.

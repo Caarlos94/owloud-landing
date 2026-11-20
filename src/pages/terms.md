@@ -5,7 +5,7 @@ title: Terms of Service
 
 # Terms of Service for Owloud
 
-**Last updated: October 27, 2026**
+**Last updated: November 20, 2026**
 
 These Terms of Service ("Terms") are an agreement between you and
 **Carlos Islas** ("we", "us", or "our") for your use of the
@@ -16,15 +16,17 @@ App, you agree to these Terms. If you do not agree, do not use the App.
 
 ## 1. The Service
 
-Owloud is an English-learning app. You can listen to audiobooks and short
-stories with synchronized ("karaoke-style") text, tap any word to see its
-definition or Spanish translation, save words to a personal vocabulary, and
-practice with spaced-repetition flashcards.
+Owloud is an English-learning app. You can follow a learning path of short
+stories and grammar lessons, listen to audiobooks and short stories with
+synchronized ("karaoke-style") text, tap any word to see its translation into
+your language, save words to a personal vocabulary, and practice with
+spaced-repetition flashcards.
 
-Chapters and short stories also come with a **quiz** built from what you
-listened to — word matching, multiple-choice comprehension, listening
-exercises, typed translation, word-bank and sentence-reorder exercises — and the
-App records your best score for each one. You can also organize words into your
+The learning path's lessons come with practice built from each story,
+including reading its sentences aloud. Short stories come with a **quiz** built
+from what you listened to — word matching, multiple-choice comprehension,
+listening exercises, typed translation, word-bank and sentence-reorder
+exercises — and the App records your best score for each one. You can also organize words into your
 own collections, track your progress, statistics, and daily streak, and get
 optional reminders.
 
@@ -81,11 +83,12 @@ The App offers an optional subscription, **Owloud Pro**, which includes:
 
 - Every chapter of every book, including books marked as Pro, and every short
   story.
+- The whole learning path with no daily limit, including reading aloud.
 - Unlimited saved words.
-- Chapter downloads for offline listening.
-- Extra flashcard features, such as adjustable audio speed and personal notes.
+- Extra flashcard features, such as the natural voice for every example
+  sentence, adjustable audio speed, and personal notes.
 
-The available plans (for example monthly, 6-month, and yearly) and their prices
+The available plans (for example monthly and yearly) and their prices
 are shown in the App before you confirm a purchase. The App may also offer a
 plan at a reduced price for a limited time; unless the App says otherwise, that
 price also applies when the plan renews.
@@ -107,9 +110,8 @@ price also applies when the plan renews.
   Google, not us, control these settings. Canceling keeps Owloud Pro active
   until the end of the period you already paid for. Deleting your Owloud
   account does not cancel your subscription.
-- **When Owloud Pro ends.** The App returns to the free plan, and chapters you
-  downloaded for offline use are removed from your device. Your saved words and
-  progress are kept.
+- **When Owloud Pro ends.** The App returns to the free plan. Your saved words
+  and progress are kept.
 - **Restoring purchases.** You can restore an active subscription on a new device
   or after reinstalling, using the "Restore" option in the App.
 - **Refunds.** On iPhone, purchases are handled by Apple and are subject to
@@ -126,13 +128,16 @@ Without Owloud Pro, you can use:
 - **Chapter 1** of the books you pick or are given during onboarding (or of a
   default selection of books).
 - **Every chapter** of the books the App marks as free, such as some Classic
-  Adaptations.
+  Adaptations, and of the day's **free book** until midnight.
 - A weekly selection of **free short stories**.
-- Up to **50** words of your own in your vocabulary. Words added from the
-  App's built-in word lists do not count toward this limit.
+- Up to **2** chapters a day of the **learning path** (stories or grammar
+  lessons). Reading aloud is included in your first story lesson so you can
+  try it.
+- Up to **50** words of your own in your vocabulary. Words that the App's
+  lessons add for you do not count toward this limit.
 - Word lookups and **sentence translations**, with no daily limit.
-- Flashcards, quizzes for the content available to you, progress statistics,
-  and streaks.
+- Flashcards, with the natural voice for up to **3** example sentences a day;
+  quizzes for the content available to you; progress statistics; and streaks.
 
 The current free allowances are shown in the App. We may change which content
 is free and the size of these allowances as we develop the App.
@@ -163,7 +168,7 @@ your saved words or notes.
 
 The App, its design, the owl mascot, logos, software, synchronized text timing,
 translations, curated example sentences, quizzes, practice exercises, short
-stories written for the App, and other original content (except your own saved
+stories and lessons written for the App, and other original content (except your own saved
 content) are owned by us or our licensors and are protected by copyright and
 other laws. Nothing in these Terms gives you any ownership of them.
 
@@ -178,10 +183,10 @@ public-domain works.
 
 The App uses third-party services, including Supabase (backend and login),
 Resend (account emails), Cloudflare (content delivery), Expo (app updates),
-Apple and Google (optional sign-in), the Apple App Store, Google Play, and
-RevenueCat (subscription billing and management), PostHog (usage analytics),
-Sentry (crash reporting), Meta (measuring our ads), Tatoeba (example
-sentences), and DeepL (translations). Your
+Apple and Google (optional sign-in, and speech recognition when you read
+aloud), the Apple App Store, Google Play, and RevenueCat (subscription billing
+and management), PostHog (usage analytics), Sentry (crash reporting), Meta
+(measuring our ads), and DeepL (translations). Your
 use of those features may also be subject to the third party's terms. We are
 not responsible for third-party services.
 
@@ -214,7 +219,7 @@ apply to you.
 ## 12. Termination
 
 You may stop using the App at any time, and you can delete your account from
-**Profile → Delete account** or by email (see
+**Profile → Settings → Delete account** or by email (see
 [Delete your account](/delete-account)). We may suspend or terminate your access if you
 breach these Terms or use the App in a way that could harm us, other users, or
 third parties. Sections that by their nature should survive termination (such as
