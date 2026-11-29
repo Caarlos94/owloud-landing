@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Privacy Policy for Owloud
 
-**Last updated: November 20, 2026**
+**Last updated: November 29, 2026**
 
 This Privacy Policy explains how **Carlos Islas** ("we", "us",
 or "our") collects, uses, and protects your information when you use the
@@ -39,11 +39,12 @@ do not use the App.
 - **Onboarding answers.** During onboarding you may give us your **name**, your
   **native language** (which also sets the App's language and the language of
   translations), your **English level**, the **story you pick** to start with,
-  which of its words you already know, **how you heard about Owloud**, your
-  **daily listening goal**, and whether you want a daily reminder. These
-  answers are stored on your device. Some of them (your native language, your
-  English level, the story you pick, how you heard about Owloud, and whether
-  you turned on reminders) are also sent to our usage analytics (see below).
+  which of its words you already know, **how you heard about Owloud**, **why
+  you want to learn English**, your **daily listening goal**, and whether you
+  want a daily reminder. These answers are stored on your device. Some of them
+  (your native language, your English level, the story you pick, how you heard
+  about Owloud, why you want to learn English, and whether you turned on
+  reminders) are also sent to our usage analytics (see below).
 
 ### b) Information created as you use the App
 
@@ -75,9 +76,14 @@ do not use the App.
 ### c) Information collected automatically
 
 - **Word lookups.** When you tap a word, its translation, pronunciation, part
-  of speech, example sentences, and (when available) a pronunciation audio
-  clip are served from our own backend, which was built in bulk from public
-  dictionary data — no word is sent live to a third-party dictionary service.
+  of speech, and example sentences are served from our own backend, which was
+  built in bulk from public dictionary data — no word is sent live to a
+  third-party dictionary service.
+  When a word has a recorded pronunciation, the App plays it from
+  **Wikimedia Commons**, the public media library where those recordings are
+  kept. Like any web server, Wikimedia receives your IP address and standard
+  request information (such as your operating system) when the recording
+  loads, never your name or account details.
   When you request a translation into your language that isn't already in our
   backend — of a word, or of a sentence from the book or story you are reading
   — that text is sent to our translation service, which uses **DeepL** and
@@ -118,7 +124,12 @@ do not use the App.
   (App Store, on iPhone) or **Google** (Google Play, on Android) and managed
   through **RevenueCat**, which receives your purchase receipt and
   subscription status, linked to your account ID when you are signed in. We
-  never see your payment card details.
+  never see your payment card details. RevenueCat also sends these
+  subscription events (a free trial starting, a payment, a renewal, or a
+  cancellation, with the plan and its price) to our usage analytics
+  (PostHog). To link them to your usage events, the App gives RevenueCat the
+  random identifier our analytics uses (your account ID when you are signed
+  in).
 - **Ad measurement (Meta).** We advertise Owloud on Facebook and Instagram;
   the App itself shows no ads. To learn which of our ads work, **Meta** is
   told about a few moments: when the App is installed and opened (reported by
@@ -213,11 +224,12 @@ that governs how it handles data:
 | **Expo (EAS Update)**                          | Delivering App updates                                | Your IP address, App version, device platform, random installation ID                                                                                      |
 | **Apple (Sign in with Apple)**                 | Optional login on iPhone                              | Your name and email (or a private relay email)                                                                                                             |
 | **Google (Google Sign-In)**                    | Optional login                                        | Your name and email                                                                                                                                        |
-| **Apple App Store / Google Play / RevenueCat** | Subscription billing and management                   | Purchase receipt and subscription status (no card details), your account ID, device identifiers for ad measurement                                         |
+| **Apple App Store / Google Play / RevenueCat** | Subscription billing and management                   | Purchase receipt and subscription status (no card details), your account ID, our analytics' random ID, device identifiers for ad measurement               |
 | **Meta** (Facebook SDK)                        | Measuring our ads on Facebook and Instagram           | Installs, App opens, sign-ups, onboarding completion, trials and purchases; device and App information, IP address, advertising identifier (see Section 1) |
-| **PostHog**                                    | Usage analytics                                       | Usage events, device and App information, approximate location from your IP                                                                                |
+| **PostHog**                                    | Usage analytics                                       | Usage events, subscription events from RevenueCat, device and App information, approximate location from your IP                                           |
 | **Sentry**                                     | Crash, error, and performance reporting               | Crash traces, performance data, device model, OS and App version                                                                                           |
 | **DeepL** (via our translation service)        | Word and sentence translations                        | The word or sentence you ask to translate                                                                                                                  |
+| **Wikimedia Commons**                          | Recorded pronunciations of words                      | Your IP address and standard request data when a recording loads                                                                                           |
 | **Apple / Google** (speech recognition)        | Turning what you read aloud into text                 | The sound of your voice while you read a sentence aloud, when your phone does not process it on the device                                                 |
 | **Telegram**                                   | Notifying us of subscriptions, trials, and cancellations | The kind of event, the plan and its price, your country, and the ID linked to your purchases                                                            |
 

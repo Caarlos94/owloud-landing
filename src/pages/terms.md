@@ -5,7 +5,7 @@ title: Terms of Service
 
 # Terms of Service for Owloud
 
-**Last updated: November 20, 2026**
+**Last updated: November 29, 2026**
 
 These Terms of Service ("Terms") are an agreement between you and
 **Carlos Islas** ("we", "us", or "our") for your use of the
@@ -186,7 +186,8 @@ Resend (account emails), Cloudflare (content delivery), Expo (app updates),
 Apple and Google (optional sign-in, and speech recognition when you read
 aloud), the Apple App Store, Google Play, and RevenueCat (subscription billing
 and management), PostHog (usage analytics), Sentry (crash reporting), Meta
-(measuring our ads), and DeepL (translations). Your
+(measuring our ads), DeepL (translations), and Wikimedia Commons (recorded
+pronunciations of words). Your
 use of those features may also be subject to the third party's terms. We are
 not responsible for third-party services.
 
