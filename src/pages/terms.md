@@ -5,7 +5,7 @@ title: Terms of Service
 
 # Terms of Service for Owloud
 
-**Last updated: November 29, 2026**
+**Last updated: December 21, 2026**
 
 These Terms of Service ("Terms") are an agreement between you and
 **Carlos Islas** ("we", "us", or "our") for your use of the
@@ -24,9 +24,9 @@ spaced-repetition flashcards.
 
 The learning path's lessons come with practice built from each story,
 including reading its sentences aloud. Short stories come with a **quiz** built
-from what you listened to — word matching, multiple-choice comprehension,
-listening exercises, typed translation, word-bank and sentence-reorder
-exercises — and the App records your best score for each one. You can also organize words into your
+from what you listened to — word matching, multiple-choice comprehension and
+fill-in-the-blank questions, and building sentences from word tiles, some of
+them from audio you hear — and the App records your best score for each one. You can also organize words into your
 own collections, track your progress, statistics, and daily streak, and get
 optional reminders.
 
@@ -50,9 +50,12 @@ these Terms on your behalf.
   account, you can create one with your **email and password** (confirmed with
   a code we send to your email), or by using **Sign in with Apple** (on
   iPhone) or **Google Sign-In**.
-- **An account does not back up your progress.** Your saved words, flashcards,
-  and progress are stored on your device (see Section 7), so signing in on
-  another device or after reinstalling does not bring them back.
+- **An account keeps a copy of your progress.** Your saved words, flashcards,
+  and progress are stored on your device. While you are signed in, the App
+  also keeps a copy of them with your account (see Section 7 and our
+  [Privacy Policy](/privacy)), so they can come back when you sign in on
+  another device or after reinstalling. We do not guarantee that this copy is
+  always complete or up to date.
 - You are responsible for keeping your login credentials secure and for all
   activity that happens under your account.
 - You agree to provide accurate information and to keep it up to date.
@@ -81,17 +84,17 @@ You agree **not** to:
 
 The App offers an optional subscription, **Owloud Pro**, which includes:
 
-- Every chapter of every book, including books marked as Pro, and every short
-  story.
-- The whole learning path with no daily limit, including reading aloud.
-- Unlimited saved words.
+- Every chapter of every book and every short story.
+- The whole learning path with no daily limit and in any order, including
+  levels marked as passed and reading aloud.
+- Unlimited saved words and sentence translations.
 - Extra flashcard features, such as the natural voice for every example
-  sentence, adjustable audio speed, and personal notes.
+  sentence, slow audio, personal notes, and the "English only" mode.
 
-The available plans (for example monthly and yearly) and their prices
-are shown in the App before you confirm a purchase. The App may also offer a
-plan at a reduced price for a limited time; unless the App says otherwise, that
-price also applies when the plan renews.
+The available plans (for example monthly, six-month, and yearly) and their
+prices are shown in the App before you confirm a purchase. The App may also
+offer a plan at a reduced price; unless the App says otherwise, that price also
+applies when the plan renews.
 
 - **Payment.** Subscriptions are sold through the Apple App Store (on iPhone)
   or Google Play (on Android) and billed to your Apple ID or Google account.
@@ -113,7 +116,8 @@ price also applies when the plan renews.
 - **When Owloud Pro ends.** The App returns to the free plan. Your saved words
   and progress are kept.
 - **Restoring purchases.** You can restore an active subscription on a new device
-  or after reinstalling, using the "Restore" option in the App.
+  or after reinstalling, using the "Restore" option on the App's subscription
+  screens or "Restore purchases" in Settings.
 - **Refunds.** On iPhone, purchases are handled by Apple and are subject to
   Apple's refund policy; we cannot issue refunds directly. On Android,
   purchases are subject to Google Play's refund policies: you can request a
@@ -125,28 +129,31 @@ price also applies when the plan renews.
 
 Without Owloud Pro, you can use:
 
-- **Chapter 1** of the books you pick or are given during onboarding (or of a
-  default selection of books).
-- **Every chapter** of the books the App marks as free, such as some Classic
-  Adaptations, and of the day's **free book** until midnight.
+- **Chapter 1** of every book in the Library (its first part, when the
+  chapter is split into parts).
 - A weekly selection of **free short stories**.
 - Up to **2** chapters a day of the **learning path** (stories or grammar
-  lessons). Reading aloud is included in your first story lesson so you can
-  try it.
-- Up to **50** words of your own in your vocabulary. Words that the App's
-  lessons add for you do not count toward this limit.
-- Word lookups and **sentence translations**, with no daily limit.
-- Flashcards, with the natural voice for up to **3** example sentences a day;
-  quizzes for the content available to you; progress statistics; and streaks.
+  lessons), in order. Levels marked as passed because of the level you start
+  at are part of Owloud Pro. Reading aloud is included in your first story
+  lesson so you can try it.
+- Up to **50** words of your own in your vocabulary. Words you add yourself
+  count toward this limit; words that the App's lessons and onboarding add for
+  you do not.
+- Word lookups with no daily limit, and up to **5** sentence translations a
+  day.
+- Flashcards in the Simple and Advanced modes, with the natural voice for up
+  to **3** example sentences a day; quizzes for the content available to you;
+  progress statistics; streaks and the widget; your own collections; and
+  reminders.
 
 The current free allowances are shown in the App. We may change which content
 is free and the size of these allowances as we develop the App.
 
 **Feathers.** Earlier versions of the App used "Feathers," a virtual item that
 unlocked chapters. Feathers have been discontinued: they can no longer be
-earned or spent, and they never had monetary value. Chapters you already
-unlocked with Feathers remain available to you, except chapters after the first
-one of books marked as Pro.
+earned or spent, and they never had monetary value. Short stories you already
+unlocked with Feathers remain available to you; chapters of books after the
+first one need Owloud Pro, even if you unlocked them with Feathers.
 
 ---
 
@@ -155,9 +162,11 @@ one of books marked as Pro.
 The App lets you save words, add personal notes to them, build your vocabulary
 and flashcard deck, and organize words into your own collections. This content,
 along with your practice answers, scores, and progress, is stored **on your
-device**. We do not back it up or sync it to our servers, so it is lost if you
-uninstall the App, and deleting your account also clears it from the device you
-delete it on. We cannot recover it for you.
+device**. If you are signed in, a copy is also kept with your account (see
+Section 3); if you are not, it is lost when you uninstall the App. Deleting
+your account removes that copy and also clears the content from the device you
+delete it on. We cannot recover content that was never copied to your account
+or that was deleted with it.
 
 You are responsible for the content you create. We do not claim ownership of
 your saved words or notes.
@@ -184,7 +193,7 @@ public-domain works.
 The App uses third-party services, including Supabase (backend and login),
 Resend (account emails), Cloudflare (content delivery), Expo (app updates),
 Apple and Google (optional sign-in, and speech recognition when you read
-aloud), the Apple App Store, Google Play, and RevenueCat (subscription billing
+aloud), Google (checking whether you are online), the Apple App Store, Google Play, and RevenueCat (subscription billing
 and management), PostHog (usage analytics), Sentry (crash reporting), Meta
 (measuring our ads), DeepL (translations), and Wikimedia Commons (recorded
 pronunciations of words). Your

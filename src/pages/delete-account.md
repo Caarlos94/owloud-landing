@@ -12,7 +12,8 @@ app or by email. You don't need to reinstall the app to ask us.
 
 1. Open **Owloud** and sign in.
 2. Go to the **Profile** tab and tap the gear (**Settings**).
-3. Tap **Delete account** and confirm.
+3. Tap **Delete account** and confirm. (The button shows only while you are
+   signed in.)
 
 Your account is deleted right away.
 
@@ -30,26 +31,34 @@ and never later than 30 days.
 
 ## What gets deleted
 
-- **Your account:** email address, name, sign-in method (email and password,
-  Google or Apple) and account ID. If you signed in with Apple, we also ask
-  Apple to revoke Owloud's access to your Apple ID.
-- **Your learning data:** saved words, collections, progress (including the
-  learning path), streak and quiz scores. This data is stored on your phone,
-  not on our servers. Deleting your account from the app clears it from that phone,
-  and uninstalling the app removes it too. If you ask us by email, uninstall
-  the app to remove it.
+- **Your account:** email address, sign-in method (email and password,
+  Google or Apple) and account ID, and the name and profile photo link that
+  Google shared if you signed in with Google. If you signed in with Apple, we
+  also ask Apple to revoke Owloud's access to your Apple ID: Apple asks you to
+  confirm once more, and if you cancel that step your account is still
+  deleted, and you can remove Owloud from your Apple ID's settings yourself.
+- **The copy of your progress on our servers:** while you were signed in, the
+  app kept a copy of your saved words, collections, progress (including the
+  learning path), streak, quiz scores and settings with your account. It is
+  deleted with your account.
+- **Your learning data on your phone:** deleting your account from the app
+  clears it from that phone (only a few settings stay, such as the app's
+  language and theme) and turns off your reminders. Uninstalling the app
+  removes it too. If you ask us by email, uninstall the app to remove it.
 
 ## What we keep
 
-- **Reports you sent us** (for example, a wrong translation or a problem in
-  the app) are kept so we can fix the issue, but your name and account are
-  removed from them.
+- **Reports and ratings you sent us** (for example, a wrong translation, a
+  problem in the app, or how you rated a book) are kept so we can fix the
+  issue, but your name and account are removed from them. If you typed an
+  email address in a report and want it removed, write to us.
 - **Purchase records.** Subscriptions are processed by Apple or Google Play
   through our payment provider, RevenueCat. They keep the billing records
-  that tax and accounting laws require, linked to an anonymous ID, not to your
-  email. The purchase notices we receive on Telegram (plan, price and country)
-  carry that same ID.
-- **Usage statistics and crash reports** (PostHog and Sentry) are not linked to
+  that tax and accounting laws require, linked to your account ID (or to a
+  random ID if you never signed in), not to your email. Once your account is
+  deleted, that ID no longer leads to you. The purchase notices we receive on
+  Telegram (plan, price and country) carry that same ID.
+- **Usage statistics and crash reports** (PostHog and Sentry) don't include
   your email or name, and are deleted according to those providers' retention
   policies.
 - **Ad measurement data** that Meta received (see the
@@ -76,7 +85,8 @@ por correo. No necesitas volver a instalar la app para pedírnoslo.
 
 1. Abre **Owloud** e inicia sesión.
 2. Ve a la pestaña **Perfil** y toca el engrane (**Ajustes**).
-3. Toca **Eliminar cuenta** y confirma.
+3. Toca **Eliminar cuenta** y confirma. (El botón solo aparece cuando has
+   iniciado sesión).
 
 Tu cuenta se elimina en ese momento.
 
@@ -93,29 +103,38 @@ dos días hábiles y nunca después de 30 días.
 
 ## Qué se elimina
 
-- **Tu cuenta:** correo, nombre, método de inicio de sesión (correo y
-  contraseña, Google o Apple) e identificador de la cuenta. Si entraste con
+- **Tu cuenta:** correo, método de inicio de sesión (correo y contraseña,
+  Google o Apple) e identificador de la cuenta, y el nombre y el enlace a tu
+  foto de perfil que compartió Google si entraste con Google. Si entraste con
   Apple, también le pedimos a Apple que retire el acceso de Owloud a tu
-  Apple ID.
-- **Tus datos de aprendizaje:** palabras guardadas, colecciones, progreso
-  (incluida la ruta de aprendizaje), racha y resultados de quizzes. Estos datos
-  están en tu teléfono, no en nuestros servidores. Al eliminar tu cuenta desde la app se
-  borran de ese teléfono, y desinstalar la app también los borra. Si nos lo
-  pides por correo, desinstala la app para borrarlos.
+  Apple ID: Apple te pide confirmarlo una vez más, y si cancelas ese paso tu
+  cuenta se elimina de todos modos y puedes quitar Owloud tú mismo desde los
+  ajustes de tu Apple ID.
+- **La copia de tu progreso en nuestros servidores:** mientras tenías la
+  sesión iniciada, la app guardaba con tu cuenta una copia de tus palabras
+  guardadas, colecciones, progreso (incluida la ruta de aprendizaje), racha,
+  resultados de quizzes y ajustes. Se elimina junto con tu cuenta.
+- **Tus datos de aprendizaje en tu teléfono:** al eliminar tu cuenta desde la
+  app se borran de ese teléfono (solo quedan algunos ajustes, como el idioma de
+  la app y el tema) y se apagan tus recordatorios. Desinstalar la app también
+  los borra. Si nos lo pides por correo, desinstala la app para borrarlos.
 
 ## Qué conservamos
 
-- **Los reportes que nos enviaste** (por ejemplo, una traducción equivocada o
-  un problema en la app) se conservan para poder corregirlo, pero sin tu
-  nombre ni tu cuenta.
+- **Los reportes y calificaciones que nos enviaste** (por ejemplo, una
+  traducción equivocada, un problema en la app o cómo calificaste un libro) se
+  conservan para poder corregirlo, pero sin tu nombre ni tu cuenta. Si
+  escribiste un correo en un reporte y quieres que lo quitemos, escríbenos.
 - **Registros de compra.** Las suscripciones las procesan Apple o Google Play a
   través de nuestro proveedor de pagos, RevenueCat. Ellos guardan los
-  registros de cobro que exigen las leyes fiscales y contables, ligados a un
-  identificador anónimo, no a tu correo. Los avisos de compra que recibimos en
-  Telegram (plan, precio y país) llevan ese mismo identificador.
-- **Estadísticas de uso y reportes de errores** (PostHog y Sentry) no están
-  ligados a tu correo ni a tu nombre, y se borran según las políticas de
-  conservación de esos proveedores.
+  registros de cobro que exigen las leyes fiscales y contables, ligados al
+  identificador de tu cuenta (o a uno al azar si nunca iniciaste sesión), no a
+  tu correo. Una vez eliminada tu cuenta, ese identificador ya no lleva a ti.
+  Los avisos de compra que recibimos en Telegram (plan, precio y país) llevan
+  ese mismo identificador.
+- **Estadísticas de uso y reportes de errores** (PostHog y Sentry) no incluyen
+  tu correo ni tu nombre, y se borran según las políticas de conservación de
+  esos proveedores.
 - **Los datos de medición de anuncios** que recibió Meta (ver la
   [Política de privacidad](/privacy)) no incluyen tu correo ni tu nombre, y
   Meta los conserva según sus propias políticas.
