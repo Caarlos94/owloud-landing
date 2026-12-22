@@ -18,6 +18,9 @@ import {
   type Lang,
 } from "../i18n/ui";
 import { blog } from "../i18n/blog";
+// The owl, resized at build time: the original is 1254 px and 1.1 MB
+import { Image, getImage } from "astro:assets";
+import mascot from "../assets/owloud-mascot.png";
 
 interface Props {
   lang?: Lang;
@@ -45,6 +48,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 // Link previews: the page's own picture (a blog post's), or the site's
 // 1200×630 card in the page's language (public/og-es.jpg, og-en.jpg)
 const ogImage = image ?? new URL(`/og-${lang}.jpg`, Astro.site);
+// The tab icon: 96 px, so it stays sharp on high-density screens
+const favicon = await getImage({ src: mascot, width: 96, height: 96, format: "png" });
 ---
 
 <!doctype html>
@@ -66,7 +71,7 @@ const ogImage = image ?? new URL(`/og-${lang}.jpg`, Astro.site);
         </>
       )
     }
-    <link rel="icon" type="image/png" href="/owloud-mascot.png" />
+    <link rel="icon" type="image/png" href={favicon.src} />
     <link
       rel="alternate"
       type="application/rss+xml"
@@ -114,7 +119,15 @@ const ogImage = image ?? new URL(`/og-${lang}.jpg`, Astro.site);
         <div class="flex items-center gap-10">
           <!-- Logo -->
           <a href={homePath[lang]} class="flex items-center gap-2">
-            <img src="/owloud-mascot.png" alt="" class="h-9 w-9" />
+            <Image
+              src={mascot}
+              alt=""
+              width={36}
+              height={36}
+              densities={[1, 2, 3]}
+              loading="eager"
+              class="h-9 w-9"
+            />
             <span class="text-[22px] font-extrabold tracking-tight text-green-dark"
               >Owloud</span
             >
@@ -250,7 +263,14 @@ const ogImage = image ?? new URL(`/og-${lang}.jpg`, Astro.site);
           class="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center"
         >
           <div class="flex items-center gap-2">
-            <img src="/owloud-mascot.png" alt="" class="h-8 w-8" />
+            <Image
+              src={mascot}
+              alt=""
+              width={32}
+              height={32}
+              densities={[1, 2, 3]}
+              class="h-8 w-8"
+            />
             <span class="font-extrabold text-green-dark">Owloud</span>
           </div>
           <nav class="flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">

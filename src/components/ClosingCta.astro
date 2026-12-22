@@ -5,6 +5,7 @@
 // its edges.
 import { Image } from "astro:assets";
 import StoreButtons from "./StoreButtons.astro";
+import mascot from "../assets/owloud-mascot.png";
 import { libraryItem } from "../data/library";
 import { home } from "../i18n/home";
 import type { Lang } from "../i18n/ui";
@@ -53,12 +54,12 @@ const fan = [
 
 <section class="px-4 pt-24 sm:px-6">
   <div class="relative mx-auto max-w-6xl">
-    <img
-      src="/owloud-mascot.png"
+    <Image
+      src={mascot}
       alt=""
-      width="1254"
-      height="1254"
-      loading="lazy"
+      width={128}
+      height={128}
+      densities={[1, 2]}
       class="absolute left-1/2 top-0 z-20 w-28 -translate-x-1/2 -translate-y-[60%] motion-safe:animate-[bob_5s_ease-in-out_infinite] md:w-32"
     />
     <div
