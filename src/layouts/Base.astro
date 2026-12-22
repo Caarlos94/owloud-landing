@@ -54,6 +54,8 @@ const ogImage = image ?? new URL("/owloud-curious.png", Astro.site);
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {/* Proves to Bing Webmaster Tools that we own owloud.app. Keep it: Bing re-checks it. */}
+    <meta name="msvalidate.01" content="3DE28B6BBB2B1CB7C1AECFE37B5A2F3D" />
     {
       alternates && (
         <>
