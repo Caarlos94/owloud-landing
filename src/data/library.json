@@ -6,12 +6,12 @@
     "author": "Lewis Carroll",
     "level": "A2",
     "chapters": 4,
-    "seconds": 1211,
-    "cover": "https://cdn.owloud.app/alice-a2/cover/cover.jpg",
+    "seconds": 1377,
+    "cover": "https://cdn.owloud.app/alice-a2/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/alice-wonderland/hero/hero.jpg",
     "summary": {
-      "es": "Cuando la curiosa Alicia sigue a un Conejo Blanco hasta su madriguera, entra en un mundo extraño donde nada obedece a las reglas de siempre. Entre personajes inolvidables, ingeniosos acertijos y divertidos disparates, cada paso la lleva a una nueva y sorprendente aventura.",
-      "en": "When curious Alice follows a White Rabbit down a rabbit hole, she enters a strange world where nothing follows ordinary rules. Filled with unforgettable characters, clever puzzles, and delightful nonsense, every step brings a new and surprising adventure."
+      "es": "¿Qué pasa cuando sigues a un conejo blanco y caes por su madriguera? Una historia disparatada sobre gatos que sonríen, reinas que gritan y un país donde nada sigue las reglas.",
+      "en": "What happens when you follow a white rabbit and fall down its hole? A wildly absurd story about grinning cats, shouting queens and a land where nothing follows the rules."
     },
     "freeFull": true,
     "order": 1
@@ -23,14 +23,14 @@
     "author": "Arthur Conan Doyle",
     "level": "A2",
     "chapters": 4,
-    "seconds": 1249,
-    "cover": "https://cdn.owloud.app/speckled-band-a2/cover/cover.jpg",
+    "seconds": 1437,
+    "cover": "https://cdn.owloud.app/speckled-band-a2/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/speckled-band-a2/hero/hero.jpg",
     "summary": {
-      "es": "Una mañana temprano, una joven asustada llega a Baker Street. Su hermana murió hace dos años hablando de una extraña \"banda moteada\", y ahora ella escucha el mismo silbido por la noche. Sherlock Holmes y el doctor Watson viajan a una vieja casa oscura para resolver el misterio antes de que sea demasiado tarde.",
-      "en": "Early one morning, a frightened young woman arrives at Baker Street. Her sister died two years ago, saying strange words about a \"speckled band\", and now she hears the same whistle in the night. Sherlock Holmes and Dr. Watson travel to a dark old house to solve the mystery before it is too late."
+      "es": "¿Qué es la «banda moteada» que una joven nombró antes de morir? Un misterio inquietante sobre un silbido en la noche, un cuarto cerrado y el ingenio de Sherlock Holmes.",
+      "en": "What is the “speckled band” a young woman named before she died? An unsettling mystery about a whistle in the night, a locked room and the brilliance of Sherlock Holmes."
     },
-    "freeFull": true,
+    "freeFull": false,
     "order": 2
   },
   {
@@ -40,12 +40,12 @@
     "author": "Bram Stoker",
     "level": "B1",
     "chapters": 10,
-    "seconds": 4541,
-    "cover": "https://cdn.owloud.app/dracula-b1/cover/cover.jpg",
+    "seconds": 4948,
+    "cover": "https://cdn.owloud.app/dracula-b1/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/dracula-b1/hero/hero.jpg",
     "summary": {
-      "es": "El joven abogado Jonathan Harker viaja a un castillo solitario en Transilvania para hacer negocios con el conde Drácula. Pronto descubre que es su prisionero y que el Conde es un vampiro que quiere ir a Inglaterra. Contada en diarios, es la historia de unos amigos que cazan al monstruo más famoso de todos los tiempos.",
-      "en": "Young lawyer Jonathan Harker travels to a lonely castle in Transylvania to do business with Count Dracula. Soon he discovers that he is a prisoner, and that the Count is a vampire who wants to come to England. Told through diaries, this is the story of a group of friends who hunt the most famous monster of all time."
+      "es": "¿Qué pasa cuando descubres que tu anfitrión no es humano? Una historia escalofriante sobre un castillo en Transilvania, un prisionero y un conde que nunca duerme de noche.",
+      "en": "What happens when you discover that your host isn't human? A chilling story about a castle in Transylvania, a prisoner and a count who never sleeps at night."
     },
     "freeFull": false,
     "order": 3
@@ -57,12 +57,12 @@
     "author": "James Matthew Barrie",
     "level": "A2",
     "chapters": 8,
-    "seconds": 2630,
-    "cover": "https://cdn.owloud.app/peter-pan-a2/cover/cover.jpg",
+    "seconds": 2946,
+    "cover": "https://cdn.owloud.app/peter-pan-a2/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/peter-pan/hero/hero.jpg",
     "summary": {
-      "es": "Peter Pan es un niño mágico que nunca crece. Un día lleva a Wendy, John y Michael al País de Nunca Jamás, donde piratas, sirenas, hadas y el temible Capitán Garfio convierten la infancia en una aventura inolvidable llena de maravillas y emoción.",
-      "en": "Peter Pan is a magical boy who never grows up. He whisks Wendy, John, and Michael away to Neverland, where pirates, mermaids, fairies, and the fearsome Captain Hook turn childhood into an unforgettable adventure full of wonder and excitement."
+      "es": "¿Y si pudieras volar a un lugar donde nadie crece nunca? Una aventura mágica sobre la infancia, los piratas y el temible Capitán Garfio.",
+      "en": "What if you could fly to a place where no one ever grows up? A magical adventure about childhood, pirates and the fearsome Captain Hook."
     },
     "freeFull": true,
     "order": 4
@@ -74,12 +74,12 @@
     "author": "Rudyard Kipling",
     "level": "A2",
     "chapters": 4,
-    "seconds": 1139,
-    "cover": "https://cdn.owloud.app/jungle-book-a2/cover/cover.jpg",
+    "seconds": 1273,
+    "cover": "https://cdn.owloud.app/jungle-book-a2/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/jungle-book/hero/hero.jpg",
     "summary": {
-      "es": "En la selva de la India, una familia de lobos encuentra a un bebé humano y lo llama Mowgli. Con el oso Baloo y la pantera Bagheera como maestros, crece como uno más de la Manada. Pero el tigre Shere Khan quiere al cachorro humano para él, y un día Mowgli tendrá que elegir entre la selva y el mundo de los hombres.",
-      "en": "In the jungles of India, a family of wolves finds a little human baby and calls him Mowgli. With Baloo the bear and Bagheera the panther as his teachers, he grows up as one of the Pack. But Shere Khan, the tiger, wants the man-cub for himself, and one day Mowgli must choose between the jungle and the world of men."
+      "es": "¿Puede un niño criado por lobos sobrevivir en la selva con un tigre tras él? Una aventura inolvidable sobre la amistad, el valor y encontrar tu lugar.",
+      "en": "Can a boy raised by wolves survive in the jungle with a tiger on his trail? An unforgettable adventure about friendship, courage and finding your place."
     },
     "freeFull": false,
     "order": 5
@@ -91,12 +91,12 @@
     "author": "Robert Louis Stevenson",
     "level": "A2",
     "chapters": 6,
-    "seconds": 1912,
-    "cover": "https://cdn.owloud.app/treasure-island-a2/cover/cover.jpg",
+    "seconds": 2255,
+    "cover": "https://cdn.owloud.app/treasure-island-a2/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/treasure-island-a2/hero/hero.jpg",
     "summary": {
-      "es": "El joven Jim Hawkins encuentra el mapa de un viejo pirata en un baúl. Muestra una isla donde el capitán Flint escondió su tesoro. Jim zarpa en la Hispaniola, pero el amable cocinero de una sola pierna, Long John Silver, tiene un plan secreto. Pronto Jim tendrá que decidir quiénes son sus verdaderos amigos.",
-      "en": "Young Jim Hawkins finds an old pirate's map in a sea chest. It shows an island where Captain Flint hid his treasure. Jim sails away on the Hispaniola, but the friendly cook with one leg, Long John Silver, has a secret plan. Soon Jim must decide who his real friends are."
+      "es": "¿Qué harías si encontraras el mapa de un tesoro pirata? Una aventura clásica sobre el mar, la traición y un cocinero que no es lo que parece.",
+      "en": "What would you do if you found a pirate's treasure map? A classic adventure about the sea, betrayal and a cook who isn't what he seems."
     },
     "freeFull": true,
     "order": 6
@@ -108,12 +108,12 @@
     "author": "Jules Verne",
     "level": "A2",
     "chapters": 4,
-    "seconds": 1133,
-    "cover": "https://cdn.owloud.app/around-the-world-a2/cover/cover.jpg",
+    "seconds": 1355,
+    "cover": "https://cdn.owloud.app/around-the-world-a2/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/around-the-world-a2/hero/hero.jpg",
     "summary": {
-      "es": "En 1872, el tranquilo y muy cuidadoso Phileas Fogg apuesta veinte mil libras a que puede dar la vuelta al mundo en ochenta días. Con su sirviente Passepartout cruza la India, salva a una joven y atraviesa océanos y llanuras nevadas, mientras un detective lo sigue. ¿Llegará a Londres a tiempo?",
-      "en": "In 1872, the calm and very careful Phileas Fogg bets twenty thousand pounds that he can travel around the world in eighty days. With his servant Passepartout, he crosses India, saves a young woman and races across oceans and snowy plains, while a detective follows him. Will he be back in London on time?"
+      "es": "¿Se puede dar la vuelta al mundo en solo ochenta días? Una carrera contra el reloj sobre una gran apuesta, un detective obstinado y un viaje lleno de sorpresas.",
+      "en": "Can you travel around the world in just eighty days? A race against the clock about a big bet, a stubborn detective and a journey full of surprises."
     },
     "freeFull": false,
     "order": 7
@@ -125,15 +125,355 @@
     "author": "Robert Louis Stevenson",
     "level": "B1",
     "chapters": 5,
-    "seconds": 1541,
-    "cover": "https://cdn.owloud.app/jekyll-hyde-b1/cover/cover.jpg",
+    "seconds": 1778,
+    "cover": "https://cdn.owloud.app/jekyll-hyde-b1/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/jekyll-hyde-b1/hero/hero.jpg",
     "summary": {
-      "es": "En Londres, el abogado Utterson oye hablar de Edward Hyde, un hombre pequeño y cruel. ¿Por qué su viejo amigo, el respetado doctor Jekyll, lo protege y hasta le deja todo su dinero? Cuando Hyde asesina a un anciano, Utterson descubre un secreto terrible: un hombre bueno encontró cómo liberar el lado malvado de su alma.",
-      "en": "In London, the lawyer Mr. Utterson hears about Edward Hyde, a small, cruel man. Why does his old friend, the respected Dr. Jekyll, protect him and even leave him all his money? When Hyde kills an old man, Utterson begins to discover a terrible secret: a good man has found a way to free the evil side of his soul."
+      "es": "¿Por qué un doctor respetado protege a un hombre cruel? Un misterio oscuro sobre la amistad, los secretos y las dos caras que todos llevamos dentro.",
+      "en": "Why does a respected doctor protect a cruel man? A dark mystery about friendship, secrets and the two sides we all carry inside."
     },
     "freeFull": false,
     "order": 8
+  },
+  {
+    "id": "great-gatsby-b1",
+    "kind": "adaptation",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "level": "B1",
+    "chapters": 7,
+    "seconds": 2986,
+    "cover": "https://cdn.owloud.app/great-gatsby-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/great-gatsby-b1/hero/hero.jpg",
+    "summary": {
+      "es": "¿Quién es el hombre misterioso que da las mejores fiestas de Nueva York? Una historia deslumbrante sobre el dinero, los sueños y un amor que no se olvida.",
+      "en": "Who is the mysterious man who throws the best parties in New York? A dazzling story about money, dreams and a love that can't be forgotten."
+    },
+    "freeFull": false,
+    "order": 9
+  },
+  {
+    "id": "pride-and-prejudice-b1",
+    "kind": "adaptation",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "level": "B1",
+    "chapters": 7,
+    "seconds": 2678,
+    "cover": "https://cdn.owloud.app/pride-and-prejudice-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/pride-and-prejudice-b1/hero/hero.jpg",
+    "summary": {
+      "es": "¿Puede nacer el amor de una primera impresión terrible? Una historia ingeniosa sobre el orgullo, los malentendidos y dos personas que se juzgaron demasiado pronto.",
+      "en": "Can love grow out of a terrible first impression? A witty story about pride, misunderstandings and two people who judged each other too soon."
+    },
+    "freeFull": false,
+    "order": 10
+  },
+  {
+    "id": "wuthering-heights-b1",
+    "kind": "adaptation",
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "level": "B1",
+    "chapters": 7,
+    "seconds": 2758,
+    "cover": "https://cdn.owloud.app/wuthering-heights-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/wuthering-heights-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Puede un amor ser tan fuerte que lo destruya todo? Una historia tormentosa sobre la pasión, la venganza y dos almas que nadie pudo separar.",
+      "en": "Can a love be so strong that it destroys everything? A stormy story about passion, revenge and two souls no one could tear apart."
+    },
+    "freeFull": false,
+    "order": 11
+  },
+  {
+    "id": "jane-eyre-b1",
+    "kind": "adaptation",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "level": "B1",
+    "chapters": 7,
+    "seconds": 2883,
+    "cover": "https://cdn.owloud.app/jane-eyre-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/jane-eyre-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿De quién es la risa extraña que llega del último piso? Una historia apasionante sobre una joven valiente, una mansión llena de secretos y un amor inesperado.",
+      "en": "Whose strange laugh comes from the top floor? A gripping story about a brave young woman, a mansion full of secrets and an unexpected love."
+    },
+    "freeFull": false,
+    "order": 12
+  },
+  {
+    "id": "frankenstein-b1",
+    "kind": "adaptation",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "level": "B1",
+    "chapters": 7,
+    "seconds": 3085,
+    "cover": "https://cdn.owloud.app/frankenstein-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/frankenstein-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Qué sucede cuando un científico logra crear vida con sus propias manos? Una historia inolvidable sobre la ambición, la soledad y una criatura que nadie quiso.",
+      "en": "What happens when a scientist manages to create life with his own hands? An unforgettable story about ambition, loneliness and a creature nobody wanted."
+    },
+    "freeFull": false,
+    "order": 13
+  },
+  {
+    "id": "christmas-carol-a2",
+    "kind": "adaptation",
+    "title": "A Christmas Carol",
+    "author": "Charles Dickens",
+    "level": "A2",
+    "chapters": 5,
+    "seconds": 1501,
+    "cover": "https://cdn.owloud.app/christmas-carol/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/christmas-carol/hero/hero.jpg",
+    "summary": {
+      "es": "¿Puede cambiar en una sola noche el hombre más frío de Londres? Una historia entrañable sobre tres fantasmas, las segundas oportunidades y el verdadero sentido de la Navidad.",
+      "en": "Can the coldest man in London change in a single night? A heartwarming story about three ghosts, second chances and the true meaning of Christmas."
+    },
+    "freeFull": false,
+    "order": 14
+  },
+  {
+    "id": "robinson-crusoe-a2",
+    "kind": "adaptation",
+    "title": "Robinson Crusoe",
+    "author": "Daniel Defoe",
+    "level": "A2",
+    "chapters": 6,
+    "seconds": 1894,
+    "cover": "https://cdn.owloud.app/robinson-crusoe-a2/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/robinson-crusoe-a2/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Cómo sobrevive un hombre solo en una isla desierta? Una historia apasionante sobre el ingenio, la soledad y una huella en la arena que lo cambia todo.",
+      "en": "How does a man survive alone on a desert island? A gripping story about ingenuity, loneliness and a footprint in the sand that changes everything."
+    },
+    "freeFull": false,
+    "order": 15
+  },
+  {
+    "id": "the-odyssey-b1",
+    "kind": "adaptation",
+    "title": "The Odyssey",
+    "author": "Homer",
+    "level": "B1",
+    "chapters": 8,
+    "seconds": 3063,
+    "cover": "https://cdn.owloud.app/the-odyssey-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/the-odyssey-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Cuánto puede durar el viaje de vuelta a casa? Una aventura épica sobre gigantes, diosas, dioses furiosos y un héroe que nunca se rinde.",
+      "en": "How long can the journey home last? An epic adventure about giants, goddesses, furious gods and a hero who never gives up."
+    },
+    "freeFull": false,
+    "order": 16
+  },
+  {
+    "id": "romeo-and-juliet-a2",
+    "kind": "adaptation",
+    "title": "Romeo and Juliet",
+    "author": "William Shakespeare",
+    "level": "A2",
+    "chapters": 5,
+    "seconds": 1563,
+    "cover": "https://cdn.owloud.app/romeo-and-juliet-a2/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/romeo-and-juliet-a2/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Qué pasa cuando te enamoras del hijo de tu peor enemigo? Una historia inolvidable sobre el primer amor, el odio entre dos familias y un secreto peligroso.",
+      "en": "What happens when you fall in love with the son of your worst enemy? An unforgettable story about first love, the hatred between two families and a dangerous secret."
+    },
+    "freeFull": false,
+    "order": 17
+  },
+  {
+    "id": "dorian-gray-b1",
+    "kind": "adaptation",
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "level": "B1",
+    "chapters": 7,
+    "seconds": 2597,
+    "cover": "https://cdn.owloud.app/dorian-gray-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/dorian-gray-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Qué precio pagarías por no envejecer nunca? Una historia fascinante sobre la belleza, la vanidad y un retrato escondido bajo llave.",
+      "en": "What price would you pay to never grow old? A fascinating story about beauty, vanity and a portrait hidden under lock and key."
+    },
+    "freeFull": false,
+    "order": 18
+  },
+  {
+    "id": "little-women-b1",
+    "kind": "adaptation",
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "level": "B1",
+    "chapters": 7,
+    "seconds": 2585,
+    "cover": "https://cdn.owloud.app/little-women-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/little-women-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Qué camino elige cada hermana cuando llega la hora de crecer? Una historia cálida sobre la familia, los sueños y cuatro hermanas muy distintas.",
+      "en": "Which path does each sister choose when it's time to grow up? A warm story about family, dreams and four very different sisters."
+    },
+    "freeFull": false,
+    "order": 19
+  },
+  {
+    "id": "emma-b1",
+    "kind": "adaptation",
+    "title": "Emma",
+    "author": "Jane Austen",
+    "level": "B1",
+    "chapters": 7,
+    "seconds": 2714,
+    "cover": "https://cdn.owloud.app/emma-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/emma-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Qué podría salir mal cuando una joven decide buscarle marido a su amiga? Una comedia encantadora sobre el amor, los errores y lo poco que nos conocemos.",
+      "en": "What could go wrong when a young woman decides to find her friend a husband? A charming comedy about love, mistakes and how little we know ourselves."
+    },
+    "freeFull": false,
+    "order": 20
+  },
+  {
+    "id": "tom-sawyer-a2",
+    "kind": "adaptation",
+    "title": "The Adventures of Tom Sawyer",
+    "author": "Mark Twain",
+    "level": "A2",
+    "chapters": 6,
+    "seconds": 2067,
+    "cover": "https://cdn.owloud.app/tom-sawyer-a2/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/tom-sawyer-a2/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Qué pasa cuando un niño travieso aparece en su propio funeral? Una historia divertida sobre la amistad, las travesuras y el sueño de ser pirata.",
+      "en": "What happens when a mischievous boy shows up at his own funeral? A funny story about friendship, pranks and the dream of being a pirate."
+    },
+    "freeFull": false,
+    "order": 21
+  },
+  {
+    "id": "monte-cristo-b1",
+    "kind": "adaptation",
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "level": "B1",
+    "chapters": 8,
+    "seconds": 3253,
+    "cover": "https://cdn.owloud.app/monte-cristo-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/monte-cristo-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Qué hace un hombre inocente al salir de prisión catorce años después? Una historia intensa sobre la traición, la paciencia y una venganza planeada paso a paso.",
+      "en": "What does an innocent man do when he gets out of prison fourteen years later? An intense story about betrayal, patience and a revenge planned step by step."
+    },
+    "freeFull": false,
+    "order": 22
+  },
+  {
+    "id": "baskervilles-a2",
+    "kind": "adaptation",
+    "title": "Sherlock Holmes: The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "level": "A2",
+    "chapters": 6,
+    "seconds": 1976,
+    "cover": "https://cdn.owloud.app/baskervilles-a2/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/baskervilles-a2/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Existe de verdad un perro gigante que persigue a una familia? Un misterio clásico sobre una maldición antigua, unas huellas en el páramo y el caso más famoso de Holmes y Watson.",
+      "en": "Is there really a giant hound hunting a family? A classic mystery about an ancient curse, footprints on the moor and the most famous case of Holmes and Watson."
+    },
+    "freeFull": false,
+    "order": 23
+  },
+  {
+    "id": "phantom-of-the-opera-b1",
+    "kind": "adaptation",
+    "title": "The Phantom of the Opera",
+    "author": "Gaston Leroux",
+    "level": "B1",
+    "chapters": 7,
+    "seconds": 2672,
+    "cover": "https://cdn.owloud.app/phantom-of-the-opera-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/phantom-of-the-opera-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Quién habla en un camerino donde no hay nadie? Una historia misteriosa sobre la música, la obsesión y un secreto bajo la Ópera de París.",
+      "en": "Who is speaking in a dressing room where there's no one? A mysterious story about music, obsession and a secret beneath the Paris Opera."
+    },
+    "freeFull": false,
+    "order": 24
+  },
+  {
+    "id": "don-quixote-b1",
+    "kind": "adaptation",
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes",
+    "level": "B1",
+    "chapters": 8,
+    "seconds": 3178,
+    "cover": "https://cdn.owloud.app/don-quixote-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/don-quixote-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Vale la pena seguir a un loco por la promesa de una isla? Una comedia entrañable sobre molinos que parecen gigantes, posadas que parecen castillos y un escudero con mucha paciencia.",
+      "en": "Is the promise of an island worth following a madman? A heartwarming comedy about windmills that look like giants, inns that look like castles and a very patient squire."
+    },
+    "freeFull": false,
+    "order": 25
+  },
+  {
+    "id": "war-of-the-worlds-a2",
+    "kind": "adaptation",
+    "title": "The War of the Worlds",
+    "author": "H. G. Wells",
+    "level": "A2",
+    "chapters": 6,
+    "seconds": 1922,
+    "cover": "https://cdn.owloud.app/war-of-the-worlds-a2/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/war-of-the-worlds-a2/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Volverá un hombre a ver a su esposa cuando llegan los marcianos? Una historia emocionante sobre un cilindro caído de Marte, máquinas enormes y un largo camino a casa.",
+      "en": "Will a man see his wife again when the Martians arrive? A gripping story about a cylinder from Mars, huge machines and a long road home."
+    },
+    "freeFull": false,
+    "order": 26
+  },
+  {
+    "id": "les-miserables-b1",
+    "kind": "adaptation",
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "level": "B1",
+    "chapters": 8,
+    "seconds": 3280,
+    "cover": "https://cdn.owloud.app/les-miserables-b1/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/les-miserables-b1/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Puede un hombre cambiar de verdad? Una historia inolvidable sobre diecinueve años de cárcel por un pan, un obispo que lo trata como amigo y un inspector que nunca olvida una cara.",
+      "en": "Can a man really change? An unforgettable story about nineteen years in prison for a loaf of bread, a bishop who treats him like a friend and an inspector who never forgets a face."
+    },
+    "freeFull": false,
+    "order": 27
+  },
+  {
+    "id": "beauty-and-the-beast-a2",
+    "kind": "adaptation",
+    "title": "Beauty and the Beast",
+    "author": "Jeanne-Marie Leprince de Beaumont",
+    "level": "A2",
+    "chapters": 6,
+    "seconds": 1806,
+    "cover": "https://cdn.owloud.app/beauty-and-the-beast-a2/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/beauty-and-the-beast-a2/hero/hero-v4.jpg",
+    "summary": {
+      "es": "¿Qué pregunta le hace la Bestia a Bella cada noche, a las nueve en punto? Un cuento mágico sobre una hija valiente, un castillo solitario y una respuesta que puede cambiarlo todo.",
+      "en": "What question does the Beast ask Beauty every night at nine? A magical tale about a brave daughter, a lonely castle and an answer that can change everything."
+    },
+    "freeFull": false,
+    "order": 28
   },
   {
     "id": "christmas-carol",
@@ -143,11 +483,11 @@
     "level": "B2",
     "chapters": 7,
     "seconds": 9197,
-    "cover": "https://cdn.owloud.app/christmas-carol/cover/cover-v3.jpg",
-    "hero": "https://cdn.owloud.app/christmas-carol/hero/hero.jpg",
+    "cover": "https://cdn.owloud.app/christmas-carol-a2/cover/cover-v4.jpg",
+    "hero": "https://cdn.owloud.app/christmas-carol-a2/hero/hero-v4.jpg",
     "summary": {
-      "es": "Ebenezer Scrooge es un avaro de corazón frío que desprecia la Navidad y apenas se preocupa por los demás. Una noche extraordinaria, unos visitantes misteriosos lo obligan a enfrentarse a su pasado, su presente y el futuro que le espera si no cambia.",
-      "en": "Ebenezer Scrooge is a cold-hearted miser who despises Christmas and cares little for anyone else. One extraordinary night, mysterious visitors force him to confront his past, present, and the future that awaits unless he changes."
+      "es": "¿Qué verías si un fantasma te mostrara tu pasado, tu presente y tu futuro? Una historia entrañable sobre un viejo avaro, una Nochebuena y la oportunidad de cambiar.",
+      "en": "What would you see if a ghost showed you your past, your present and your future? A heartwarming story about an old miser, one Christmas Eve and the chance to change."
     },
     "freeFull": false,
     "order": null
@@ -160,11 +500,11 @@
     "level": "B2",
     "chapters": 13,
     "seconds": 12224,
-    "cover": "https://cdn.owloud.app/aesop-fables/cover/cover-v2.jpg",
+    "cover": "https://cdn.owloud.app/aesop-fables/cover/cover-v3.jpg",
     "hero": "https://cdn.owloud.app/aesop-fables/hero/hero.jpg",
     "summary": {
-      "es": "Descubre relatos que nunca pasan de moda, donde zorros astutos, leones orgullosos, hormigas trabajadoras y otros animales memorables nos enseñan lecciones que siguen vigentes hoy. Estas fábulas clásicas entretienen mientras revelan verdades sobre la honestidad, la sabiduría, el valor y la naturaleza humana.",
-      "en": "Discover timeless tales where clever foxes, proud lions, hardworking ants, and other memorable animals teach lessons that still resonate today. These classic fables entertain while revealing enduring truths about honesty, wisdom, courage, and human nature."
+      "es": "¿Qué pueden enseñarnos un zorro astuto, un león orgulloso y una hormiga trabajadora? Unas fábulas breves sobre el ingenio, la vanidad y lecciones que siguen siendo verdad.",
+      "en": "What can a clever fox, a proud lion and a hardworking ant teach us? Short fables about wit, vanity and lessons that still ring true."
     },
     "freeFull": false,
     "order": null
@@ -177,11 +517,11 @@
     "level": "B1",
     "chapters": 12,
     "seconds": 9800,
-    "cover": "https://cdn.owloud.app/alice-wonderland/cover/cover-v3.jpg",
+    "cover": "https://cdn.owloud.app/alice-wonderland/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/alice-wonderland/hero/hero.jpg",
     "summary": {
-      "es": "Cuando la curiosa Alicia sigue a un Conejo Blanco hasta su madriguera, entra en un mundo extraño donde nada obedece a las reglas de siempre. Entre personajes inolvidables, ingeniosos acertijos y divertidos disparates, cada paso la lleva a una nueva y sorprendente aventura.",
-      "en": "When curious Alice follows a White Rabbit down a rabbit hole, she enters a strange world where nothing follows ordinary rules. Filled with unforgettable characters, clever puzzles, and delightful nonsense, every step brings a new and surprising adventure."
+      "es": "¿Adónde lleva la madriguera de un conejo con prisa y reloj? Una historia disparatada sobre un gato que sonríe, una reina furiosa y un país donde nada tiene sentido.",
+      "en": "Where does the hole of a rabbit in a hurry, with a pocket watch, lead? A wildly absurd story about a grinning cat, a furious queen and a land where nothing makes sense."
     },
     "freeFull": false,
     "order": null
@@ -194,11 +534,11 @@
     "level": "B1",
     "chapters": 16,
     "seconds": 5763,
-    "cover": "https://cdn.owloud.app/old-mother-west-wind/cover/cover-v3.jpg",
+    "cover": "https://cdn.owloud.app/old-mother-west-wind/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/old-mother-west-wind/hero/hero.jpg",
     "summary": {
-      "es": "Cada mañana, la Vieja Madre Viento del Oeste envía a sus alegres brisitas a recorrer el campo, donde nos presentan a los encantadores animales del bosque y sus aventuras. Cada relato celebra la amistad, la curiosidad y las sencillas enseñanzas que esconde la naturaleza.",
-      "en": "Every morning, Old Mother West Wind sends her Merry Little Breezes across the countryside, introducing readers to charming woodland animals and their adventures. Each delightful story celebrates friendship, curiosity, and the simple lessons hidden throughout the natural world."
+      "es": "¿Qué pasa en la pradera cuando nadie mira? Unos cuentos alegres sobre brisas juguetonas, animales traviesos y las pequeñas aventuras de cada día.",
+      "en": "What happens in the meadow when no one is looking? Cheerful tales about playful breezes, mischievous animals and the little adventures of every day."
     },
     "freeFull": false,
     "order": null
@@ -211,11 +551,11 @@
     "level": "C1",
     "chapters": 7,
     "seconds": 3507,
-    "cover": "https://cdn.owloud.app/from-the-heart/cover/cover-v3.jpg",
+    "cover": "https://cdn.owloud.app/from-the-heart/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/from-the-heart/hero/hero.jpg",
     "summary": {
-      "es": "James Allen explora cómo nuestros pensamientos moldean silenciosamente nuestro carácter, nuestras acciones y, en última instancia, nuestro futuro. A través de reflexiones atemporales y enseñanzas prácticas, muestra que la felicidad duradera, el éxito y la paz interior comienzan con una transformación desde dentro.",
-      "en": "James Allen explores how our thoughts quietly shape our character, actions, and ultimately our future. Through timeless reflections and practical wisdom, he shows that lasting happiness, success, and inner peace begin with transforming ourselves from within."
+      "es": "¿Pueden tus pensamientos cambiar tu vida entera? Un libro breve y sabio sobre el carácter, los hábitos y el cambio que empieza por dentro.",
+      "en": "Can your thoughts change your whole life? A short, wise book about character, habits and the change that begins within."
     },
     "freeFull": false,
     "order": null
@@ -228,11 +568,11 @@
     "level": "B2",
     "chapters": 18,
     "seconds": 19776,
-    "cover": "https://cdn.owloud.app/peter-pan/cover/cover-v3.jpg",
+    "cover": "https://cdn.owloud.app/peter-pan/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/peter-pan/hero/hero.jpg",
     "summary": {
-      "es": "Peter Pan es un niño mágico que nunca crece. Un día lleva a Wendy, John y Michael al País de Nunca Jamás, donde piratas, sirenas, hadas y el temible Capitán Garfio convierten la infancia en una aventura inolvidable llena de maravillas y emoción.",
-      "en": "Peter Pan is a magical boy who never grows up. He whisks Wendy, John, and Michael away to Neverland, where pirates, mermaids, fairies, and the fearsome Captain Hook turn childhood into an unforgettable adventure full of wonder and excitement."
+      "es": "¿Qué pasa cuando un niño que no quiere crecer entra volando por tu ventana? Una aventura mágica sobre el País de Nunca Jamás, las hadas y el Capitán Garfio.",
+      "en": "What happens when a boy who doesn't want to grow up flies in through your window? A magical adventure about Neverland, fairies and Captain Hook."
     },
     "freeFull": false,
     "order": null
@@ -245,11 +585,11 @@
     "level": "B1",
     "chapters": 24,
     "seconds": 6443,
-    "cover": "https://cdn.owloud.app/danny-meadow-mouse/cover/cover-v2.jpg",
+    "cover": "https://cdn.owloud.app/danny-meadow-mouse/cover/cover-v3.jpg",
     "hero": "https://cdn.owloud.app/danny-meadow-mouse/hero/hero.jpg",
     "summary": {
-      "es": "Danny Ratón de la Pradera es pequeño, tímido y le preocupa su cola corta, pero vivir en las Praderas Verdes significa burlar cada día a Reddy el Zorro, a la Abuela Zorra y a Hooty el Búho. Junto a su amigo Peter Conejo, aprende que el ingenio vale más que la apariencia.",
-      "en": "Danny Meadow Mouse is small, timid, and worried about his short tail, but living on the Green Meadows means outsmarting Reddy Fox, Granny Fox, and Hooty the Owl every day. Together with his friend Peter Rabbit, he learns that quick wits matter more than looks."
+      "es": "¿Puede un ratón pequeño y tímido escapar de un zorro y un búho? Una aventura simpática sobre el ingenio, el miedo y el valor de los más pequeños.",
+      "en": "Can a small, shy mouse escape a fox and an owl? A charming adventure about wit, fear and the courage of the smallest."
     },
     "freeFull": false,
     "order": null
@@ -262,11 +602,11 @@
     "level": "C1",
     "chapters": 36,
     "seconds": 24084,
-    "cover": "https://cdn.owloud.app/tom-sawyer/cover/cover-v2.jpg",
+    "cover": "https://cdn.owloud.app/tom-sawyer/cover/cover-v3.jpg",
     "hero": "https://cdn.owloud.app/tom-sawyer/hero/hero.jpg",
     "summary": {
-      "es": "Tom Sawyer prefiere explorar cuevas, buscar tesoros y meterse en problemas antes que portarse bien. Junto a sus amigos, vive aventuras llenas de misterio, peligro y descubrimientos inolvidables, mientras aprende lecciones que poco a poco lo ayudan a crecer.",
-      "en": "Tom Sawyer would rather explore caves, hunt for treasure, and get into trouble than behave himself. Alongside his friends, his adventures lead to mystery, danger, unforgettable discoveries, and lessons that slowly shape him as he grows up."
+      "es": "¿Qué haces cuando ves algo que no debías ver en un cementerio a medianoche? Una aventura clásica sobre un niño travieso, un secreto peligroso y un tesoro escondido.",
+      "en": "What do you do when you see something you shouldn't in a graveyard at midnight? A classic adventure about a mischievous boy, a dangerous secret and a hidden treasure."
     },
     "freeFull": false,
     "order": null
@@ -279,11 +619,11 @@
     "level": "C1",
     "chapters": 8,
     "seconds": 13732,
-    "cover": "https://cdn.owloud.app/call-of-the-wild/cover/cover-v2.jpg",
+    "cover": "https://cdn.owloud.app/call-of-the-wild/cover/cover-v3.jpg",
     "hero": "https://cdn.owloud.app/call-of-the-wild/hero/hero.jpg",
     "summary": {
-      "es": "Buck es robado de su cómodo hogar y obligado a sobrevivir como perro de trineo en las heladas tierras del norte. Mientras lucha contra una naturaleza implacable, poderosos rivales y sus propios instintos, comienza a descubrir el espíritu salvaje que lleva dentro.",
-      "en": "Buck is stolen from his comfortable home and forced to survive as a sled dog in the frozen North. As he battles the unforgiving wilderness, powerful rivals, and his own instincts, he begins to discover the wild spirit within himself."
+      "es": "¿Qué despierta en un perro de casa cuando lo llevan al helado norte? Una aventura poderosa sobre la supervivencia, la lealtad y el instinto salvaje.",
+      "en": "What wakes up in a house dog when he's taken to the frozen North? A powerful adventure about survival, loyalty and the wild instinct."
     },
     "freeFull": false,
     "order": null
@@ -296,11 +636,11 @@
     "level": "C1",
     "chapters": 7,
     "seconds": 4723,
-    "cover": "https://cdn.owloud.app/the-canterville-ghost/cover/cover-v2.jpg",
+    "cover": "https://cdn.owloud.app/the-canterville-ghost/cover/cover-v3.jpg",
     "hero": "https://cdn.owloud.app/the-canterville-ghost/hero/hero.jpg",
     "summary": {
-      "es": "Cuando una familia estadounidense se muda a una mansión inglesa encantada, resulta ser mucho más problemática que el propio fantasma. Lo que comienza como un divertidísimo choque pronto se convierte en una conmovedora historia de compasión, perdón y amistad inesperada.",
-      "en": "When an American family moves into a haunted English mansion, they prove far more troublesome than the ghost himself. What begins as a hilarious clash soon becomes a touching story of compassion, forgiveness, and unexpected friendship."
+      "es": "¿Qué hace un fantasma cuando nadie le tiene miedo? Una comedia deliciosa sobre una mansión inglesa, una familia estadounidense y un espectro al borde de la desesperación.",
+      "en": "What does a ghost do when no one is afraid of him? A delightful comedy about an English mansion, an American family and a phantom on the brink of despair."
     },
     "freeFull": false,
     "order": null
@@ -313,11 +653,11 @@
     "level": "B2",
     "chapters": 12,
     "seconds": 17891,
-    "cover": "https://cdn.owloud.app/the-invisible-man/cover/cover-v2.jpg",
+    "cover": "https://cdn.owloud.app/the-invisible-man/cover/cover-v3.jpg",
     "hero": "https://cdn.owloud.app/the-invisible-man/hero/hero.jpg",
     "summary": {
-      "es": "Un científico brillante descubre cómo hacerse invisible, convencido de que su hallazgo lo cambiará todo. Pero, a medida que crece su obsesión y el aislamiento lo consume, su extraordinario invento marca el comienzo de un aterrador descenso hacia la locura.",
-      "en": "A brilliant scientist discovers how to make himself invisible, believing his breakthrough will change everything. But as his obsession grows and isolation consumes him, his remarkable invention becomes the beginning of a terrifying descent into madness."
+      "es": "¿Qué harías si nadie pudiera verte? Una historia inquietante sobre un científico brillante, un invento peligroso y el camino de la ambición a la locura.",
+      "en": "What would you do if no one could see you? An unsettling story about a brilliant scientist, a dangerous invention and the road from ambition to madness."
     },
     "freeFull": false,
     "order": null
@@ -330,11 +670,11 @@
     "level": "B2",
     "chapters": 12,
     "seconds": 19306,
-    "cover": "https://cdn.owloud.app/jungle-book/cover/cover-v3.jpg",
+    "cover": "https://cdn.owloud.app/jungle-book/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/jungle-book/hero/hero.jpg",
     "summary": {
-      "es": "Criado por lobos en las selvas de la India, Mowgli crece junto a la pantera Bagheera y el oso Baloo. Mientras descubre cuál es su verdadero lugar en el mundo, deberá enfrentarse a peligrosos enemigos, amistades inesperadas y al temible tigre Shere Khan.",
-      "en": "Raised by wolves in the jungles of India, Mowgli grows up alongside Bagheera the panther and Baloo the bear. As he discovers where he truly belongs, he must face dangerous enemies, unexpected friendships, and the fearsome tiger Shere Khan."
+      "es": "¿Qué leyes gobiernan la selva y a quienes viven en ella? Unos relatos inolvidables sobre Mowgli y el tigre Shere Khan, una mangosta valiente y una foca blanca.",
+      "en": "What laws rule the jungle and those who live in it? Unforgettable tales about Mowgli and the tiger Shere Khan, a brave mongoose and a white seal."
     },
     "freeFull": false,
     "order": null
@@ -347,11 +687,11 @@
     "level": "B1",
     "chapters": 27,
     "seconds": 6667,
-    "cover": "https://cdn.owloud.app/the-little-prince/cover/cover-v4.jpg",
+    "cover": "https://cdn.owloud.app/the-little-prince/cover/cover-v5.jpg",
     "hero": "https://cdn.owloud.app/the-little-prince/hero/hero.jpg",
     "summary": {
-      "es": "Un pequeño príncipe viaja de planeta en planeta, conoce a personajes singulares y descubre enseñanzas sobre la vida que nunca pierden su valor. A lo largo de su extraordinario viaje, explora la amistad, el amor, la responsabilidad y esas verdades ocultas que los adultos suelen olvidar.",
-      "en": "A young prince travels from planet to planet, meeting unusual characters and discovering timeless lessons about life. Through his remarkable journey, he explores friendship, love, responsibility, and the hidden truths that adults often forget."
+      "es": "¿Qué puede enseñarle un niño de otro planeta a un piloto perdido en el desierto? Una historia inolvidable sobre la amistad, una rosa y lo que los adultos olvidan.",
+      "en": "What can a boy from another planet teach a pilot lost in the desert? An unforgettable story about friendship, a rose and what grown-ups forget."
     },
     "freeFull": false,
     "order": null
@@ -364,11 +704,11 @@
     "level": "B2",
     "chapters": 3,
     "seconds": 1513,
-    "cover": "https://cdn.owloud.app/the-monkeys-paw/cover/cover-v3.jpg",
+    "cover": "https://cdn.owloud.app/the-monkeys-paw/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/the-monkeys-paw/hero/hero.jpg",
     "summary": {
-      "es": "Una misteriosa pata de mono concede tres deseos y promete hacer realidad cualquier anhelo. Sin embargo, cada deseo tiene un precio inesperado y aterrador que transforma la esperanza en horror, en uno de los relatos sobrenaturales más inolvidables de la literatura.",
-      "en": "A mysterious monkey's paw grants three wishes, promising to fulfill every desire. But each wish carries an unexpected and terrifying cost, turning hope into horror in one of literature's most unforgettable supernatural tales."
+      "es": "¿Qué pedirías si tuvieras tres deseos? Un cuento escalofriante sobre una pata de mono, una familia corriente y el precio terrible de conseguir lo que quieres.",
+      "en": "What would you ask for if you had three wishes? A chilling tale about a monkey's paw, an ordinary family and the terrible price of getting what you want."
     },
     "freeFull": false,
     "order": null
@@ -381,11 +721,11 @@
     "level": "B2",
     "chapters": 17,
     "seconds": 12107,
-    "cover": "https://cdn.owloud.app/the-time-machine/cover/cover-v2.jpg",
+    "cover": "https://cdn.owloud.app/the-time-machine/cover/cover-v3.jpg",
     "hero": "https://cdn.owloud.app/the-time-machine/hero/hero.jpg",
     "summary": {
-      "es": "Un inventor brillante viaja cientos de miles de años hacia el futuro de la Tierra en busca de descubrimientos científicos, pero encuentra algo mucho más inquietante. Su extraordinario viaje revela una civilización que supera todo lo que había imaginado y plantea preguntas perturbadoras sobre el destino de la humanidad.",
-      "en": "A brilliant inventor travels hundreds of thousands of years into Earth's future, expecting scientific discovery but finding something far more unsettling. His extraordinary journey reveals a civilization unlike anything he imagined and raises haunting questions about humanity's destiny."
+      "es": "¿Cómo será el mundo dentro de ochocientos mil años? Una aventura inquietante sobre un futuro que parece perfecto y lo que se esconde bajo tierra, lejos de la luz.",
+      "en": "What will the world be like eight hundred thousand years from now? An unsettling adventure about a future that seems perfect and what hides underground, far from the light."
     },
     "freeFull": false,
     "order": null
@@ -395,14 +735,14 @@
     "kind": "classic",
     "title": "The Velveteen Rabbit",
     "author": "Margery Williams",
-    "level": "B2",
+    "level": "B1",
     "chapters": 3,
     "seconds": 1693,
-    "cover": "https://cdn.owloud.app/velveteen-rabbit/cover/cover-v3.jpg",
+    "cover": "https://cdn.owloud.app/velveteen-rabbit/cover/cover-v4.jpg",
     "hero": "https://cdn.owloud.app/velveteen-rabbit/hero/hero.jpg",
     "summary": {
-      "es": "Un querido conejo de peluche sueña con convertirse en un conejo de verdad gracias al amor del niño al que pertenece. Con el paso del tiempo, descubre que la mayor magia nace de la amistad, la lealtad y la fuerza duradera del amor incondicional.",
-      "en": "A beloved toy rabbit dreams of becoming real through the love of the little boy who owns him. As time passes, he discovers that the greatest magic comes from friendship, loyalty, and the enduring power of unconditional love."
+      "es": "¿Cómo se vuelve real un conejo de peluche? Una historia tierna sobre un niño, su juguete favorito y el poder de querer a alguien durante mucho tiempo.",
+      "en": "How does a stuffed rabbit become Real? A tender story about a boy, his favorite toy and the power of loving someone for a long time."
     },
     "freeFull": false,
     "order": null
@@ -415,11 +755,11 @@
     "level": "B1",
     "chapters": 23,
     "seconds": 14362,
-    "cover": "https://cdn.owloud.app/wizard-of-oz/cover/cover-v4.jpg",
+    "cover": "https://cdn.owloud.app/wizard-of-oz/cover/cover-v5.jpg",
     "hero": "https://cdn.owloud.app/wizard-of-oz/hero/hero.jpg",
     "summary": {
-      "es": "Cuando un tornado transporta a Dorothy a la mágica tierra de Oz, emprende un viaje inolvidable para volver a casa junto a tres compañeros extraordinarios. Juntos se enfrentan a extraños peligros y criaturas mágicas, y descubren fortalezas que nunca imaginaron tener.",
-      "en": "When a tornado carries Dorothy to the magical Land of Oz, she begins an unforgettable journey home with three remarkable companions. Together they face strange dangers, magical creatures, and discover strengths they never knew they possessed."
+      "es": "¿Cómo vuelves a casa cuando un ciclón te deja en una tierra mágica? Una aventura clásica sobre la amistad, el valor y un mago que guarda un secreto.",
+      "en": "How do you get back home when a cyclone drops you in a magical land? A classic adventure about friendship, courage and a wizard who keeps a secret."
     },
     "freeFull": false,
     "order": null
@@ -432,11 +772,11 @@
     "level": "C1",
     "chapters": 25,
     "seconds": 27356,
-    "cover": "https://cdn.owloud.app/white-fang/cover/cover-v2.jpg",
+    "cover": "https://cdn.owloud.app/white-fang/cover/cover-v3.jpg",
     "hero": "https://cdn.owloud.app/white-fang/hero/hero.jpg",
     "summary": {
-      "es": "Nacido en las inhóspitas tierras de Canadá, Colmillo Blanco aprende a sobrevivir en un mundo donde impera la fuerza. Sus encuentros con seres humanos crueles y compasivos marcan su destino y ponen a prueba si la confianza puede vencer al miedo y la adversidad.",
-      "en": "Born in the harsh Canadian wilderness, White Fang learns to survive in a world ruled by strength and survival. His encounters with both cruel and compassionate humans shape his destiny, testing whether trust can overcome fear and hardship."
+      "es": "¿Puede aprender a confiar un animal al que solo enseñaron a odiar? Una historia conmovedora sobre un lobo, la nieve de Canadá y el poder de la bondad.",
+      "en": "Can an animal taught only to hate learn to trust? A moving story about a wolf, the snows of Canada and the power of kindness."
     },
     "freeFull": false,
     "order": null
@@ -646,6 +986,23 @@
     "order": null
   },
   {
+    "id": "senegal-pink-lake-c1",
+    "kind": "story",
+    "title": "A Lake That Is Pink",
+    "author": "Owloud",
+    "level": "C1",
+    "chapters": 1,
+    "seconds": 142,
+    "cover": "https://cdn.owloud.app/senegal-pink-lake/hero/hero.jpg",
+    "hero": "https://cdn.owloud.app/senegal-pink-lake/hero/hero.jpg",
+    "summary": {
+      "es": "Una inundación borró el rosa de un lago de Senegal. Su gente lo recuperó.",
+      "en": "A flood washed the pink out of a lake in Senegal. Its people brought it back."
+    },
+    "freeFull": false,
+    "order": null
+  },
+  {
     "id": "senegal-pink-lake",
     "kind": "story",
     "title": "A Lake That Is Pink",
@@ -777,6 +1134,23 @@
     "summary": {
       "es": "Casi todos los habitantes de este pueblo de Alaska viven en el mismo edificio.",
       "en": "Almost everyone in this town in Alaska lives in the same building."
+    },
+    "freeFull": false,
+    "order": null
+  },
+  {
+    "id": "usa-walk-brain-c1",
+    "kind": "story",
+    "title": "A Walk for Your Brain",
+    "author": "Owloud",
+    "level": "C1",
+    "chapters": 1,
+    "seconds": 142,
+    "cover": "https://cdn.owloud.app/usa-walk-brain/hero/hero.jpg",
+    "hero": "https://cdn.owloud.app/usa-walk-brain/hero/hero.jpg",
+    "summary": {
+      "es": "Un año de caminatas a paso rápido hizo crecer el centro de la memoria del cerebro.",
+      "en": "A year of brisk walks made the brain's memory center grow instead of shrink."
     },
     "freeFull": false,
     "order": null
@@ -1015,6 +1389,23 @@
     "summary": {
       "es": "En Filipinas vive un animal diminuto. Cada uno de sus ojos es tan grande como su cerebro.",
       "en": "In the Philippines lives a tiny animal. Each of its eyes is as big as its brain."
+    },
+    "freeFull": false,
+    "order": null
+  },
+  {
+    "id": "philippines-tarsier-c1",
+    "kind": "story",
+    "title": "Eyes Bigger Than Its Brain",
+    "author": "Owloud",
+    "level": "C1",
+    "chapters": 1,
+    "seconds": 142,
+    "cover": "https://cdn.owloud.app/philippines-tarsier/hero/hero.jpg",
+    "hero": "https://cdn.owloud.app/philippines-tarsier/hero/hero.jpg",
+    "summary": {
+      "es": "Un animal diminuto de ojos gigantes parecía gritar en silencio. No lo era.",
+      "en": "A tiny animal with giant eyes seemed to scream in silence. It wasn't silent."
     },
     "freeFull": false,
     "order": null

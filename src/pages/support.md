@@ -40,9 +40,8 @@ least 24 hours before it ends to avoid the next renewal.
 
 ### What can I use for free?
 
-Two chapters a day of your learning path, chapter 1 of the books you picked
-when you started, every chapter of the day's free book, a weekly selection of
-full short stories, some complete Classic Adaptations, up to 50 saved words,
+Two chapters a day of your learning path, chapter 1 of every book in the
+library, a weekly selection of full short stories, some complete Classic Adaptations, up to 50 saved words,
 flashcards and quizzes. Everything else needs **Owloud Pro**.
 
 ### What happened to feathers?
@@ -117,9 +116,8 @@ Conservas Owloud Pro hasta que termine el periodo que ya pagaste. Cancela al men
 
 ### ¿Qué puedo usar gratis?
 
-Dos capítulos al día de tu ruta de aprendizaje, el capítulo 1 de los libros que
-elegiste al empezar, todos los capítulos del libro gratis del día, una selección
-semanal de historias cortas completas, algunas Adaptaciones clásicas completas,
+Dos capítulos al día de tu ruta de aprendizaje, el capítulo 1 de cada libro de
+la biblioteca, una selección semanal de historias cortas completas, algunas Adaptaciones clásicas completas,
 hasta 50 palabras guardadas, las flashcards y los quizzes. Todo lo demás
 necesita **Owloud Pro**.
 

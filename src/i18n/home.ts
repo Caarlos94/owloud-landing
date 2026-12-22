@@ -68,6 +68,14 @@ const es = {
   // screenshot in assets/features (<shot>-es.png / <shot>-en.png)
   featureTabs: [
     {
+      icon: "route",
+      shot: "path",
+      short: "Ruta",
+      title: "Una ruta de aprendizaje a tu nivel",
+      text: "8 niveles, del A1 al C1. En cada lección escuchas un cuento corto y practicas sus palabras: armas frases, escribes y respondes preguntas.",
+      alt: "La ruta de aprendizaje en Inicio: un nivel con sus cuentos y lecciones de gramática",
+    },
+    {
       icon: "headphones",
       shot: "karaoke",
       short: "Karaoke",
@@ -80,7 +88,7 @@ const es = {
       shot: "word",
       short: "Toca una palabra",
       title: "Toca cualquier palabra",
-      text: "Traducción al español, pronunciación y audio con un toque, sin salir de la historia. También puedes traducir la frase completa.",
+      text: "Traducción a tu idioma, pronunciación y audio con un toque, sin salir de la historia. También puedes traducir la frase completa.",
       alt: "Al tocar «drawing» aparece «dibujo», y la frase de abajo se ve traducida al español",
     },
     {
@@ -149,19 +157,23 @@ const es = {
   faqs: [
     {
       q: "¿Qué es Owloud?",
-      a: `Owloud es una app para iPhone que te enseña inglés con audiolibros. Escuchas historias narradas a tu nivel mientras el texto se ilumina palabra por palabra, tocas cualquier palabra para ver su traducción al español y las que guardas vuelven como tarjetas de repaso. La biblioteca tiene ${books} libros y ${stories} historias cortas, con ${hours} horas de audio del ${firstLevel} al ${lastLevel}.`,
+      a: `Owloud es una app para iPhone que te enseña inglés con historias. Sigues una ruta de aprendizaje con cuentos cortos, gramática y ejercicios, y tienes una biblioteca de ${books} libros y ${stories} historias cortas, con ${hours} horas de audio del ${firstLevel} al ${lastLevel}. Mientras escuchas, el texto se ilumina palabra por palabra; tocas cualquier palabra para ver su traducción en tu idioma, y las que guardas vuelven como tarjetas de repaso.`,
+    },
+    {
+      q: "¿Qué es la ruta de aprendizaje?",
+      a: "Es el camino que sigues en Inicio: 8 niveles, del A1 al C1, con cuentos cortos y lecciones de gramática en orden. Cada capítulo de un cuento termina con preguntas de comprensión y ejercicios con sus palabras: unir parejas, armar frases y escribir palabras. Al terminar un nivel pasas al siguiente. Gratis avanzas 2 capítulos al día; con Owloud Pro no hay límite diario, vas en el orden que quieras y también practicas leyendo en voz alta.",
     },
     {
       q: "¿Owloud es gratis?",
-      a: `Sí, puedes empezar gratis. Tienes ${freeAdaptations} clásicos adaptados de principio a fin, el capítulo 1 de otros tres clásicos, 7 historias cortas completas que cambian cada semana, tarjetas, quizzes y hasta 50 palabras guardadas. Owloud Pro desbloquea todo lo demás.`,
+      a: `Sí, puedes empezar gratis. Cada día avanzas 2 capítulos en tu ruta de aprendizaje, y tienes el capítulo 1 de cada libro de la biblioteca, ${freeAdaptations} clásicos adaptados completos, 6 historias cortas que cambian cada semana, tarjetas y hasta 50 palabras guardadas. Owloud Pro quita los límites.`,
     },
     {
       q: "¿Qué incluye Owloud Pro?",
-      a: "Todos los capítulos de todos los libros y todas las historias cortas, palabras guardadas ilimitadas, descarga de capítulos para escuchar sin conexión y herramientas extra en las tarjetas, como velocidad de audio ajustable y notas personales. El plan anual incluye 3 días de prueba gratis que puedes cancelar en cualquier momento antes de que terminen.",
+      a: "Todos los capítulos de todos los libros y todas las historias cortas, la ruta de aprendizaje sin límite diario, incluida la lectura en voz alta, palabras guardadas y traducciones de frases sin límite, y extras en las tarjetas: voz natural, audio lento, notas personales y el modo «Solo inglés». El plan anual incluye 3 días de prueba gratis que puedes cancelar en cualquier momento antes de que terminen.",
     },
     {
       q: "¿Qué nivel necesito?",
-      a: `Ninguno en especial: hay historias y libros del ${firstLevel} al ${lastLevel}. Si estás empezando, las historias cortas de nivel ${firstLevel} son el mejor primer paso; si ya entiendes algo de inglés, prueba un clásico adaptado. Cuando un nivel se te haga fácil, pasa al siguiente.`,
+      a: `Ninguno en especial. Al empezar, Owloud te pregunta tu nivel y te pone en la parte de la ruta que te toca: desde el nivel 1 si estás empezando, o más adelante si ya sabes algo de inglés. La biblioteca tiene libros e historias del ${firstLevel} al ${lastLevel}, y puedes cambiar tu nivel cuando quieras en Ajustes.`,
     },
     {
       q: "¿Hay app para Android?",
@@ -169,7 +181,7 @@ const es = {
     },
     {
       q: "¿Qué idiomas puedo aprender con Owloud?",
-      a: "Owloud enseña inglés, con historias y libros desde principiante hasta avanzado. Por ahora las traducciones de palabras y frases están en español, así que es perfecta para hispanohablantes, y más adelante llegarán más idiomas.",
+      a: "Owloud enseña inglés, del nivel principiante al avanzado. La app y las traducciones de palabras y frases están en 7 idiomas: español, portugués, francés, italiano, japonés, coreano y chino tradicional.",
     },
     {
       q: "¿En qué se diferencia Owloud de Duolingo?",
@@ -185,7 +197,7 @@ const es = {
     },
     {
       q: "¿Cómo cancelo mi suscripción?",
-      a: "Las suscripciones las gestiona Apple. Puedes cancelar cuando quieras desde Perfil → Gestionar suscripción en la app, o en Ajustes del iPhone → tu nombre → Suscripciones, y conservas Pro hasta que termine el periodo.",
+      a: "Las suscripciones las gestiona Apple. Puedes cancelar cuando quieras: en la app, toca la insignia PRO arriba a la derecha en Inicio → Gestionar suscripción, o en Ajustes del iPhone → tu nombre → Suscripciones. Conservas Pro hasta que termine el periodo.",
     },
   ],
   // ─── Closing call to action ───
@@ -238,6 +250,14 @@ const en: typeof es = {
   featuresHint: "Tap a feature to see it in action.",
   featureTabs: [
     {
+      icon: "route",
+      shot: "path",
+      short: "Path",
+      title: "A learning path at your level",
+      text: "8 levels, from A1 to C1. In each lesson you listen to a short tale and practice its words: you build sentences, write words and answer questions.",
+      alt: "The learning path on Home: a level with its tales and grammar lessons",
+    },
+    {
       icon: "headphones",
       shot: "karaoke",
       short: "Karaoke",
@@ -250,7 +270,7 @@ const en: typeof es = {
       shot: "word",
       short: "Tap a word",
       title: "Tap any word",
-      text: "Spanish translation, pronunciation and audio in one tap — without ever leaving the story. You can translate the whole sentence too.",
+      text: "Translation into your language, pronunciation and audio in one tap — without ever leaving the story. You can translate the whole sentence too.",
       alt: "Tapping “drawing” shows “dibujo”, and the sentence below appears translated into Spanish",
     },
     {
@@ -313,19 +333,23 @@ const en: typeof es = {
   faqs: [
     {
       q: "What is Owloud?",
-      a: `Owloud is an iPhone app that teaches you English with audiobooks. You listen to stories narrated at your level while the text lights up word by word, tap any word to see its Spanish translation, and the words you save come back as review flashcards. The library has ${books} books and ${stories} short stories, with ${hours} hours of audio from ${firstLevel} to ${lastLevel}.`,
+      a: `Owloud is an iPhone app that teaches you English with stories. You follow a learning path of short tales, grammar and exercises, and there's a library of ${books} books and ${stories} short stories, with ${hours} hours of audio from ${firstLevel} to ${lastLevel}. As you listen, the text lights up word by word; tap any word to see its translation in your language, and the words you save come back as review flashcards.`,
+    },
+    {
+      q: "What is the learning path?",
+      a: "It's the path you follow on Home: 8 levels, from A1 to C1, with short tales and grammar lessons in order. Each chapter of a tale ends with comprehension questions and exercises with its words: matching pairs, building sentences and writing words. When you finish a level, you move on to the next. On the free plan you move 2 chapters ahead each day; with Owloud Pro there's no daily limit, you go in any order and you also practice reading aloud.",
     },
     {
       q: "Is Owloud free?",
-      a: `Yes, you can start for free. You get ${freeAdaptations} adapted classics from start to finish, chapter 1 of three other classics, 7 full short stories that change every week, flashcards, quizzes, and up to 50 saved words. Owloud Pro unlocks everything else.`,
+      a: `Yes, you can start for free. Each day you move 2 chapters ahead on your learning path, and you get chapter 1 of every book in the library, ${freeAdaptations} adapted classics from start to finish, 6 short stories that change every week, flashcards, and up to 50 saved words. Owloud Pro removes the limits.`,
     },
     {
       q: "What do I get with Owloud Pro?",
-      a: "Every chapter of every book and every short story, unlimited saved words, chapter downloads for offline listening, and extra flashcard tools like adjustable audio speed and personal notes. The yearly plan comes with a 3-day free trial you can cancel anytime before it ends.",
+      a: "Every chapter of every book and every short story, the learning path with no daily limit, reading aloud included, unlimited saved words and sentence translations, and flashcard extras: natural voice, slow audio, personal notes and the «English only» mode. The yearly plan comes with a 3-day free trial you can cancel anytime before it ends.",
     },
     {
       q: "What level do I need?",
-      a: `None in particular: there are stories and books from ${firstLevel} to ${lastLevel}. If you're just starting, the ${firstLevel} short stories are the best first step; if you already understand some English, try an adapted classic. When a level feels easy, move up to the next one.`,
+      a: `None in particular. When you start, Owloud asks your level and places you on the part of the path that fits you: level 1 if you're just starting, or further along if you already know some English. The library has books and stories from ${firstLevel} to ${lastLevel}, and you can change your level anytime in Settings.`,
     },
     {
       q: "Is there an Android app?",
@@ -333,7 +357,7 @@ const en: typeof es = {
     },
     {
       q: "What languages can I learn with Owloud?",
-      a: "Owloud teaches English, with stories and books from beginner to advanced. Word and sentence translations are currently in Spanish, so it's perfect for Spanish speakers — and more translation languages will come later.",
+      a: "Owloud teaches English, from beginner to advanced. The app and its word and sentence translations come in 7 languages: Spanish, Portuguese, French, Italian, Japanese, Korean and Traditional Chinese.",
     },
     {
       q: "How is Owloud different from Duolingo?",
@@ -349,7 +373,7 @@ const en: typeof es = {
     },
     {
       q: "How do I cancel my subscription?",
-      a: "Subscriptions are handled by Apple. You can cancel anytime from Profile → Manage subscription in the app, or in your iPhone's Settings → Apple ID → Subscriptions, and you keep Pro until the period ends.",
+      a: "Subscriptions are handled by Apple. You can cancel anytime: in the app, tap the PRO badge at the top right of Home → Manage subscription, or go to your iPhone's Settings → your name → Subscriptions. You keep Pro until the period ends.",
     },
   ],
   ctaTitle: "Which story will you start with?",

@@ -68,7 +68,7 @@ const es = {
   close: "Cerrar",
   listenTitle: "Escúchalo en Owloud",
   freeFullNote: "Gratis de principio a fin.",
-  storyNote: "Cada semana hay 7 historias gratis.",
+  storyNote: "Cada semana hay 6 historias gratis.",
 
   // ─── Closing call to action ───
   ctaTitle: "¿Ya sabes cuál escucharás primero?",
@@ -135,7 +135,7 @@ const en: typeof es = {
   close: "Close",
   listenTitle: "Listen on Owloud",
   freeFullNote: "Free from start to finish.",
-  storyNote: "7 stories are free every week.",
+  storyNote: "6 stories are free every week.",
 
   ctaTitle: "Know which one you'll hear first?",
   ctaText: "Download Owloud and start today with a story at your level, for free.",
