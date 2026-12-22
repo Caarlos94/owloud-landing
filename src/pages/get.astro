@@ -2,8 +2,11 @@
 // owloud.app/get — the link in the app's share captions. GitHub Pages can't
 // send a server redirect, so this page forwards to the App Store right away
 // with a meta refresh (plus a script for browsers that ignore it). The Open
-// Graph tags are for the link preview chat apps draw before anyone taps.
-const appStore = "https://apps.apple.com/us/app/owloud-learn-english/id6793253654";
+// Graph tags are for the link preview chat apps draw before anyone taps. The
+// campaign token (ct=app-share) lets App Analytics → Campaigns count the
+// downloads that came from what users shared, apart from the site's buttons.
+const appStore =
+  "https://apps.apple.com/app/apple-store/id6793253654?pt=129117256&ct=app-share&mt=8";
 const ogImage = new URL("/owloud-curious.png", Astro.site);
 ---
 

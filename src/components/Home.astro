@@ -10,6 +10,7 @@ import { catalogLevels } from "../data/library";
 import { shelfBooks, shelfLevels } from "../data/shelf";
 import { home } from "../i18n/home";
 import {
+  appStoreButtonUrl,
   appStoreUrl,
   homePath,
   libraryPath,
@@ -476,7 +477,7 @@ const schemas = [
 
       <div class="mt-2 flex flex-wrap justify-center gap-4 px-6">
         <a
-          href={appStoreUrl}
+          href={appStoreButtonUrl}
           target="_blank"
           rel="noopener noreferrer"
           class="flex h-14 items-center justify-center rounded-[12px] bg-green-primary px-10 text-[17px] font-bold text-white shadow-[0_10px_28px_-8px_rgba(23,129,96,0.6)] transition-transform duration-200 hover:-translate-y-0.5"
@@ -775,7 +776,7 @@ const schemas = [
 
       <div class="mt-12 flex justify-center">
         <a
-          href={appStoreUrl}
+          href={appStoreButtonUrl}
           target="_blank"
           rel="noopener noreferrer"
           class="flex h-14 items-center justify-center rounded-[12px] bg-green-primary px-10 text-[17px] font-bold text-white shadow-[0_10px_28px_-8px_rgba(23,129,96,0.6)] transition-transform duration-200 hover:-translate-y-0.5"

@@ -15,8 +15,15 @@ export const libraryPath: Record<Lang, string> = {
 // And the blog's front page
 export const blogPath: Record<Lang, string> = { es: "/blog/", en: "/en/blog/" };
 
+// The App Store page as search engines and AIs should cite it (the JSON-LD,
+// llms.txt)
 export const appStoreUrl =
   "https://apps.apple.com/us/app/owloud-learn-english/id6793253654";
+// What the site's download buttons open: the same page with an App Store
+// Connect campaign token (ct=web-landing), so App Analytics → Campaigns counts
+// the downloads that came from owloud.app
+export const appStoreButtonUrl =
+  "https://apps.apple.com/app/apple-store/id6793253654?pt=129117256&ct=web-landing&mt=8";
 
 // Each language written in itself, for the language menu
 export const languageNames: Record<Lang, string> = {

@@ -9,7 +9,7 @@ import "@fontsource/nunito/900.css"; // only the hero title (display type)
 import "@fontsource/lora/400.css";
 import "@fontsource/lora/400-italic.css";
 import {
-  appStoreUrl,
+  appStoreButtonUrl,
   blogPath,
   homePath,
   languageNames,
@@ -229,7 +229,7 @@ const ogImage = image ?? new URL("/owloud-curious.png", Astro.site);
 
           <!-- CTA: soft rectangle with a green glow under it -->
           <a
-            href={appStoreUrl}
+            href={appStoreButtonUrl}
             target="_blank"
             rel="noopener noreferrer"
             class="ml-1.5 flex h-11 items-center justify-center rounded-[12px] bg-green-primary px-4 text-[15px] font-bold text-white transition-transform duration-200 hover:-translate-y-0.5 lg:h-12 lg:px-6 lg:shadow-[0_10px_28px_-8px_rgba(23,129,96,0.6)]"

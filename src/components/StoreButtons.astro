@@ -8,7 +8,7 @@
 // turn it into a second button like the App Store one, linking to
 // https://play.google.com/store/apps/details?id=com.owloud.app
 import { home } from "../i18n/home";
-import { appStoreUrl, type Lang } from "../i18n/ui";
+import { appStoreButtonUrl, type Lang } from "../i18n/ui";
 
 interface Props {
   lang: Lang;
@@ -27,7 +27,7 @@ const storeButtonBig = "text-[21px] font-bold leading-tight tracking-tight";
 
 <div class:list={["flex flex-wrap items-center gap-x-5 gap-y-3", className]}>
   <a
-    href={appStoreUrl}
+    href={appStoreButtonUrl}
     target="_blank"
     rel="noopener noreferrer"
     class={`${storeButton} transition-transform duration-200 hover:-translate-y-0.5`}
