@@ -7,7 +7,8 @@
 // downloads that came from what users shared, apart from the site's buttons.
 const appStore =
   "https://apps.apple.com/app/apple-store/id6793253654?pt=129117256&ct=app-share&mt=8";
-const ogImage = new URL("/owloud-curious.png", Astro.site);
+// The site's Spanish card: most of what users share goes to Spanish speakers
+const ogImage = new URL("/og-es.jpg", Astro.site);
 ---
 
 <!doctype html>
@@ -21,6 +22,7 @@ const ogImage = new URL("/owloud-curious.png", Astro.site);
     <meta property="og:title" content="Owloud — Learn English with audiobooks" />
     <meta property="og:description" content="Audiobooks and short stories in English with synced text. Tap any word to see what it means." />
     <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:url" content={new URL("/get", Astro.site)} />
     <script is:inline define:vars={{ appStore }}>
       window.location.replace(appStore);

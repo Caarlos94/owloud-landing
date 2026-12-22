@@ -42,8 +42,9 @@ const langs: Lang[] = ["es", "en"];
 const langHref = (l: Lang) => alternates?.[l] ?? homePath[l];
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
-// ponytail: square mascot as OG image — swap for a 1200×630 branded image before launch
-const ogImage = image ?? new URL("/owloud-curious.png", Astro.site);
+// Link previews: the page's own picture (a blog post's), or the site's
+// 1200×630 card in the page's language (public/og-es.jpg, og-en.jpg)
+const ogImage = image ?? new URL(`/og-${lang}.jpg`, Astro.site);
 ---
 
 <!doctype html>
@@ -92,7 +93,7 @@ const ogImage = image ?? new URL("/owloud-curious.png", Astro.site);
         </>
       )
     }
-    <meta name="twitter:card" content={image ? "summary_large_image" : "summary"} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
