@@ -189,8 +189,16 @@ const schemas = [
       class="mx-auto grid max-w-6xl items-center gap-10 px-6 pb-20 pt-20 md:pt-28 lg:grid-cols-[3fr_2fr] lg:pt-40"
     >
       <div>
+        <!-- The welcome line over the title (as on iStoria's site), with the
+             name in green: the nav shows only the owl -->
+        <p class="text-[18px] font-bold text-green-dark lg:text-[20px]">
+          <!-- Explicit space: Astro drops the line break between the spans -->
+          {t.heroWelcome} <span class="text-green-primary">Owloud</span>{" "}<span
+            aria-hidden="true">👋</span
+          >
+        </p>
         <h1
-          class="mt-5 text-[clamp(42px,5.6vw,64px)] font-black leading-[1.02] tracking-[-0.03em] text-green-dark"
+          class="mt-4 text-[clamp(42px,5.6vw,64px)] font-black leading-[1.02] tracking-[-0.03em] text-green-dark"
         >
           <!-- The space keeps the title's words apart for crawlers, which
                ignore the line break that `block` draws -->

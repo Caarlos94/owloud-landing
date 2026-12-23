@@ -46,6 +46,7 @@ const es = {
   title: "Owloud — Aprende inglés con audiolibros",
   description:
     "Escucha audiolibros en inglés con el texto sincronizado estilo karaoke, toca cualquier palabra para ver su traducción y domina tu vocabulario con tarjetas inteligentes.",
+  navHome: "Inicio",
   navFeatures: "Funciones",
   navBlog: "Blog",
   navLibrary: "Biblioteca",
@@ -72,6 +73,7 @@ const en: typeof es = {
   title: "Owloud — Learn English with audiobooks",
   description:
     "Listen to audiobooks with karaoke-style synced text, tap any word for its meaning, and master your vocabulary with smart flashcards.",
+  navHome: "Home",
   navFeatures: "Features",
   navBlog: "Blog",
   navLibrary: "Library",

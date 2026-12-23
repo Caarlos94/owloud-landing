@@ -20,6 +20,8 @@ const es = {
   // The accent goes on its own line in green; its last word gets the amber swoosh.
   // Spanish titles take a capital on the first word only (the English one is
   // in Title Case, as English display titles are)
+  // The line over the title; the markup adds the name in green and the 👋
+  heroWelcome: "Bienvenido a",
   heroTitle: "Aprende inglés",
   heroAccent: "escuchando historias",
   heroText:
@@ -276,6 +278,7 @@ const es = {
 
 // `typeof es` makes TypeScript flag a key missing from the English copy
 const en: typeof es = {
+  heroWelcome: "Welcome to",
   heroTitle: "Learn English",
   heroAccent: "by Listening to Stories",
   heroText:

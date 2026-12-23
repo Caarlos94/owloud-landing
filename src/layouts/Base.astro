@@ -58,6 +58,18 @@ const favicon = await getImage({ src: mascot, width: 96, height: 96, format: "pn
 // The footer's blog column: the three newest articles in this language
 const latestPosts = (await blogPosts(lang)).slice(0, 3);
 const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
+
+// The nav's links. The one for the page you're on turns green with a line
+// under it (as on iStoria's site). Trailing slashes are trimmed so /blog and
+// /blog/ match alike; Features is a section of the home, so it never lights up.
+const trimSlash = (path: string) => path.replace(/\/+$/, "");
+const here = trimSlash(Astro.url.pathname);
+const navLinks = [
+  { href: homePath[lang], label: t.navHome, active: here === trimSlash(homePath[lang]) },
+  { href: `${homePath[lang]}#features`, label: t.navFeatures, active: false },
+  { href: libraryPath[lang], label: t.navLibrary, active: here === trimSlash(libraryPath[lang]) },
+  { href: blogPath[lang], label: t.navBlog, active: here.startsWith(trimSlash(blogPath[lang])) },
+];
 ---
 
 <!doctype html>
@@ -132,35 +144,43 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
         class="mx-auto flex h-[59px] items-center justify-between border border-transparent px-4 transition-[background-color,border-color,box-shadow] duration-300 data-scrolled:border-b-green-dark/10 data-scrolled:bg-white/90 data-scrolled:backdrop-blur-md lg:h-[70px] lg:max-w-6xl lg:rounded-full lg:px-[21px] lg:data-scrolled:border-green-dark/10 lg:data-scrolled:bg-white/80 lg:data-scrolled:shadow-[0_10px_30px_-12px_rgba(6,60,49,0.18)]"
       >
         <div class="flex items-center gap-10">
-          <!-- Logo -->
-          <a href={homePath[lang]} class="flex items-center gap-2">
+          <!-- Logo: the owl alone; the home's hero says the name
+               («Bienvenido a Owloud 👋»), and the alt names the link -->
+          <a href={homePath[lang]} class="flex items-center">
             <Image
               src={mascot}
-              alt=""
-              width={36}
-              height={36}
+              alt="Owloud"
+              width={48}
+              height={48}
               densities={[1, 2, 3]}
               loading="eager"
-              class="h-9 w-9"
+              class="h-10 w-10 lg:h-12 lg:w-12"
             />
-            <span class="text-[22px] font-extrabold tracking-tight text-green-dark"
-              >Owloud</span
-            >
           </a>
 
-          <!-- Links — hidden on phones and tablets, visible from lg: up -->
+          <!-- Links — hidden on phones and tablets, visible from lg: up.
+               The 2 px line under each is transparent until its page is
+               open; the top padding matches the line so the text stays
+               centred on the owl. -->
           <div
-            class="hidden items-center gap-8 text-[16px] font-semibold text-green-dark lg:flex"
+            class="hidden items-center gap-8 text-[16px] font-bold text-green-dark lg:flex"
           >
-            <a href={`${homePath[lang]}#features`} class="hover:text-green-ink"
-              >{t.navFeatures}</a
-            >
-            <a href={libraryPath[lang]} class="hover:text-green-ink"
-              >{t.navLibrary}</a
-            >
-            <a href={blogPath[lang]} class="hover:text-green-ink"
-              >{t.navBlog}</a
-            >
+            {
+              navLinks.map((link) => (
+                <a
+                  href={link.href}
+                  aria-current={link.active ? "page" : undefined}
+                  class:list={[
+                    "border-b-2 pb-[5px] pt-[7px] transition-colors duration-200",
+                    link.active
+                      ? "border-green-primary text-green-primary"
+                      : "border-transparent hover:text-green-ink",
+                  ]}
+                >
+                  {link.label}
+                </a>
+              ))
+            }
           </div>
         </div>
 
