@@ -4,6 +4,7 @@
 // copy. The owl sits outside the panel because the panel clips the covers at
 // its edges.
 import { Image } from "astro:assets";
+import AppRating from "./AppRating.astro";
 import StoreButtons from "./StoreButtons.astro";
 import mascot from "../assets/owloud-mascot.png";
 import { libraryItem } from "../data/library";
@@ -99,7 +100,8 @@ const fan = [
           {text}
         </p>
         <StoreButtons lang={lang} class="mt-8 justify-center" />
-        <p class="mt-4 text-balance text-sm font-bold text-green-dark/80">
+        <AppRating lang={lang} class="mt-5 items-center" />
+        <p class="mt-3 text-balance text-sm font-bold text-green-dark/80">
           {home[lang].heroNote}
         </p>
       </div>

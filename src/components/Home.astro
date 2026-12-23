@@ -3,9 +3,14 @@
 // and src/pages/en/index.astro (English). All copy lives in i18n/home.ts.
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
+import AppRating from "./AppRating.astro";
 import ClosingCta from "./ClosingCta.astro";
+import LearningPath from "./LearningPath.astro";
+import LevelTest from "./LevelTest.astro";
+import ListenDemo from "./ListenDemo.astro";
 import StoreButtons from "./StoreButtons.astro";
 import heroPlayer from "../assets/hero-player.png";
+import curiousOwl from "../assets/owloud-curious.png";
 import { catalogLevels } from "../data/library";
 import { shelfBooks, shelfLevels } from "../data/shelf";
 import { home } from "../i18n/home";
@@ -61,6 +66,31 @@ const featureTabs = t.featureTabs.filter(
 // listenCycle must match the seconds in the words' animate-[kw_4.9s_…] class.
 const listenWords = "Alice was beginning to get very tired".split(" ");
 const listenCycle = 4.9;
+
+// The hero's karaoke card: a line of the demo chapter (Alice, chapter 1) lit
+// one word at a time. kw-line (global.css) lights a word for 1/12 of its
+// cycle, so ten words step by step leave two slots of rest at the end; the
+// "de repente" tip over the first word (tip, same cycle) appears as it lights.
+// It sits on the first word so it rises over the card's edge and never hides
+// a line of the text. heroCycle must match the seconds in the
+// animate-[kw-line_7.2s_…] classes.
+const heroWords = "Suddenly, a White Rabbit with pink eyes ran past her.".split(
+  " ",
+);
+const heroTapped = 0;
+const heroCycle = 7.2;
+
+// The app's languages for the languages band, each in its own words
+// (lib/languages.ts in the app, `learnEnglish`; no flags on purpose)
+const appLanguages = [
+  ["es", "Aprender inglés en español"],
+  ["pt", "Aprender inglês em português"],
+  ["fr", "Apprendre l’anglais en français"],
+  ["it", "Imparare l’inglese in italiano"],
+  ["ja", "日本語で英語を学ぶ"],
+  ["ko", "한국어로 영어 배우기"],
+  ["zh-Hant", "用繁體中文學英文"],
+];
 
 // Icons for the feature showcase and the "why" cards (Lucide, ISC): the SVG
 // paths of each, by the name home.ts uses
@@ -148,7 +178,9 @@ const schemas = [
 
 <Base lang={lang} alternates={homePath}>
   <script type="application/ld+json" set:html={JSON.stringify(schemas)} />
-  <main class="overflow-x-hidden">
+  <!-- clip, not hidden: hidden makes <main> a scroll box, and the demo's
+       controls and the FAQ's side column (sticky) would stop sticking -->
+  <main class="overflow-x-clip">
     <!-- ─── Hero ────────────────────────────────────────────────────────── -->
     <!-- Wider than the other sections (6xl, like the nav) so the big title has
          room; from lg: up the text gets 3/5 of it and the phone picture 2/5
@@ -192,7 +224,8 @@ const schemas = [
           {t.heroText}
         </p>
         <StoreButtons lang={lang} class="mt-8" />
-        <p class="mt-4 text-sm font-bold text-green-dark/80">
+        <AppRating lang={lang} class="mt-5" />
+        <p class="mt-3 text-sm font-bold text-green-dark/80">
           {t.heroNote}
         </p>
       </div>
@@ -255,50 +288,67 @@ const schemas = [
             width={130}
             height={195}
             densities={[1, 2]}
-            class={`${heroCover} right-[1cqw] top-[30cqw] rotate-8`}
+            class={`${heroCover} right-[1cqw] top-[40cqw] rotate-8`}
           />
 
-          <!-- Synced text: speaker + a moving waveform -->
+          <!-- Synced text: a line of the demo chapter lit word by word, and
+               the translation of its first word popping up over it, as in the
+               player -->
           <div
-            class={`${heroCard} right-0 top-[5cqw] flex items-center gap-[2.4cqw] px-[3cqw] py-[2.4cqw] motion-safe:animate-[bob_5s_ease-in-out_infinite]`}
+            class={`${heroCard} right-0 top-[6cqw] w-[47cqw] px-[3.4cqw] pb-[2.6cqw] pt-[3cqw] motion-safe:animate-[bob_5s_ease-in-out_infinite]`}
           >
-            <span
-              class="grid size-[8cqw] place-items-center rounded-full bg-amber text-white"
-            >
-              <!-- Volume icon (Lucide, ISC) -->
-              <svg
-                viewBox="0 0 24 24"
-                class="size-[4.6cqw]"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.4"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path
-                  d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
-                ></path>
-                <path d="M16 9a5 5 0 0 1 0 6"></path>
-                <path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path>
-              </svg>
-            </span>
-            <span>
-              <span
-                class="block text-[3.3cqw] font-extrabold leading-tight text-green-dark"
-                >{t.heroSync}</span
-              >
-              <span class="mt-[1.2cqw] flex h-[3.6cqw] items-end gap-[0.8cqw]">
-                {
-                  [0, 0.35, 0.7, 0.2, 0.5, 0.1].map((delay) => (
+            <p lang="en" class="font-lora text-[3.9cqw] leading-[1.6] text-neutral-700">
+              {
+                heroWords.map((word, i) => (
+                  <>
                     <span
-                      class="h-full w-[0.9cqw] origin-bottom rounded-full bg-amber motion-safe:animate-[wv_1.1s_ease-in-out_infinite]"
-                      style={`animation-delay: ${delay}s`}
-                    />
-                  ))
-                }
+                      class:list={[
+                        "relative -mx-[0.5cqw] rounded-[1cqw] px-[0.5cqw]",
+                        "motion-safe:animate-[kw-line_7.2s_linear_infinite]",
+                        i === heroTapped &&
+                          "font-semibold motion-reduce:bg-amber motion-reduce:text-white",
+                      ]}
+                      style={`animation-delay: ${((i * heroCycle) / 12).toFixed(2)}s`}
+                    >
+                      {word}
+                      {i === heroTapped && (
+                        <span
+                          lang="es"
+                          class="absolute bottom-[calc(100%+1.2cqw)] left-[-0.6cqw] origin-bottom-left whitespace-nowrap rounded-[2cqw] bg-green-primary px-[2.2cqw] py-[0.6cqw] font-nunito text-[3.4cqw] font-extrabold text-white shadow-[0_0.8cqw_0_var(--color-green-dark)] motion-safe:animate-[tip_7.2s_ease-out_infinite]"
+                        >
+                          de repente
+                        </span>
+                      )}
+                    </span>{" "}
+                  </>
+                ))
+              }
+            </p>
+            <p
+              class="mt-[2cqw] flex items-center gap-[1.6cqw] border-t-2 border-dashed border-green-dark/15 pt-[2cqw] text-[3cqw] font-extrabold text-green-dark"
+            >
+              <span
+                class="grid size-[5.6cqw] shrink-0 place-items-center rounded-full bg-amber text-white"
+              >
+                <!-- Volume icon (Lucide, ISC) -->
+                <svg
+                  viewBox="0 0 24 24"
+                  class="size-[3.4cqw]"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+                  ></path>
+                  <path d="M16 9a5 5 0 0 1 0 6"></path>
+                </svg>
               </span>
-            </span>
+              {t.heroSync}
+            </p>
           </div>
 
           <!-- Level range -->
@@ -365,6 +415,9 @@ const schemas = [
         }
       </ul>
     </div>
+
+    <!-- ─── Listening demo ──────────────────────────────────────────────── -->
+    <ListenDemo lang={lang} />
 
     <!-- ─── Level shelf ─────────────────────────────────────────────────── -->
     <!-- The level pills filter the covers (script below). The row scrolls
@@ -492,6 +545,10 @@ const schemas = [
         </a>
       </div>
     </section>
+
+    <!-- ─── Learning path and level test ───────────────────────────────── -->
+    <LearningPath lang={lang} />
+    <LevelTest lang={lang} />
 
     <!-- ─── Interactive feature showcase ────────────────────────────────── -->
     <section id="features" class="border-y-2 border-green-dark bg-green-light">
@@ -786,6 +843,32 @@ const schemas = [
       </div>
     </section>
 
+    <!-- ─── The app's languages ─────────────────────────────────────────── -->
+    <!-- Each chip says "learn English in <language>" in that language, with
+         its lang attribute so it's read and drawn in the right script -->
+    <section class="border-y-2 border-green-darker bg-green-dark px-6 py-16">
+      <div class="mx-auto max-w-3xl text-center">
+        <h2
+          class="text-[clamp(28px,3.6vw,40px)] font-black leading-tight text-white"
+        >
+          {t.langsTitle}
+        </h2>
+        <p class="mt-3 text-[17px] text-green-light">{t.langsText}</p>
+      </div>
+      <ul class="mx-auto mt-9 flex max-w-4xl flex-wrap justify-center gap-3">
+        {
+          appLanguages.map(([code, phrase]) => (
+            <li
+              lang={code}
+              class="rounded-full border-2 border-green-darker bg-white px-5 py-2.5 text-[16px] font-extrabold text-green-dark shadow-[0_4px_0_0_var(--color-green-darker)]"
+            >
+              {phrase}
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
     <!-- ─── Reviews marquee ─────────────────────────────────────────────── -->
     <!-- Disabled until we have real reviews — these were placeholder testimonials.
     <section id="reviews" class="border-b-2 border-green-darker bg-green-dark">
@@ -821,13 +904,37 @@ const schemas = [
     <ClosingCta lang={lang} title={t.ctaTitle} text={t.ctaText} />
 
     <!-- ─── FAQ ─────────────────────────────────────────────────────────── -->
-    <section id="faq" class="mx-auto max-w-3xl px-6 py-16">
-      <h2
-        class="text-center text-[clamp(26px,3.4vw,38px)] font-extrabold leading-tight text-green-dark"
-      >
-        {t.faqTitle}
-      </h2>
-      <div class="mt-8 space-y-4">
+    <!-- From lg: up two columns: the title, the owl and the way to ask
+         something else stay in view (sticky) beside the answers -->
+    <section
+      id="faq"
+      class="mx-auto grid max-w-6xl scroll-mt-24 gap-8 px-6 py-16 lg:grid-cols-[1fr_2fr] lg:gap-14"
+    >
+      <div class="text-center lg:sticky lg:top-28 lg:self-start lg:text-left">
+        <h2
+          class="text-[clamp(26px,3.4vw,38px)] font-extrabold leading-tight text-green-dark"
+        >
+          {t.faqTitle}
+        </h2>
+        <p class="mx-auto mt-3 max-w-md text-[17px] lg:mx-0">{t.faqIntro}</p>
+        <Image
+          src={curiousOwl}
+          alt=""
+          width={200}
+          densities={[1, 2]}
+          class="mx-auto mt-6 hidden w-[200px] lg:mx-0 lg:block"
+        />
+        <p class="mt-6 text-[17px] font-extrabold text-green-dark">
+          {t.faqMore}
+          <a
+            href="/support"
+            class="ml-1 text-green-primary underline decoration-2 underline-offset-4 hover:text-green-dark"
+          >
+            {t.faqContact}
+          </a>
+        </p>
+      </div>
+      <div class="space-y-4">
         {
           faqs.map((f) => (
             <details class="card-sticker group px-6 py-4">

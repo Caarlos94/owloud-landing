@@ -1,0 +1,46 @@
+---
+// The App Store rating under the download buttons: stars and the average on
+// one line, how many ratings under it (one line alone wraps on a phone),
+// linking to the listing. Left out while there's no
+// rating worth showing (data/appRating.ts).
+import { appRating } from "../data/appRating";
+import { home } from "../i18n/home";
+import { appStoreButtonUrl, type Lang } from "../i18n/ui";
+
+interface Props {
+  lang: Lang;
+  class?: string;
+}
+
+const { lang, class: className } = Astro.props;
+const rating = await appRating();
+const average = rating?.average.toLocaleString(lang === "es" ? "es-MX" : "en-US", {
+  minimumFractionDigits: 1,
+  maximumFractionDigits: 1,
+});
+---
+
+{
+  rating && (
+    <a
+      href={appStoreButtonUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={home[lang].ratingLabel(average!, rating.count)}
+      class:list={[
+        "group inline-flex flex-col gap-0.5 text-green-dark",
+        className,
+      ]}
+    >
+      <span class="flex items-center gap-2">
+        <span class="text-[17px] tracking-[2px] text-amber" aria-hidden="true">
+          ★★★★★
+        </span>
+        <span class="text-[17px] font-extrabold">{average}</span>
+      </span>
+      <span class="text-sm font-bold text-green-dark/80 group-hover:underline">
+        {home[lang].ratingCount(rating.count)}
+      </span>
+    </a>
+  )
+}

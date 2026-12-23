@@ -1,0 +1,436 @@
+---
+// The home page's listening demo: the opening of a real chapter with its
+// karaoke text, as the app plays it. Tapping a word pauses the audio and
+// shows its translation in the language picked at the top. The audio, the
+// timed words and the translations come from scripts/build-demo.mjs
+// (public/demo/ and src/data/demo.json); nothing is fetched until play.
+import { Image } from "astro:assets";
+import demo from "../data/demo.json";
+import { libraryItem } from "../data/library";
+import { home } from "../i18n/home";
+import { appStoreButtonUrl, type Lang } from "../i18n/ui";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = home[lang];
+const book = libraryItem(demo.book);
+
+// The translation languages, each written in itself, in the app's order.
+// The script picks the visitor's browser language when it's one of them.
+const languages = [
+  ["es", "Español"],
+  ["pt", "Português"],
+  ["fr", "Français"],
+  ["it", "Italiano"],
+  ["ja", "日本語"],
+  ["ko", "한국어"],
+  ["zh-Hant", "繁體中文"],
+];
+
+// A word is [text, start, end, lookup key]; names have no key and can't be
+// tapped, as in the app. The chapter heading is the words up to the first
+// that ends a sentence ("Chapter 1 Down the Rabbit Hole."), drawn apart.
+const words = demo.words as [string, number, number, string?][];
+const titleEnd = words.findIndex(([text]) => /[.!?]$/.test(text)) + 1;
+const clipTime = `0:${String(demo.seconds).padStart(2, "0")}`;
+
+const wordClass =
+  "-mx-[3px] rounded-md px-[3px] transition-colors duration-150 data-on:bg-amber data-on:text-white";
+---
+
+<section id="demo" class="mx-auto max-w-6xl scroll-mt-24 px-6 py-20">
+  <div class="mx-auto max-w-3xl text-center">
+    <h2
+      class="text-[clamp(30px,4vw,48px)] font-black leading-tight tracking-[-0.02em] text-green-dark"
+    >
+      {t.demoTitle}
+    </h2>
+    <p class="mt-4 text-[17px] md:text-[19px]">{t.demoText}</p>
+  </div>
+
+  <div
+    data-demo
+    class="card-sticker relative mx-auto mt-10 max-w-3xl shadow-sticker-xl"
+  >
+    <!-- Top bar: the book, and the language the words translate into -->
+    <div class="flex items-center gap-3 border-b-2 border-green-dark px-4 py-3 sm:px-5">
+      <Image
+        src={book.cover}
+        alt=""
+        width={40}
+        height={60}
+        densities={[1, 2]}
+        class="aspect-[2/3] w-10 shrink-0 rounded-md object-cover"
+      />
+      <div class="min-w-0 flex-1">
+        <p class="line-clamp-2 text-[16px] font-extrabold leading-tight text-green-dark">
+          {book.title}
+        </p>
+        <p class="text-sm font-semibold">{t.demoChapter} · {book.level}</p>
+      </div>
+      <label class="flex items-center gap-2 text-sm font-bold text-green-dark">
+        <span class="hidden sm:inline">{t.demoTranslation}</span>
+        <span class="relative">
+          <select
+            data-demo-lang
+            aria-label={t.demoTranslation}
+            class="h-11 cursor-pointer appearance-none rounded-full border-2 border-green-dark bg-white pl-3.5 pr-9 text-[15px] font-bold text-green-dark shadow-sticker-sm"
+          >
+            {
+              languages.map(([code, name]) => (
+                <option value={code} lang={code}>
+                  {name}
+                </option>
+              ))
+            }
+          </select>
+          <!-- Chevron (Lucide, ISC) -->
+          <svg
+            viewBox="0 0 24 24"
+            class="pointer-events-none absolute right-3 top-1/2 size-4 -translate-y-1/2"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </span>
+      </label>
+    </div>
+
+    <!-- The text. Positioned, so the word card can sit under a tapped word. -->
+    <div
+      data-demo-text
+      class="relative px-5 py-6 font-lora text-[18px] leading-[1.7] text-neutral-700 sm:px-8 sm:text-[19px] sm:leading-[1.8] md:px-10 md:text-[21px]"
+    >
+      {
+        [words.slice(0, titleEnd), words.slice(titleEnd)].map((part, p) => (
+          <p
+            class:list={[
+              p === 0 &&
+                "mb-3 font-nunito text-[20px] font-extrabold leading-snug text-green-dark sm:text-[22px] md:text-[24px]",
+            ]}
+          >
+            {part.map(([text, , , key], j) => {
+              const i = p === 0 ? j : titleEnd + j;
+              return (
+                <>
+                  {key ? (
+                    <button
+                      type="button"
+                      data-w={i}
+                      data-key={key}
+                      class={`${wordClass} cursor-pointer hover:bg-green-light data-picked:bg-green-primary data-picked:text-white`}
+                    >
+                      {text}
+                    </button>
+                  ) : (
+                    <span data-w={i} class={wordClass}>
+                      {text}
+                    </span>
+                  )}{" "}
+                </>
+              );
+            })}
+          </p>
+        ))
+      }
+
+      <!-- The tapped word's card -->
+      <div
+        data-demo-pop
+        role="status"
+        hidden
+        class="absolute z-30 w-max min-w-[150px] max-w-[260px] rounded-2xl border-2 border-green-dark bg-white px-4 py-3 font-nunito shadow-sticker"
+      >
+        <p class="flex items-baseline gap-2">
+          <span data-pop-word class="font-lora text-[20px] font-bold leading-tight text-green-dark"
+          ></span>
+          <span data-pop-pos class="text-[13px] font-bold text-green-primary"></span>
+        </p>
+        <p
+          data-pop-tr
+          class="mt-1 text-[19px] font-extrabold leading-snug text-amber-text"
+        >
+        </p>
+      </div>
+    </div>
+
+    <!-- Controls: play/pause, the progress (a tap seeks) and the time. Sticky,
+         so on a phone, where the text is taller than the screen, the play
+         button stays at the bottom while the card is in view. -->
+    <div
+      data-demo-controls
+      class="sticky bottom-0 z-20 flex items-center gap-4 rounded-b-[14px] border-t-2 border-green-dark bg-white px-4 py-4 sm:px-5"
+    >
+      <button
+        type="button"
+        data-demo-play
+        aria-label={t.demoPlay}
+        data-label-play={t.demoPlay}
+        data-label-pause={t.demoPause}
+        class="grid size-14 shrink-0 cursor-pointer place-items-center rounded-full border-2 border-green-dark bg-green-primary text-white shadow-sticker-sm transition-transform hover:-translate-y-0.5"
+      >
+        <svg data-icon-play viewBox="0 0 24 24" class="ml-1 size-6" fill="currentColor" aria-hidden="true">
+          <path d="M6 4.5v15l13-7.5z"></path>
+        </svg>
+        <svg data-icon-pause viewBox="0 0 24 24" class="hidden size-6" fill="currentColor" aria-hidden="true">
+          <rect x="6" y="4.5" width="4" height="15" rx="1.2"></rect>
+          <rect x="14" y="4.5" width="4" height="15" rx="1.2"></rect>
+        </svg>
+      </button>
+      <div class="min-w-0 flex-1">
+        <div
+          data-demo-track
+          class="relative h-2.5 cursor-pointer overflow-hidden rounded-full bg-green-dark/10"
+        >
+          <div data-demo-bar class="h-full w-0 rounded-full bg-amber"></div>
+        </div>
+        <p class="mt-1.5 flex justify-between text-[13px] font-bold text-green-dark/70">
+          <span data-demo-time>0:00</span>
+          <span>{clipTime}</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- When the clip ends: the cliffhanger and the way to the rest. The
+         message sticks near the middle of the screen, since on a phone the
+         card is taller than the screen. -->
+    <div
+      data-demo-end
+      hidden
+      class="absolute inset-0 z-40 rounded-[14px] bg-white/92 p-6 text-center backdrop-blur-sm"
+    >
+      <div class="sticky top-[max(96px,calc(50vh-130px))] mx-auto max-w-sm">
+        <p class="text-[26px] font-black leading-tight text-green-dark">
+          {t.demoEndTitle}
+        </p>
+        <p class="mt-2 text-[17px] font-semibold">{t.demoEndText}</p>
+        <div class="mt-6 flex flex-wrap justify-center gap-3">
+          <a
+            href={appStoreButtonUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex h-12 items-center justify-center rounded-[12px] bg-green-primary px-6 text-[16px] font-bold text-white shadow-[0_10px_28px_-8px_rgba(23,129,96,0.6)]"
+          >
+            {t.demoEndCta}
+          </a>
+          <button
+            type="button"
+            data-demo-replay
+            class="flex h-12 cursor-pointer items-center justify-center rounded-[12px] border-2 border-green-dark bg-white px-5 text-[16px] font-bold text-green-dark shadow-sticker-sm hover:bg-green-light"
+          >
+            {t.demoReplay}
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <audio data-demo-audio src={demo.audio} preload="none"></audio>
+  </div>
+
+  <p
+    class="mt-6 flex items-center justify-center gap-2 text-[15px] font-bold text-green-dark/80"
+  >
+    <!-- Pointer (Lucide, ISC) -->
+    <svg
+      viewBox="0 0 24 24"
+      class="size-5"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M22 14a8 8 0 0 1-8 8"></path>
+      <path d="M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2"></path>
+      <path d="M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1"></path>
+      <path d="M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10"></path>
+      <path
+        d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"
+      ></path>
+    </svg>
+    {t.demoHint}
+  </p>
+
+  <!-- What the script needs: the parts of speech in the page's language -->
+  <script type="application/json" data-demo-pos set:html={JSON.stringify(t.demoPos)} />
+</section>
+
+<script>
+  // ─── Listening demo ───
+  // A requestAnimationFrame loop reads the audio's clock while it plays and
+  // lights the word being read; a tap on a word pauses and shows its card.
+  import demo from "../data/demo.json";
+
+  type Word = [string, number, number, string?];
+  type Entry = { pos: string; tr: Record<string, string> };
+
+  const root = document.querySelector<HTMLElement>("[data-demo]");
+  if (root) {
+    const words = demo.words as Word[];
+    const entries = demo.entries as Record<string, Entry>;
+    const pos: Record<string, string> = JSON.parse(
+      document.querySelector("[data-demo-pos]")?.textContent ?? "{}",
+    );
+    const audio = root.querySelector<HTMLAudioElement>("[data-demo-audio]")!;
+    const text = root.querySelector<HTMLElement>("[data-demo-text]")!;
+    const wordEls = [...root.querySelectorAll<HTMLElement>("[data-w]")];
+    const play = root.querySelector<HTMLButtonElement>("[data-demo-play]")!;
+    const iconPlay = play.querySelector("[data-icon-play]")!;
+    const iconPause = play.querySelector("[data-icon-pause]")!;
+    const track = root.querySelector<HTMLElement>("[data-demo-track]")!;
+    const bar = root.querySelector<HTMLElement>("[data-demo-bar]")!;
+    const time = root.querySelector<HTMLElement>("[data-demo-time]")!;
+    const end = root.querySelector<HTMLElement>("[data-demo-end]")!;
+    const pop = root.querySelector<HTMLElement>("[data-demo-pop]")!;
+    const select = root.querySelector<HTMLSelectElement>("[data-demo-lang]")!;
+    const controls = root.querySelector<HTMLElement>("[data-demo-controls]")!;
+
+    // The browser's language when it's one of the seven, Spanish otherwise
+    const offered = [...select.options].map((o) => o.value);
+    const browserLang = navigator.languages
+      .map((l) => (l.toLowerCase().startsWith("zh") ? "zh-Hant" : l.slice(0, 2)))
+      .find((l) => offered.includes(l));
+    select.value = browserLang ?? "es";
+
+    // ─── Karaoke ───
+    // A word stays lit from its start until the next one starts, or a moment
+    // after its end when a pause follows
+    let lit = -1;
+    const light = (i: number) => {
+      if (i === lit) return;
+      wordEls[lit]?.removeAttribute("data-on");
+      wordEls[i]?.setAttribute("data-on", "");
+      lit = i;
+    };
+    const wordAt = (t: number) => {
+      for (let i = words.length - 1; i >= 0; i--) {
+        if (words[i][1] <= t) {
+          const next = words[i + 1]?.[1] ?? Infinity;
+          return t < Math.min(next, words[i][2] + 0.4) ? i : -1;
+        }
+      }
+      return -1;
+    };
+    const clock = (s: number) => `0:${String(Math.floor(s)).padStart(2, "0")}`;
+    const draw = () => {
+      const t = audio.currentTime;
+      light(wordAt(t));
+      bar.style.width = `${Math.min(100, (t / demo.seconds) * 100)}%`;
+      time.textContent = clock(t);
+    };
+    let frame = 0;
+    const loop = () => {
+      draw();
+      frame = requestAnimationFrame(loop);
+    };
+
+    const setPlaying = (playing: boolean) => {
+      iconPlay.classList.toggle("hidden", playing);
+      iconPause.classList.toggle("hidden", !playing);
+      play.setAttribute(
+        "aria-label",
+        (playing ? play.dataset.labelPause : play.dataset.labelPlay) ?? "",
+      );
+    };
+    audio.addEventListener("play", () => {
+      setPlaying(true);
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(loop);
+    });
+    audio.addEventListener("pause", () => {
+      setPlaying(false);
+      cancelAnimationFrame(frame);
+      draw();
+    });
+    audio.addEventListener("ended", () => {
+      light(-1);
+      end.hidden = false;
+      end.querySelector<HTMLElement>("[data-demo-replay]")?.focus({ preventScroll: true });
+    });
+
+    play.addEventListener("click", () => {
+      if (audio.paused) {
+        closeCard();
+        audio.play().catch(() => setPlaying(false));
+      } else audio.pause();
+    });
+
+    // A tap on the bar jumps there. Before the first play the file isn't
+    // loaded (preload="none"), so the time is set once it is.
+    track.addEventListener("click", (e) => {
+      const rect = track.getBoundingClientRect();
+      const to = ((e.clientX - rect.left) / rect.width) * demo.seconds;
+      if (audio.readyState === 0) {
+        audio.addEventListener("loadedmetadata", () => (audio.currentTime = to), {
+          once: true,
+        });
+        audio.load();
+      } else audio.currentTime = to;
+      end.hidden = true;
+      draw();
+    });
+
+    root.querySelector("[data-demo-replay]")?.addEventListener("click", () => {
+      end.hidden = true;
+      audio.currentTime = 0;
+      audio.play();
+    });
+
+    // ─── Word card ───
+    let picked: HTMLElement | undefined;
+    const closeCard = () => {
+      pop.hidden = true;
+      picked?.removeAttribute("data-picked");
+      picked = undefined;
+    };
+    const showCard = (word: HTMLElement) => {
+      const entry = entries[word.dataset.key ?? ""];
+      if (!entry) return;
+      closeCard();
+      picked = word;
+      word.setAttribute("data-picked", "");
+      pop.querySelector("[data-pop-word]")!.textContent = word.dataset.key!;
+      pop.querySelector("[data-pop-pos]")!.textContent = pos[entry.pos] ?? "";
+      const tr = pop.querySelector<HTMLElement>("[data-pop-tr]")!;
+      tr.textContent = entry.tr[select.value] ?? entry.tr.es;
+      tr.lang = select.value;
+      pop.hidden = false;
+      // Under the word, centered on it, kept inside the text box; over it
+      // when there's no room left above the controls or the screen's edge
+      const left = word.offsetLeft + word.offsetWidth / 2 - pop.offsetWidth / 2;
+      const max = text.clientWidth - pop.offsetWidth - 8;
+      pop.style.left = `${Math.max(8, Math.min(left, max))}px`;
+      const bottom = Math.min(window.innerHeight, controls.getBoundingClientRect().top);
+      const below = word.getBoundingClientRect().bottom + 6 + pop.offsetHeight <= bottom;
+      pop.style.top = below
+        ? `${word.offsetTop + word.offsetHeight + 6}px`
+        : `${word.offsetTop - pop.offsetHeight - 6}px`;
+    };
+
+    text.addEventListener("click", (e) => {
+      const word = (e.target as HTMLElement).closest<HTMLElement>("button[data-key]");
+      if (!word) return closeCard();
+      e.stopPropagation();
+      audio.pause();
+      if (word === picked) closeCard();
+      else showCard(word);
+    });
+    document.addEventListener("click", (e) => {
+      if (!pop.contains(e.target as Node)) closeCard();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeCard();
+    });
+    // A new language re-reads the open card
+    select.addEventListener("change", () => picked && showCard(picked));
+  }
+</script>

@@ -25,6 +25,17 @@ export const appStoreUrl =
 export const appStoreButtonUrl =
   "https://apps.apple.com/app/apple-store/id6793253654?pt=129117256&ct=web-landing&mt=8";
 
+// The App Store ids the Smart App Banner and the campaign links share: the
+// app's, and the provider token (pt) App Store Connect gives campaign links
+export const appStoreId = "6793253654";
+export const appStoreProvider = "129117256";
+
+// Owloud's social accounts, for the footer
+export const socialLinks = [
+  { name: "Instagram", handle: "@owloud_app", url: "https://www.instagram.com/owloud_app/" },
+  { name: "TikTok", handle: "@owloud.learn.engli", url: "https://www.tiktok.com/@owloud.learn.engli" },
+];
+
 // Each language written in itself, for the language menu
 export const languageNames: Record<Lang, string> = {
   es: "Español",
@@ -44,6 +55,16 @@ const es = {
   terms: "Términos del servicio",
   support: "Soporte",
   tagline: "Aprende inglés escuchando.",
+  // Footer columns
+  footerLearn: "Aprende",
+  footerBlog: "Del blog",
+  footerAllPosts: "Ver todo el blog",
+  footerHelp: "Ayuda",
+  footerFollow: "Síguenos en",
+  navLevelTest: "Test de nivel",
+  navFaq: "Preguntas frecuentes",
+  // The home's level test section, as #nivel in links
+  levelTestAnchor: "nivel",
 };
 
 // `typeof es` makes TypeScript flag a key missing from the English copy
@@ -60,6 +81,14 @@ const en: typeof es = {
   terms: "Terms of Service",
   support: "Support",
   tagline: "Learn English by listening.",
+  footerLearn: "Learn",
+  footerBlog: "From the blog",
+  footerAllPosts: "See the whole blog",
+  footerHelp: "Help",
+  footerFollow: "Follow us on",
+  navLevelTest: "Level test",
+  navFaq: "FAQ",
+  levelTestAnchor: "level",
 };
 
 export const ui: Record<Lang, typeof es> = { es, en };

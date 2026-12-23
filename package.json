@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "sync:library": "node --env-file=../owloud/.env scripts/sync-library.mjs"
+    "sync:library": "node --env-file=../owloud/.env scripts/sync-library.mjs",
+    "build:demo": "node --env-file=../owloud/.env scripts/build-demo.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",

@@ -3,20 +3,25 @@
 // and src/pages/en/index.astro (English) share.
 
 import { catalogLevels, catalogStats } from "../data/library";
+import { pathLevels } from "../data/path";
 import type { Lang } from "./ui";
 
 // The catalog figures quoted below come from the app's data, never typed here
 const { books, stories, hours, freeAdaptations } = catalogStats;
 const firstLevel = catalogLevels[0];
 const lastLevel = catalogLevels[catalogLevels.length - 1];
+// The learning path: 8 levels, A1 to C1 (data/path.ts)
+const pathCount = pathLevels.length;
+const pathFirst = pathLevels[0].cefr;
+const pathLast = pathLevels[pathCount - 1].cefr;
 
 const es = {
   // ─── Hero ───
   // The accent goes on its own line in green; its last word gets the amber swoosh.
-  // Title Case on purpose (display style): long words capitalized, short ones
-  // like "by" and "to" stay lowercase, so it's written here instead of CSS.
-  heroTitle: "Aprende Inglés",
-  heroAccent: "Escuchando Historias",
+  // Spanish titles take a capital on the first word only (the English one is
+  // in Title Case, as English display titles are)
+  heroTitle: "Aprende inglés",
+  heroAccent: "escuchando historias",
   heroText:
     "Audiolibros a tu nivel, con texto que se ilumina mientras escuchas. Toca cualquier palabra para traducirla.",
   // Small line over the store name on the App Store button
@@ -31,18 +36,48 @@ const es = {
   heroLevel: "a tu nivel",
   heroNewWord: "Palabra nueva",
   heroNewWordPos: "sustantivo",
+  // The App Store rating under the buttons (components/AppRating.astro)
+  ratingCount: (count: number) =>
+    `${count} valoraciones en el App Store de México`,
+  ratingLabel: (average: string, count: number) =>
+    `${average} de 5 estrellas, ${count} valoraciones en el App Store de México`,
 
   // ─── Catalog band under the hero ───
-  // Each fact shows its `value` in bold, then its `label`
+  // Each fact shows its `value` in bold, then its `label`. The levels are the
+  // learning path's, the ones the path section below shows.
   facts: [
     { value: books, label: "libros" },
     { value: stories, label: "historias cortas" },
     { value: hours, label: "horas de audio" },
-    {
-      value: catalogLevels.length,
-      label: `niveles, ${firstLevel}–${lastLevel}`,
-    },
+    { value: pathCount, label: `niveles, ${pathFirst}–${pathLast}` },
   ],
+
+  // ─── Listening demo (components/ListenDemo.astro) ───
+  demoTitle: "Escucha un capítulo aquí mismo",
+  demoText:
+    "El comienzo de Alice in Wonderland, tal como suena en la app. Dale play, sigue el texto y toca cualquier palabra para ver su traducción.",
+  demoChapter: "Capítulo 1",
+  demoPlay: "Escuchar",
+  demoPause: "Pausar",
+  demoTranslation: "Traducción",
+  demoHint: "Toca cualquier palabra",
+  demoEndTitle: "¿Adónde va el Conejo Blanco?",
+  demoEndText: "Sigue escuchando el capítulo en la app, gratis.",
+  demoEndCta: "Seguir en la app",
+  demoReplay: "Escuchar de nuevo",
+  // The word_entries table's part_of_speech values
+  demoPos: {
+    noun: "sustantivo",
+    verb: "verbo",
+    adjective: "adjetivo",
+    adverb: "adverbio",
+    preposition: "preposición",
+    pronoun: "pronombre",
+    conjunction: "conjunción",
+    determiner: "determinante",
+    article: "artículo",
+    interjection: "interjección",
+  } as Record<string, string>,
 
   // ─── Level shelf ───
   shelfTitle: "Clásicos para cada nivel",
@@ -60,6 +95,33 @@ const es = {
   shelfCta: "Empieza a leer gratis",
   shelfAll: "Ver toda la biblioteca",
 
+  // ─── Learning path (components/LearningPath.astro) ───
+  pathTitle: `Una ruta de ${pathCount} niveles, del ${pathFirst} al ${pathLast}`,
+  pathText:
+    "Cada nivel tiene sus cuentos cortos, su gramática y su búho. Escuchas un cuento, practicas sus palabras y, al terminar el nivel, pasas al siguiente.",
+  pathLevel: "Nivel",
+  pathCta: "¿No sabes tu nivel? Haz el test",
+
+  // ─── Level test (components/LevelTest.astro) ───
+  testTitle: "¿Cuál es tu nivel de inglés?",
+  testText:
+    "Cinco preguntas, un minuto. Es una guía rápida, no un examen oficial: te dice en qué parte de la ruta empezar.",
+  testProgress: (n: number, total: number) => `Pregunta ${n} de ${total}`,
+  testPrompt: "Completa la frase",
+  testCorrect: "¡Correcto!",
+  testWrong: (answer: string) => `La respuesta es «${answer}».`,
+  testNext: "Siguiente",
+  testSeeResult: "Ver mi resultado",
+  testScore: (n: number, total: number) => `${n} de ${total} correctas`,
+  testResultTitle: (cefr: string) => `Tu nivel: ${cefr}`,
+  testResultPick: (pick: string, level: number, name: string) =>
+    `En la app, elige «${pick}» al empezar y entras en el nivel ${level} de la ruta: ${name}.`,
+  testBookLabel: "Un libro para empezar",
+  testBookMeta: (chapters: number, minutes: number) =>
+    `${chapters} capítulos · ${minutes} min`,
+  testCta: "Empieza en la app",
+  testRetry: "Repetir el test",
+
   // ─── Feature showcase ───
   featuresTitle: "Todo lo que necesitas en una sola app",
   featuresHint: "Toca una función para verla en acción.",
@@ -72,7 +134,7 @@ const es = {
       shot: "path",
       short: "Ruta",
       title: "Una ruta de aprendizaje a tu nivel",
-      text: "8 niveles, del A1 al C1. En cada lección escuchas un cuento corto y practicas sus palabras: armas frases, escribes y respondes preguntas.",
+      text: `${pathCount} niveles, del ${pathFirst} al ${pathLast}. En cada lección escuchas un cuento corto y practicas sus palabras: armas frases, escribes y respondes preguntas.`,
       alt: "La ruta de aprendizaje en Inicio: un nivel con sus cuentos y lecciones de gramática",
     },
     {
@@ -152,8 +214,17 @@ const es = {
   whyContinued: "Continuará…",
   whyCta: "Prueba tu primera historia gratis",
 
+  // ─── The app's languages ───
+  langsTitle: "Owloud habla tu idioma",
+  langsText:
+    "La app y las traducciones de palabras y frases están en 7 idiomas. Eliges el tuyo al empezar.",
+
   // ─── FAQ ───
   faqTitle: "Preguntas frecuentes",
+  faqIntro:
+    "Lo que más nos preguntan sobre la app, los planes y cómo se aprende con historias.",
+  faqMore: "¿Tienes otra pregunta?",
+  faqContact: "Escríbenos",
   faqs: [
     {
       q: "¿Qué es Owloud?",
@@ -161,7 +232,7 @@ const es = {
     },
     {
       q: "¿Qué es la ruta de aprendizaje?",
-      a: "Es el camino que sigues en Inicio: 8 niveles, del A1 al C1, con cuentos cortos y lecciones de gramática en orden. Cada capítulo de un cuento termina con preguntas de comprensión y ejercicios con sus palabras: unir parejas, armar frases y escribir palabras. Al terminar un nivel pasas al siguiente. Gratis avanzas 2 capítulos al día; con Owloud Pro no hay límite diario, vas en el orden que quieras y también practicas leyendo en voz alta.",
+      a: `Es el camino que sigues en Inicio: ${pathCount} niveles, del ${pathFirst} al ${pathLast}, con cuentos cortos y lecciones de gramática en orden. Cada capítulo de un cuento termina con preguntas de comprensión y ejercicios con sus palabras: unir parejas, armar frases y escribir palabras. Al terminar un nivel pasas al siguiente. Gratis avanzas 2 capítulos al día; con Owloud Pro no hay límite diario, vas en el orden que quieras y también practicas leyendo en voz alta.`,
     },
     {
       q: "¿Owloud es gratis?",
@@ -221,16 +292,41 @@ const en: typeof es = {
   heroLevel: "at your level",
   heroNewWord: "New word",
   heroNewWordPos: "noun",
+  ratingCount: (count: number) => `${count} ratings on the App Store in Mexico`,
+  ratingLabel: (average: string, count: number) =>
+    `${average} out of 5 stars, ${count} ratings on the App Store in Mexico`,
 
   facts: [
     { value: books, label: "books" },
     { value: stories, label: "short stories" },
     { value: hours, label: "hours of audio" },
-    {
-      value: catalogLevels.length,
-      label: `levels, ${firstLevel}–${lastLevel}`,
-    },
+    { value: pathCount, label: `levels, ${pathFirst}–${pathLast}` },
   ],
+
+  demoTitle: "Listen to a chapter right here",
+  demoText:
+    "The opening of Alice in Wonderland, just as it sounds in the app. Press play, follow the text and tap any word to see its translation.",
+  demoChapter: "Chapter 1",
+  demoPlay: "Listen",
+  demoPause: "Pause",
+  demoTranslation: "Translation",
+  demoHint: "Tap any word",
+  demoEndTitle: "Where is the White Rabbit going?",
+  demoEndText: "Keep listening to the chapter in the app, for free.",
+  demoEndCta: "Continue in the app",
+  demoReplay: "Listen again",
+  demoPos: {
+    noun: "noun",
+    verb: "verb",
+    adjective: "adjective",
+    adverb: "adverb",
+    preposition: "preposition",
+    pronoun: "pronoun",
+    conjunction: "conjunction",
+    determiner: "determiner",
+    article: "article",
+    interjection: "interjection",
+  },
 
   shelfTitle: "Classics for every level",
   shelfText:
@@ -246,6 +342,31 @@ const en: typeof es = {
   shelfCta: "Start reading for free",
   shelfAll: "Browse the full library",
 
+  pathTitle: `A path of ${pathCount} levels, from ${pathFirst} to ${pathLast}`,
+  pathText:
+    "Each level has its own short tales, its grammar and its owl. You listen to a tale, practice its words and, once you finish the level, move on to the next.",
+  pathLevel: "Level",
+  pathCta: "Not sure of your level? Take the test",
+
+  testTitle: "What's your English level?",
+  testText:
+    "Five questions, one minute. It's a quick guide, not an official exam: it tells you where on the path to start.",
+  testProgress: (n: number, total: number) => `Question ${n} of ${total}`,
+  testPrompt: "Complete the sentence",
+  testCorrect: "Correct!",
+  testWrong: (answer: string) => `The answer is “${answer}”.`,
+  testNext: "Next",
+  testSeeResult: "See my result",
+  testScore: (n: number, total: number) => `${n} of ${total} correct`,
+  testResultTitle: (cefr: string) => `Your level: ${cefr}`,
+  testResultPick: (pick: string, level: number, name: string) =>
+    `In the app, choose “${pick}” when you start and you begin at level ${level} of the path: ${name}.`,
+  testBookLabel: "A book to start with",
+  testBookMeta: (chapters: number, minutes: number) =>
+    `${chapters} chapters · ${minutes} min`,
+  testCta: "Start in the app",
+  testRetry: "Take the test again",
+
   featuresTitle: "Everything you need in one app",
   featuresHint: "Tap a feature to see it in action.",
   featureTabs: [
@@ -254,7 +375,7 @@ const en: typeof es = {
       shot: "path",
       short: "Path",
       title: "A learning path at your level",
-      text: "8 levels, from A1 to C1. In each lesson you listen to a short tale and practice its words: you build sentences, write words and answer questions.",
+      text: `${pathCount} levels, from ${pathFirst} to ${pathLast}. In each lesson you listen to a short tale and practice its words: you build sentences, write words and answer questions.`,
       alt: "The learning path on Home: a level with its tales and grammar lessons",
     },
     {
@@ -329,7 +450,15 @@ const en: typeof es = {
   whyContinued: "To be continued…",
   whyCta: "Try your first story free",
 
+  langsTitle: "Owloud speaks your language",
+  langsText:
+    "The app and its word and sentence translations come in 7 languages. You pick yours when you start.",
+
   faqTitle: "Frequently asked questions",
+  faqIntro:
+    "What people ask us most about the app, the plans and learning with stories.",
+  faqMore: "Have another question?",
+  faqContact: "Write to us",
   faqs: [
     {
       q: "What is Owloud?",
@@ -337,7 +466,7 @@ const en: typeof es = {
     },
     {
       q: "What is the learning path?",
-      a: "It's the path you follow on Home: 8 levels, from A1 to C1, with short tales and grammar lessons in order. Each chapter of a tale ends with comprehension questions and exercises with its words: matching pairs, building sentences and writing words. When you finish a level, you move on to the next. On the free plan you move 2 chapters ahead each day; with Owloud Pro there's no daily limit, you go in any order and you also practice reading aloud.",
+      a: `It's the path you follow on Home: ${pathCount} levels, from ${pathFirst} to ${pathLast}, with short tales and grammar lessons in order. Each chapter of a tale ends with comprehension questions and exercises with its words: matching pairs, building sentences and writing words. When you finish a level, you move on to the next. On the free plan you move 2 chapters ahead each day; with Owloud Pro there's no daily limit, you go in any order and you also practice reading aloud.`,
     },
     {
       q: "Is Owloud free?",

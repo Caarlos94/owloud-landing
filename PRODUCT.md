@@ -65,6 +65,13 @@ The home FAQ positions Owloud against Duolingo (gamified drills) and Anki (decks
 - Catalog numbers (books, stories, hours of audio) are computed from `src/data/library`, never typed by hand.
 - Fonts are self-hosted, with no Google Fonts request.
 - Book covers come from `cdn.owloud.app` and are resized at build time.
+- The App Store rating is read from the iTunes lookup at build time (`src/data/appRating.ts`). It shows only when the average is at least 4.5 from at least 10 ratings.
+
+**Home page pieces that mirror the app**
+- **Listening demo:** the first 39 s of Alice in Wonderland (A2), chapter 1, with its real audio, timings and word translations in the app's 7 languages. `npm run build:demo` rebuilds `public/demo/` and `src/data/demo.json` from Supabase and the CDN (it reads `../owloud/.env`).
+- **Learning path:** the 8 levels, their names and owls, and where each onboarding answer places you live in `src/data/path.ts`. They must match the app.
+- **Level test:** 5 questions on the home page. It is a quick guide to which onboarding answer to pick, never an official exam.
+- **Smart App Banner:** Safari on iPhone shows the App Store banner (`ct=web-banner`). Campaign data appears in App Store Connect only after 5 first-time downloads.
 
 **Free plan and Pro**
 
@@ -87,13 +94,13 @@ These terms appear on the site and must match the app:
 - **Name and mascot:** the name is Owloud. The owl mascot is in `public/owloud-mascot.png` and `public/owloud-curious.png`.
 - **Identity:** the site carries the app's identity.
 - **Voice:** friendly, plain and encouraging. In Spanish, it uses neutral Latin American *tú*.
-- **Hero title:** written in Title Case on purpose, as display type.
+- **Hero title:** sentence case in Spanish, Title Case in English, as display type.
 - **Visual reference:** Carlos asked for the site to resemble eppika.com without copying it.
 
 ## Evidence on Hand
 
 **Real material**
-- **App Store rating:** it is public and must be read from the live listing, never hardcoded. On 2026-10-27 the Mexican storefront showed 5.0 from 4 ratings, and the US and Spanish storefronts had none yet.
+- **App Store rating:** it is public and must be read from the live listing, never hardcoded. On 2026-12-22 the Mexican storefront showed 5.0 from 15 ratings.
 - **Catalog figures:** computed from `src/data/library.json`.
 - **App screenshots:** in `src/assets/features/` (one `-es` and one `-en` file per feature), plus `src/assets/hero-player.png`.
 - **Blog article:** it uses measured data from the 98 stories (length, words, words per minute by level) and cites real studies.

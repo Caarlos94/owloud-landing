@@ -1,0 +1,303 @@
+---
+// The home page's level test: five fill-in-the-blank questions, one per
+// level from A1 to C1, then a result that says which answer to pick in the
+// app's onboarding, the path level it opens and a book to start with. A
+// quick guide, not an official exam (the copy says so). Every question and
+// result is drawn here; the script only shows one at a time.
+import { Image } from "astro:assets";
+import { libraryItem } from "../data/library";
+import { pathLevels, placements, type Placement } from "../data/path";
+import { home } from "../i18n/home";
+import { appStoreButtonUrl, ui, type Lang } from "../i18n/ui";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = home[lang];
+
+// One question per level, easiest first. The right answer sits at a
+// different place in each, so tapping the same spot doesn't pass the test.
+const questions = [
+  { text: "She ___ a teacher.", options: ["are", "is", "am"], answer: 1 },
+  {
+    text: "We ___ to the beach last summer.",
+    options: ["went", "go", "have gone"],
+    answer: 0,
+  },
+  {
+    text: "If it rains tomorrow, we ___ at home.",
+    options: ["would stay", "stayed", "will stay"],
+    answer: 2,
+  },
+  {
+    text: "I wish I ___ more time to read.",
+    options: ["have", "had", "will have"],
+    answer: 1,
+  },
+  {
+    text: "Not only ___ late, but he also forgot the tickets.",
+    options: ["he was", "he has", "was he"],
+    answer: 2,
+  },
+];
+
+// The result for each score (0 to 5 right answers): the level, the
+// onboarding answer that matches it, and a book at about that level
+const results: { cefr: string; placement: Placement; book: string }[] = [
+  { cefr: "A1", placement: "beginner", book: "alice-a2" },
+  { cefr: "A1", placement: "beginner", book: "alice-a2" },
+  { cefr: "A2", placement: "intermediate", book: "peter-pan-a2" },
+  { cefr: "B1", placement: "upper", book: "dracula-b1" },
+  { cefr: "B2", placement: "advanced", book: "the-time-machine" },
+  { cefr: "C1", placement: "advanced", book: "call-of-the-wild" },
+];
+
+const owls = import.meta.glob<{ default: ImageMetadata }>(
+  "../assets/levels/*.png",
+  { eager: true },
+);
+const owl = (level: number) =>
+  owls[`../assets/levels/owl-level-${level - 1}.png`].default;
+
+const option =
+  "flex min-h-14 w-full cursor-pointer items-center justify-center rounded-2xl border-2 border-green-dark bg-white px-4 font-lora text-[19px] font-semibold text-green-dark shadow-sticker-sm transition-colors enabled:hover:bg-green-light disabled:cursor-default data-[state=right]:bg-green-primary data-[state=right]:text-white data-[state=wrong]:bg-error data-[state=wrong]:text-white";
+const cta =
+  "flex h-12 items-center justify-center rounded-[12px] px-6 text-[16px] font-bold";
+---
+
+<section
+  id={ui[lang].levelTestAnchor}
+  class="mx-auto max-w-6xl scroll-mt-24 px-6 py-20"
+>
+  <div class="mx-auto max-w-3xl text-center">
+    <h2
+      class="text-[clamp(30px,4vw,48px)] font-black leading-tight tracking-[-0.02em] text-green-dark"
+    >
+      {t.testTitle}
+    </h2>
+    <p class="mt-4 text-[17px] md:text-[19px]">{t.testText}</p>
+  </div>
+
+  <div
+    data-test
+    class="card-sticker mx-auto mt-10 max-w-2xl p-6 shadow-sticker-xl sm:p-8"
+  >
+    {
+      questions.map((q, i) => {
+        const [before, after] = q.text.split("___");
+        return (
+          <div data-q={i} hidden={i > 0} tabindex="-1" class="outline-none">
+            <div class="flex items-center justify-between gap-4">
+              <p class="text-[14px] font-extrabold uppercase tracking-wider text-green-primary">
+                {t.testProgress(i + 1, questions.length)}
+              </p>
+              <span class="flex gap-1.5" aria-hidden="true">
+                {questions.map((_, j) => (
+                  <span
+                    class:list={[
+                      "h-2 rounded-full",
+                      j === i ? "w-6 bg-amber" : "w-2",
+                      j < i && "bg-green-primary",
+                      j > i && "bg-neutral-300",
+                    ]}
+                  />
+                ))}
+              </span>
+            </div>
+            <p class="mt-5 text-[15px] font-bold text-green-dark/70">
+              {t.testPrompt}
+            </p>
+            <p
+              lang="en"
+              class="mt-2 font-lora text-[24px] font-semibold leading-snug text-green-dark md:text-[28px]"
+            >
+              {before}
+              <span
+                data-blank
+                class="inline-block min-w-[3.5em] border-b-[3px] border-amber text-center text-amber-text"
+              >
+                {"\u00a0"}
+              </span>
+              {after}
+            </p>
+            <div class="mt-6 grid gap-3 sm:grid-cols-3" lang="en">
+              {q.options.map((text, j) => (
+                <button
+                  type="button"
+                  class={option}
+                  data-option
+                  data-right={j === q.answer ? "" : undefined}
+                >
+                  {text}
+                </button>
+              ))}
+            </div>
+            <div class="mt-6 flex min-h-12 flex-wrap items-center justify-between gap-4">
+              <p data-feedback role="status" class="text-[17px] font-extrabold">
+                <span data-say-right hidden class="text-green-primary">
+                  {t.testCorrect}
+                </span>
+                <span data-say-wrong hidden class="text-error">
+                  {t.testWrong(q.options[q.answer])}
+                </span>
+              </p>
+              <button
+                type="button"
+                data-next
+                hidden
+                class={`${cta} scroll-mb-6 cursor-pointer bg-green-primary text-white shadow-[0_10px_28px_-8px_rgba(23,129,96,0.6)]`}
+              >
+                {i < questions.length - 1 ? t.testNext : t.testSeeResult}
+              </button>
+            </div>
+          </div>
+        );
+      })
+    }
+
+    {
+      results.map(({ cefr, placement, book }, score) => {
+        const { level, label } = placements[placement];
+        const item = libraryItem(book);
+        return (
+          <div data-result={score} hidden tabindex="-1" class="outline-none">
+            <div class="flex items-center gap-4 sm:gap-5">
+              <span class="grid size-[80px] shrink-0 sm:size-[96px] place-items-center rounded-full border-2 border-green-dark bg-green-light shadow-sticker">
+                <Image
+                  src={owl(level)}
+                  alt=""
+                  width={80}
+                  height={80}
+                  densities={[1, 2]}
+                  class="size-16 object-contain sm:size-20"
+                />
+              </span>
+              <div>
+                <p class="text-[15px] font-bold text-green-dark/70">
+                  {t.testScore(score, questions.length)}
+                </p>
+                <p class="text-[28px] font-black leading-tight text-green-dark sm:text-[32px]">
+                  {t.testResultTitle(cefr)}
+                </p>
+              </div>
+            </div>
+            <p class="mt-5 text-[17px] font-semibold leading-relaxed">
+              {t.testResultPick(label[lang], level, pathLevels[level - 1].name[lang])}
+            </p>
+
+            <div class="mt-6 flex items-center gap-4 rounded-2xl bg-neutral-100 p-4">
+              <Image
+                src={item.cover}
+                alt=""
+                width={64}
+                height={96}
+                densities={[1, 2]}
+                class="aspect-[2/3] w-16 shrink-0 rounded-lg object-cover shadow-sticker-sm"
+              />
+              <div>
+                <p class="text-[13px] font-extrabold uppercase tracking-wider text-green-primary">
+                  {t.testBookLabel}
+                </p>
+                <p class="text-[19px] font-black leading-tight text-green-dark">
+                  {item.title}
+                </p>
+                <p class="mt-0.5 text-[15px] font-semibold">
+                  {item.level} · {t.testBookMeta(item.chapters, Math.round(item.seconds / 60))}
+                </p>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a
+                href={appStoreButtonUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class={`${cta} bg-green-primary text-white shadow-[0_10px_28px_-8px_rgba(23,129,96,0.6)]`}
+              >
+                {t.testCta}
+              </a>
+              <button
+                type="button"
+                data-retry
+                class={`${cta} cursor-pointer border-2 border-green-dark bg-white text-green-dark shadow-sticker-sm hover:bg-green-light`}
+              >
+                {t.testRetry}
+              </button>
+            </div>
+          </div>
+        );
+      })
+    }
+  </div>
+</section>
+
+<script>
+  // ─── Level test ───
+  // One question at a time: an answer locks the question, says whether it
+  // was right and shows the button to the next; after the last, the result
+  // for the score.
+  const root = document.querySelector<HTMLElement>("[data-test]");
+  if (root) {
+    const steps = [...root.querySelectorAll<HTMLElement>("[data-q]")];
+    const results = [...root.querySelectorAll<HTMLElement>("[data-result]")];
+    let score = 0;
+    const scrolling: ScrollBehavior = matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "auto"
+      : "smooth";
+
+    const show = (el: HTMLElement) => {
+      for (const s of [...steps, ...results]) s.hidden = s !== el;
+      el.focus({ preventScroll: true });
+      // Keep the card's top in view on phones, where a result is taller
+      const top = root.getBoundingClientRect().top;
+      if (top < 0) root.scrollIntoView({ behavior: scrolling, block: "start" });
+    };
+
+    const reset = () => {
+      score = 0;
+      for (const step of steps) {
+        for (const b of step.querySelectorAll<HTMLButtonElement>("[data-option]")) {
+          b.disabled = false;
+          b.removeAttribute("data-state");
+        }
+        step.querySelector<HTMLElement>("[data-blank]")!.textContent = "\u00a0";
+        step.querySelector<HTMLElement>("[data-say-right]")!.hidden = true;
+        step.querySelector<HTMLElement>("[data-say-wrong]")!.hidden = true;
+        step.querySelector<HTMLElement>("[data-next]")!.hidden = true;
+      }
+      show(steps[0]);
+    };
+
+    steps.forEach((step, i) => {
+      const options = [...step.querySelectorAll<HTMLButtonElement>("[data-option]")];
+      const right = options.find((b) => b.hasAttribute("data-right"))!;
+      for (const option of options) {
+        option.addEventListener("click", () => {
+          const ok = option === right;
+          if (ok) score++;
+          for (const b of options) b.disabled = true;
+          right.dataset.state = "right";
+          if (!ok) option.dataset.state = "wrong";
+          step.querySelector<HTMLElement>("[data-blank]")!.textContent =
+            right.textContent!.trim();
+          step.querySelector<HTMLElement>(ok ? "[data-say-right]" : "[data-say-wrong]")!.hidden =
+            false;
+          const next = step.querySelector<HTMLButtonElement>("[data-next]")!;
+          next.hidden = false;
+          next.focus({ preventScroll: true });
+          // On a phone the button can land under the screen's edge
+          next.scrollIntoView({ behavior: scrolling, block: "nearest" });
+        });
+      }
+      step.querySelector("[data-next]")!.addEventListener("click", () =>
+        show(steps[i + 1] ?? results[score]),
+      );
+    });
+
+    for (const retry of root.querySelectorAll("[data-retry]")) {
+      retry.addEventListener("click", reset);
+    }
+  }
+</script>

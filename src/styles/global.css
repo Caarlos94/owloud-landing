@@ -64,6 +64,37 @@
     color: #fff;
   }
 }
+/* The hero's karaoke line: a word lit for 1/12 of the cycle, so ten words
+   started 1/12 apart light one after another and leave a rest at the end */
+@keyframes kw-line {
+  0%,
+  8.6%,
+  100% {
+    background: transparent;
+    color: var(--color-neutral-700);
+  }
+  0.6%,
+  8% {
+    background: var(--color-amber);
+    color: #fff;
+  }
+}
+/* The translation tip over the hero's first word: it pops up as the word
+   lights, stays while the line goes on and goes before the line starts over.
+   Opacity and scale only, so it never fights a translate class. */
+@keyframes tip {
+  0%,
+  70%,
+  100% {
+    opacity: 0;
+    scale: 0.6;
+  }
+  3%,
+  66% {
+    opacity: 1;
+    scale: 1;
+  }
+}
 /* Audio waveform bar */
 @keyframes wv {
   0%,
