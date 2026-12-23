@@ -6,6 +6,7 @@
 import type { APIRoute } from "astro";
 import { blogPosts, postPath } from "../data/blog";
 import { catalogStats } from "../data/library";
+import { appStats, pathLevels, pathTales } from "../data/path";
 import {
   aboutPath,
   appStoreUrl,
@@ -17,8 +18,11 @@ import {
 
 export const GET: APIRoute = async ({ site }) => {
   const link = (path: string) => new URL(path, site).href;
-  // The same figures the home page quotes
-  const { books, stories, hours, freeAdaptations } = catalogStats;
+  // The same figures the home page quotes: the library's, the path's and the
+  // whole app's hours
+  const { books, stories, freeAdaptations } = catalogStats;
+  const levels = pathLevels.length;
+  const tales = pathTales.count;
   const articles = async (lang: Lang) =>
     (await blogPosts(lang))
       .map(
@@ -33,7 +37,9 @@ export const GET: APIRoute = async ({ site }) => {
 
 - Idiomas: la app y las traducciones están en español, portugués, francés, italiano, japonés, coreano y chino tradicional.
 - Niveles: del A1 al C1 del Marco Común Europeo (MCER).
-- Catálogo: ${books} libros (clásicos completos y adaptados) y ${stories} historias cortas, con unas ${hours} horas de audio narrado.
+- Ruta de aprendizaje: ${levels} niveles con ${tales} cuentos cortos, gramática y ejercicios.
+- Biblioteca: ${books} libros (clásicos completos y adaptados) y ${stories} historias cortas.
+- Audio: unas ${appStats.hours} horas narradas en total, entre la ruta y la biblioteca.
 - Gratis: 2 capítulos de la ruta al día, el capítulo 1 de cada libro, ${freeAdaptations} clásicos adaptados completos, 6 historias cortas que cambian cada semana, tarjetas y hasta 50 palabras guardadas.
 - Owloud Pro: todo sin límites; el plan anual incluye 3 días de prueba gratis.
 - Descarga para iPhone: ${appStoreUrl} (Android todavía no).
@@ -51,7 +57,7 @@ ${await articles("es")}
 
 ## English
 
-Owloud is an iPhone app that teaches English with stories: a learning path of short tales, grammar and exercises, plus an audiobook library from A1 to C1. Tap any word for its translation; the app and its translations come in Spanish, Portuguese, French, Italian, Japanese, Korean and Traditional Chinese. Free to start; Owloud Pro removes the limits.
+Owloud is an iPhone app that teaches English with stories: a learning path of ${tales} short tales in ${levels} levels, with grammar and exercises, plus a library of ${books} books and ${stories} short stories from A1 to C1: about ${appStats.hours} hours of narrated audio in all. Tap any word for its translation; the app and its translations come in Spanish, Portuguese, French, Italian, Japanese, Korean and Traditional Chinese. Free to start; Owloud Pro removes the limits.
 
 - [Home](${link(homePath.en)}): what Owloud is, in English.
 - [Library](${link(libraryPath.en)}): the full catalog by level, in English.
