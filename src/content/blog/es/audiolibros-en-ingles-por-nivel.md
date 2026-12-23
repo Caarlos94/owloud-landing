@@ -67,7 +67,7 @@ El B1 es el nivel en el que los audiolibros se empiezan a disfrutar de verdad. Y
 
 ### B2: libros originales, con un poco de esfuerzo
 
-En el B2 llegan los libros originales sin adaptar. Empieza por los cortos: _The Monkey's Paw_ y _The Velveteen Rabbit_ duran menos de media hora cada uno. Después vienen _A Christmas Carol_ o _The Time Machine_, con vocabulario más antiguo y frases más largas.
+En el B2 llegan los libros originales sin adaptar. Empieza por los cortos: _The Monkey's Paw_ dura menos de media hora, y _Aesop's Fables_ se escucha en capítulos de unos 15 minutos. Después vienen _A Christmas Carol_ o _The Time Machine_, con vocabulario más antiguo y frases más largas.
 
 ### C1: clásicos sin adaptar
 

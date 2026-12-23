@@ -68,7 +68,7 @@ B1 is where audiobooks start to be truly enjoyable. You can take on classics wri
 
 ### B2: original books, with a little effort
 
-At B2 come the original, unabridged books. Start with the short ones: _The Monkey's Paw_ and _The Velveteen Rabbit_ each run under half an hour. Then move on to _A Christmas Carol_ or _The Time Machine_, with older vocabulary and longer sentences.
+At B2 come the original, unabridged books. Start with the short ones: _The Monkey's Paw_ runs under half an hour, and _Aesop's Fables_ comes in chapters of about 15 minutes. Then move on to _A Christmas Carol_ or _The Time Machine_, with older vocabulary and longer sentences.
 
 ### C1: unabridged classics
 
