@@ -7,6 +7,7 @@ import type { APIRoute } from "astro";
 import { blogPosts, postPath } from "../data/blog";
 import { catalogStats } from "../data/library";
 import {
+  aboutPath,
   appStoreUrl,
   blogPath,
   homePath,
@@ -41,6 +42,7 @@ export const GET: APIRoute = async ({ site }) => {
 
 - [Inicio](${link(homePath.es)}): qué es Owloud, cómo funciona y preguntas frecuentes.
 - [Biblioteca](${link(libraryPath.es)}): todo el catálogo por nivel, con la duración y el resumen de cada título.
+- [Nosotros](${link(aboutPath.es)}): quién hace Owloud, por qué y cómo se escribe, narra y revisa cada cuento.
 - [Soporte](${link("/support")}): cómo contactar al equipo.
 
 ## Blog
@@ -53,6 +55,7 @@ Owloud is an iPhone app that teaches English with stories: a learning path of sh
 
 - [Home](${link(homePath.en)}): what Owloud is, in English.
 - [Library](${link(libraryPath.en)}): the full catalog by level, in English.
+- [About us](${link(aboutPath.en)}): who makes Owloud, why, and how each story is written, narrated and checked.
 - [Blog](${link(blogPath.en)}): guides to learning English by listening.
 
 ${await articles("en")}

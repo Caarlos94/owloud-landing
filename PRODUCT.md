@@ -44,6 +44,7 @@ The home FAQ positions Owloud against Duolingo (gamified drills) and Anki (decks
 **Pages**
 - Home, in Spanish (`/`) and English (`/en/`).
 - Library (`/biblioteca/`, `/en/library/`). It is generated from the app's Supabase catalog with `npm run sync:library`.
+- About us (`/nosotros/`, `/en/about-us/`). Who makes Owloud and how each story is made; it took Features' place in the nav (Features stays in the footer).
 - Blog (`/blog/`, `/en/blog/`). It includes structured data (JSON-LD), RSS feeds and `/llms.txt`.
 - Legal pages: privacy, terms, support and delete-account. The App Store listing links to them, so they must keep their URLs.
 

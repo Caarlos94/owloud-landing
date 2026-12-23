@@ -12,6 +12,11 @@ export const libraryPath: Record<Lang, string> = {
   es: "/biblioteca/",
   en: "/en/library/",
 };
+// And the about page
+export const aboutPath: Record<Lang, string> = {
+  es: "/nosotros/",
+  en: "/en/about-us/",
+};
 // And the blog's front page
 export const blogPath: Record<Lang, string> = { es: "/blog/", en: "/en/blog/" };
 
@@ -48,6 +53,7 @@ const es = {
     "Escucha audiolibros en inglés con el texto sincronizado estilo karaoke, toca cualquier palabra para ver su traducción y domina tu vocabulario con tarjetas inteligentes.",
   navHome: "Inicio",
   navFeatures: "Funciones",
+  navAbout: "Nosotros",
   navBlog: "Blog",
   navLibrary: "Biblioteca",
   download: "Descargar",
@@ -75,6 +81,7 @@ const en: typeof es = {
     "Listen to audiobooks with karaoke-style synced text, tap any word for its meaning, and master your vocabulary with smart flashcards.",
   navHome: "Home",
   navFeatures: "Features",
+  navAbout: "About us",
   navBlog: "Blog",
   navLibrary: "Library",
   download: "Download",

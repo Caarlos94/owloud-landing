@@ -9,6 +9,7 @@ import "@fontsource/nunito/900.css"; // only the hero title (display type)
 import "@fontsource/lora/400.css";
 import "@fontsource/lora/400-italic.css";
 import {
+  aboutPath,
   appStoreButtonUrl,
   appStoreId,
   appStoreProvider,
@@ -61,12 +62,12 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
 
 // The nav's links. The one for the page you're on turns green with a line
 // under it (as on iStoria's site). Trailing slashes are trimmed so /blog and
-// /blog/ match alike; Features is a section of the home, so it never lights up.
+// /blog/ match alike. Features, a section of the home, stays in the footer.
 const trimSlash = (path: string) => path.replace(/\/+$/, "");
 const here = trimSlash(Astro.url.pathname);
 const navLinks = [
   { href: homePath[lang], label: t.navHome, active: here === trimSlash(homePath[lang]) },
-  { href: `${homePath[lang]}#features`, label: t.navFeatures, active: false },
+  { href: aboutPath[lang], label: t.navAbout, active: here === trimSlash(aboutPath[lang]) },
   { href: libraryPath[lang], label: t.navLibrary, active: here === trimSlash(libraryPath[lang]) },
   { href: blogPath[lang], label: t.navBlog, active: here.startsWith(trimSlash(blogPath[lang])) },
 ];
@@ -401,6 +402,7 @@ const navLinks = [
               {t.footerHelp}
             </p>
             <ul class="mt-4 space-y-3">
+              <li><a href={aboutPath[lang]} class={footerLink}>{t.navAbout}</a></li>
               <li><a href="/support" class={footerLink}>{t.support}</a></li>
               <li><a href="/privacy" class={footerLink}>{t.privacy}</a></li>
               <li><a href="/terms" class={footerLink}>{t.terms}</a></li>

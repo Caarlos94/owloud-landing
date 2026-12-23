@@ -1,0 +1,213 @@
+---
+// The about page, shared by src/pages/nosotros.astro (Spanish) and
+// src/pages/en/about-us.astro (English): who makes Owloud, why, and how each
+// story is made. All copy lives in i18n/about.ts.
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import ClosingCta from "./ClosingCta.astro";
+import { catalogLevels, catalogStats } from "../data/library";
+import { about } from "../i18n/about";
+import { aboutPath, homePath, socialLinks, type Lang } from "../i18n/ui";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = about[lang];
+
+// The path's level owls (as in the app). Each card in «how we make each
+// story» gets the one dressed for its job: the beret and quill writes, the
+// headset with a mic narrates, the glasses check. The team card puts a few
+// of them side by side, since we're a team and not one person.
+const owls = import.meta.glob<{ default: ImageMetadata }>(
+  "../assets/levels/owl-level-*.png",
+  { eager: true },
+);
+const owl = (i: number) => owls[`../assets/levels/owl-level-${i}.png`].default;
+const craftOwls: Record<string, number> = { write: 5, voice: 6, check: 4 };
+const teamOwls = [2, 0, 7];
+
+// The same four figures the library page opens with
+const stats = [
+  { value: catalogStats.books, label: t.statBooks },
+  { value: catalogStats.stories, label: t.statStories },
+  { value: catalogStats.hours, label: t.statHours },
+  {
+    value: `${catalogLevels[0]}–${catalogLevels[catalogLevels.length - 1]}`,
+    label: t.statLevels,
+  },
+];
+
+// Breadcrumb structured data, for the "Owloud › Nosotros" line in Google
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { name: t.breadcrumbHome, path: homePath[lang] },
+    { name: t.breadcrumb, path: aboutPath[lang] },
+  ].map((crumb, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: crumb.name,
+    item: new URL(crumb.path, Astro.site).href,
+  })),
+};
+
+const supportEmail = "support@owloud.app";
+const sectionTitle =
+  "text-[clamp(28px,3.6vw,40px)] font-extrabold leading-tight text-green-dark";
+---
+
+<Base
+  lang={lang}
+  title={t.metaTitle}
+  description={t.metaDescription}
+  alternates={aboutPath}
+>
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify(breadcrumbSchema)}
+  />
+  <main class="overflow-x-hidden">
+    <!-- ─── Hero ────────────────────────────────────────────────────────── -->
+    <section class="mx-auto max-w-6xl px-6 pb-14 pt-32 text-center lg:pt-40">
+      <nav aria-label={t.breadcrumb}>
+        <ol
+          class="flex items-center justify-center gap-2 text-[14px] font-bold text-green-dark/65"
+        >
+          <li>
+            <a href={homePath[lang]} class="hover:text-green-ink"
+              >{t.breadcrumbHome}</a
+            >
+          </li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page" class="text-green-dark">{t.breadcrumb}</li>
+        </ol>
+      </nav>
+      <h1
+        class="mx-auto mt-5 max-w-4xl text-balance text-[clamp(36px,5vw,60px)] font-black leading-[1.06] tracking-[-0.03em] text-green-dark"
+      >
+        {t.heroTitle}
+      </h1>
+      <p
+        class="mx-auto mt-6 max-w-2xl text-[18px] font-semibold leading-[1.5] text-green-dark md:text-[20px]"
+      >
+        {t.heroText}
+      </p>
+    </section>
+
+    <!-- ─── Why ─────────────────────────────────────────────────────────── -->
+    <!-- One idea, so one block: a quote-like card with an amber edge -->
+    <section class="mx-auto max-w-3xl px-6 pb-20">
+      <div class="rounded-2xl border-l-[6px] border-amber bg-amber-light px-6 py-7 md:px-9 md:py-8">
+        <h2 class={sectionTitle}>{t.whyTitle}</h2>
+        <p class="mt-4 text-[17px] leading-[1.6] text-green-dark md:text-[19px]">
+          {t.whyText}
+        </p>
+      </div>
+    </section>
+
+    <!-- ─── How we make each story ──────────────────────────────────────── -->
+    <!-- Three cards, each topped by the owl dressed for that job, then the
+         catalog in four numbers (the grid's 1px gaps draw the lines) -->
+    <section class="mx-auto max-w-6xl px-6 pb-20">
+      <h2 class:list={[sectionTitle, "text-center"]}>{t.craftTitle}</h2>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        {
+          t.craftCards.map((card) => (
+            <article class="card-sticker overflow-hidden">
+              <div class="grid h-36 place-items-center border-b-2 border-green-dark bg-green-light">
+                <Image
+                  src={owl(craftOwls[card.role])}
+                  alt=""
+                  width={112}
+                  densities={[1, 2]}
+                  class="size-28"
+                />
+              </div>
+              <div class="p-6">
+                <h3 class="text-[20px] font-extrabold text-green-dark">
+                  {card.title}
+                </h3>
+                <p class="mt-2 text-[16px] leading-[1.55]">{card.text}</p>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+
+      <div class="card-sticker mx-auto mt-10 max-w-3xl overflow-hidden">
+        <dl class="grid grid-cols-2 gap-px bg-green-dark/15 md:grid-cols-4">
+          {
+            stats.map((stat) => (
+              <div class="flex flex-col-reverse bg-white px-4 py-5 text-center">
+                <dt class="text-[14px] font-bold">{stat.label}</dt>
+                <dd class="text-[30px] font-black leading-tight text-green-dark">
+                  {stat.value}
+                </dd>
+              </div>
+            ))
+          }
+        </dl>
+      </div>
+    </section>
+
+    <!-- ─── Who we are ──────────────────────────────────────────────────── -->
+    <!-- Three owls side by side (decoration) next to the text, then how to
+         reach us: the support email and the social accounts -->
+    <section class="mx-auto max-w-4xl px-6 pb-8">
+      <div class="card-sticker grid items-center gap-8 bg-green-light p-6 md:grid-cols-[auto_1fr] md:p-10">
+        <div class="flex justify-center -space-x-5" aria-hidden="true">
+          {
+            teamOwls.map((level, i) => (
+              <Image
+                src={owl(level)}
+                alt=""
+                width={120}
+                densities={[1, 2]}
+                class:list={[
+                  "size-[104px] md:size-[120px]",
+                  i === 1 && "relative z-10 -translate-y-3",
+                ]}
+              />
+            ))
+          }
+        </div>
+        <div>
+          <h2 class={sectionTitle}>{t.teamTitle}</h2>
+          <p class="mt-4 text-[17px] leading-[1.6] text-green-dark">
+            {t.teamText}
+          </p>
+          <p class="mt-4 text-[17px] leading-[1.6] text-green-dark">
+            {t.teamContact}{" "}
+            <a
+              href={`mailto:${supportEmail}`}
+              class="font-extrabold text-green-ink underline decoration-2 underline-offset-2 hover:text-green-primary"
+              >{supportEmail}</a
+            >.
+          </p>
+          <div class="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2">
+            <span class="basis-full text-[15px] font-bold text-green-dark sm:basis-auto"
+              >{t.teamFollow}</span
+            >
+            {
+              socialLinks.map((s) => (
+                <a
+                  href={s.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="rounded-full border-2 border-green-dark bg-white px-3.5 py-1.5 text-[15px] font-bold text-green-dark shadow-sticker-sm transition-colors hover:bg-amber-light"
+                >
+                  {s.name}
+                </a>
+              ))
+            }
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <ClosingCta lang={lang} title={t.ctaTitle} text={t.ctaText} />
+  </main>
+</Base>
