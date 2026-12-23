@@ -7,6 +7,7 @@
 //   lib/i18n/locales (onboarding.level.*.label) and the level each one opens
 
 import type { Lang } from "../i18n/ui";
+import { catalogStats } from "./library";
 
 export const pathLevels: { cefr: string; name: Record<Lang, string> }[] = [
   { cefr: "A1", name: { es: "Polluelo", en: "Owlet" } },
@@ -28,3 +29,19 @@ export const placements = {
   advanced: { level: 7, label: { es: "Avanzado", en: "Advanced" } },
 } as const;
 export type Placement = keyof typeof placements;
+
+// The path's tales, counted in the app's database, without the eight
+// one-minute level intros (books whose id ends in -intro). Count them again
+// when tales are added:
+//   select count(distinct b.id), sum(c.duration_seconds)
+//   from path_chapters pc join chapters c on c.id = pc.chapter_id
+//   join books b on b.id = c.book_id where b.id not like '%-intro';
+export const pathTales = { count: 92, seconds: 342_205 };
+
+/** The whole app in numbers: the library plus the path's tales. The home and
+ * About quote these; the library page keeps its own, catalogStats. */
+export const appStats = {
+  books: catalogStats.books,
+  stories: catalogStats.stories + pathTales.count,
+  hours: Math.round((catalogStats.seconds + pathTales.seconds) / 3600),
+};

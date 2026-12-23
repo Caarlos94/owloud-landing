@@ -5,7 +5,8 @@
 import { Image } from "astro:assets";
 import Base from "../layouts/Base.astro";
 import ClosingCta from "./ClosingCta.astro";
-import { catalogLevels, catalogStats } from "../data/library";
+import { catalogLevels } from "../data/library";
+import { appStats } from "../data/path";
 import { about } from "../i18n/about";
 import { aboutPath, homePath, socialLinks, type Lang } from "../i18n/ui";
 
@@ -28,11 +29,11 @@ const owl = (i: number) => owls[`../assets/levels/owl-level-${i}.png`].default;
 const craftOwls: Record<string, number> = { write: 5, voice: 6, check: 4, daily: 3 };
 const teamOwls = [2, 0, 7];
 
-// The same four figures the library page opens with
+// The whole app's figures, as the home's band: the library plus the path's tales
 const stats = [
-  { value: catalogStats.books, label: t.statBooks },
-  { value: catalogStats.stories, label: t.statStories },
-  { value: catalogStats.hours, label: t.statHours },
+  { value: appStats.books, label: t.statBooks },
+  { value: appStats.stories, label: t.statStories },
+  { value: appStats.hours, label: t.statHours },
   {
     value: `${catalogLevels[0]}–${catalogLevels[catalogLevels.length - 1]}`,
     label: t.statLevels,

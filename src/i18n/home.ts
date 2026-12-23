@@ -3,15 +3,16 @@
 // and src/pages/en/index.astro (English) share.
 
 import { catalogLevels, catalogStats } from "../data/library";
-import { pathLevels } from "../data/path";
+import { appStats, pathLevels, pathTales } from "../data/path";
 import type { Lang } from "./ui";
 
 // The catalog figures quoted below come from the app's data, never typed here
-const { books, stories, hours, freeAdaptations } = catalogStats;
+const { books, stories, freeAdaptations } = catalogStats;
 const firstLevel = catalogLevels[0];
 const lastLevel = catalogLevels[catalogLevels.length - 1];
-// The learning path: 8 levels, A1 to C1 (data/path.ts)
+// The learning path: 8 levels, A1 to C1, and its tales (data/path.ts)
 const pathCount = pathLevels.length;
+const tales = pathTales.count;
 const pathFirst = pathLevels[0].cefr;
 const pathLast = pathLevels[pathCount - 1].cefr;
 
@@ -42,11 +43,12 @@ const es = {
 
   // ─── Catalog band under the hero ───
   // Each fact shows its `value` in bold, then its `label`. The levels are the
-  // learning path's, the ones the path section below shows.
+  // learning path's, the ones the path section below shows. The figures are the
+  // whole app's: the library plus the path's tales.
   facts: [
-    { value: books, label: "libros" },
-    { value: stories, label: "historias cortas" },
-    { value: hours, label: "horas de audio" },
+    { value: appStats.books, label: "libros" },
+    { value: appStats.stories, label: "historias" },
+    { value: appStats.hours, label: "horas de audio" },
     { value: pathCount, label: `niveles, ${pathFirst}–${pathLast}` },
   ],
 
@@ -95,8 +97,7 @@ const es = {
 
   // ─── Learning path (components/LearningPath.astro) ───
   pathTitle: `Una ruta de ${pathCount} niveles, del ${pathFirst} al ${pathLast}`,
-  pathText:
-    "Cada nivel tiene sus cuentos cortos, su gramática y su búho. Escuchas un cuento, practicas sus palabras y, al terminar el nivel, pasas al siguiente.",
+  pathText: `En total son ${tales} cuentos cortos. Cada nivel tiene los suyos, su gramática y su búho: escuchas un cuento, practicas sus palabras y, al terminar el nivel, pasas al siguiente.`,
   pathLevel: "Nivel",
   pathCta: "¿No sabes tu nivel? Haz el test",
 
@@ -227,7 +228,7 @@ const es = {
   faqs: [
     {
       q: "¿Qué es Owloud?",
-      a: `Owloud es una app para iPhone que te enseña inglés con historias. Sigues una ruta de aprendizaje con cuentos cortos, gramática y ejercicios, y tienes una biblioteca de ${books} libros y ${stories} historias cortas, con ${hours} horas de audio del ${firstLevel} al ${lastLevel}. Mientras escuchas, el texto se ilumina palabra por palabra; tocas cualquier palabra para ver su traducción en tu idioma, y las que guardas vuelven como tarjetas de repaso.`,
+      a: `Owloud es una app para iPhone que te enseña inglés con historias. Sigues una ruta de aprendizaje con ${tales} cuentos cortos, gramática y ejercicios, y tienes una biblioteca de ${books} libros y ${stories} historias cortas: en total, ${appStats.hours} horas de audio del ${firstLevel} al ${lastLevel}. Mientras escuchas, el texto se ilumina palabra por palabra; tocas cualquier palabra para ver su traducción en tu idioma, y las que guardas vuelven como tarjetas de repaso.`,
     },
     {
       q: "¿Qué es la ruta de aprendizaje?",
@@ -293,9 +294,9 @@ const en: typeof es = {
     `${average} out of 5 stars, ${count} ratings on the App Store in Mexico`,
 
   facts: [
-    { value: books, label: "books" },
-    { value: stories, label: "short stories" },
-    { value: hours, label: "hours of audio" },
+    { value: appStats.books, label: "books" },
+    { value: appStats.stories, label: "stories" },
+    { value: appStats.hours, label: "hours of audio" },
     { value: pathCount, label: `levels, ${pathFirst}–${pathLast}` },
   ],
 
@@ -339,8 +340,7 @@ const en: typeof es = {
   shelfAll: "Browse the full library",
 
   pathTitle: `A path of ${pathCount} levels, from ${pathFirst} to ${pathLast}`,
-  pathText:
-    "Each level has its own short tales, its grammar and its owl. You listen to a tale, practice its words and, once you finish the level, move on to the next.",
+  pathText: `${tales} short tales in all. Each level has its own, plus its grammar and its owl: you listen to a tale, practice its words and, once you finish the level, move on to the next.`,
   pathLevel: "Level",
   pathCta: "Not sure of your level? Take the test",
 
@@ -458,7 +458,7 @@ const en: typeof es = {
   faqs: [
     {
       q: "What is Owloud?",
-      a: `Owloud is an iPhone app that teaches you English with stories. You follow a learning path of short tales, grammar and exercises, and there's a library of ${books} books and ${stories} short stories, with ${hours} hours of audio from ${firstLevel} to ${lastLevel}. As you listen, the text lights up word by word; tap any word to see its translation in your language, and the words you save come back as review flashcards.`,
+      a: `Owloud is an iPhone app that teaches you English with stories. You follow a learning path of ${tales} short tales, grammar and exercises, and there's a library of ${books} books and ${stories} short stories: ${appStats.hours} hours of audio in all, from ${firstLevel} to ${lastLevel}. As you listen, the text lights up word by word; tap any word to see its translation in your language, and the words you save come back as review flashcards.`,
     },
     {
       q: "What is the learning path?",

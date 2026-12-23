@@ -32,11 +32,15 @@ export const catalogLevels = levels.filter((l) =>
   libraryItems.some((i) => i.level === l),
 );
 
-/** The catalog in numbers, for every page that quotes them */
+const librarySeconds = libraryItems.reduce((s, i) => s + i.seconds, 0);
+
+/** The library in numbers, for every page that quotes them (the whole app,
+ * library plus path, is appStats in data/path.ts) */
 export const catalogStats = {
   books: libraryItems.filter((i) => i.kind !== "story").length,
   stories: libraryItems.filter((i) => i.kind === "story").length,
-  hours: Math.round(libraryItems.reduce((s, i) => s + i.seconds, 0) / 3600),
+  seconds: librarySeconds,
+  hours: Math.round(librarySeconds / 3600),
   // Adapted classics that are free from start to finish
   freeAdaptations: libraryItems.filter(
     (i) => i.kind === "adaptation" && i.freeFull,

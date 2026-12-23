@@ -48,7 +48,7 @@ const es = {
     },
   ],
   statBooks: "libros",
-  statStories: "historias cortas",
+  statStories: "historias",
   statHours: "horas de audio",
   statLevels: "niveles",
 
@@ -104,7 +104,7 @@ const en: typeof es = {
     },
   ],
   statBooks: "books",
-  statStories: "short stories",
+  statStories: "stories",
   statHours: "hours of audio",
   statLevels: "levels",
 
