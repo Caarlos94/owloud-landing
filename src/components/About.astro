@@ -16,16 +16,16 @@ interface Props {
 const { lang } = Astro.props;
 const t = about[lang];
 
-// The path's level owls (as in the app). Each card in «how we make each
-// story» gets the one dressed for its job: the beret and quill writes, the
-// headset with a mic narrates, the glasses check. The team card puts a few
-// of them side by side, since we're a team and not one person.
+// The path's level owls (as in the app). Each card in «how we do it» gets
+// the one dressed for its job: the beret and quill writes, the headset with
+// a mic narrates, the glasses check, the traveler goggles keep you company
+// day to day. The team card puts a few of them side by side.
 const owls = import.meta.glob<{ default: ImageMetadata }>(
   "../assets/levels/owl-level-*.png",
   { eager: true },
 );
 const owl = (i: number) => owls[`../assets/levels/owl-level-${i}.png`].default;
-const craftOwls: Record<string, number> = { write: 5, voice: 6, check: 4 };
+const craftOwls: Record<string, number> = { write: 5, voice: 6, check: 4, daily: 3 };
 const teamOwls = [2, 0, 7];
 
 // The same four figures the library page opens with
@@ -98,9 +98,9 @@ const sectionTitle =
     </section>
 
     <!-- ─── Why ─────────────────────────────────────────────────────────── -->
-    <!-- One idea, so one block: a quote-like card with an amber edge -->
+    <!-- One idea, so one block: a plain amber card -->
     <section class="mx-auto max-w-3xl px-6 pb-20">
-      <div class="rounded-2xl border-l-[6px] border-amber bg-amber-light px-6 py-7 md:px-9 md:py-8">
+      <div class="rounded-2xl bg-amber-light px-6 py-7 md:px-9 md:py-8">
         <h2 class={sectionTitle}>{t.whyTitle}</h2>
         <p class="mt-4 text-[17px] leading-[1.6] text-green-dark md:text-[19px]">
           {t.whyText}
@@ -108,12 +108,12 @@ const sectionTitle =
       </div>
     </section>
 
-    <!-- ─── How we make each story ──────────────────────────────────────── -->
-    <!-- Three cards, each topped by the owl dressed for that job, then the
+    <!-- ─── How we do it ────────────────────────────────────────────────── -->
+    <!-- Four cards, each topped by the owl dressed for that job, then the
          catalog in four numbers (the grid's 1px gaps draw the lines) -->
     <section class="mx-auto max-w-6xl px-6 pb-20">
       <h2 class:list={[sectionTitle, "text-center"]}>{t.craftTitle}</h2>
-      <div class="mt-10 grid gap-6 md:grid-cols-3">
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {
           t.craftCards.map((card) => (
             <article class="card-sticker overflow-hidden">
