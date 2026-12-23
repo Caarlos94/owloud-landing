@@ -1,8 +1,13 @@
 @import "tailwindcss";
 
 /* ─── Owloud design tokens (mirrors constants/colors.ts in the app) ───────── */
+/* Except the green: the web's is brighter than the app's #178160 (pure green
+   at full strength, like iStoria's flat blue on white). White text on it is
+   4.0:1, so it's for fills, borders and big titles; small green text uses
+   green-ink, which keeps 4.5:1 on white, green-light and neutral-100. */
 @theme {
-  --color-green-primary: #178160;
+  --color-green-primary: #009253;
+  --color-green-ink: #007f47;
   --color-green-light: #e1f5ee;
   --color-green-dark: #085041;
   --color-green-darker: #063c31;

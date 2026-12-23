@@ -90,7 +90,7 @@ const cta =
         return (
           <div data-q={i} hidden={i > 0} tabindex="-1" class="outline-none">
             <div class="flex items-center justify-between gap-4">
-              <p class="text-[14px] font-extrabold uppercase tracking-wider text-green-primary">
+              <p class="text-[14px] font-extrabold uppercase tracking-wider text-green-ink">
                 {t.testProgress(i + 1, questions.length)}
               </p>
               <span class="flex gap-1.5" aria-hidden="true">
@@ -136,7 +136,7 @@ const cta =
             </div>
             <div class="mt-6 flex min-h-12 flex-wrap items-center justify-between gap-4">
               <p data-feedback role="status" class="text-[17px] font-extrabold">
-                <span data-say-right hidden class="text-green-primary">
+                <span data-say-right hidden class="text-green-ink">
                   {t.testCorrect}
                 </span>
                 <span data-say-wrong hidden class="text-error">
@@ -197,7 +197,7 @@ const cta =
                 class="aspect-[2/3] w-16 shrink-0 rounded-lg object-cover shadow-sticker-sm"
               />
               <div>
-                <p class="text-[13px] font-extrabold uppercase tracking-wider text-green-primary">
+                <p class="text-[13px] font-extrabold uppercase tracking-wider text-green-ink">
                   {t.testBookLabel}
                 </p>
                 <p class="text-[19px] font-black leading-tight text-green-dark">

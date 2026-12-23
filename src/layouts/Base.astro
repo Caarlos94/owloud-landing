@@ -120,7 +120,7 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
   </head>
 
   <body
-    class="overflow-x-clip bg-neutral-100 font-nunito text-neutral-700 antialiased"
+    class="overflow-x-clip bg-white font-nunito text-neutral-700 antialiased"
   >
     <!-- ─── Nav ─────────────────────────────────────────────────────────── -->
     <!-- Transparent over the top of the page; once it scrolls, the script at
@@ -129,7 +129,7 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
     <header class="fixed inset-x-0 top-0 z-50 lg:px-4 lg:pt-4">
       <nav
         data-nav
-        class="mx-auto flex h-[59px] items-center justify-between border border-transparent px-4 transition-[background-color,border-color,box-shadow] duration-300 data-scrolled:border-b-green-dark/10 data-scrolled:bg-neutral-100/90 data-scrolled:backdrop-blur-md lg:h-[70px] lg:max-w-6xl lg:rounded-full lg:px-[21px] lg:data-scrolled:border-green-dark/10 lg:data-scrolled:bg-white/80 lg:data-scrolled:shadow-[0_10px_30px_-12px_rgba(6,60,49,0.18)]"
+        class="mx-auto flex h-[59px] items-center justify-between border border-transparent px-4 transition-[background-color,border-color,box-shadow] duration-300 data-scrolled:border-b-green-dark/10 data-scrolled:bg-white/90 data-scrolled:backdrop-blur-md lg:h-[70px] lg:max-w-6xl lg:rounded-full lg:px-[21px] lg:data-scrolled:border-green-dark/10 lg:data-scrolled:bg-white/80 lg:data-scrolled:shadow-[0_10px_30px_-12px_rgba(6,60,49,0.18)]"
       >
         <div class="flex items-center gap-10">
           <!-- Logo -->
@@ -152,13 +152,13 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
           <div
             class="hidden items-center gap-8 text-[16px] font-semibold text-green-dark lg:flex"
           >
-            <a href={`${homePath[lang]}#features`} class="hover:text-green-primary"
+            <a href={`${homePath[lang]}#features`} class="hover:text-green-ink"
               >{t.navFeatures}</a
             >
-            <a href={libraryPath[lang]} class="hover:text-green-primary"
+            <a href={libraryPath[lang]} class="hover:text-green-ink"
               >{t.navLibrary}</a
             >
-            <a href={blogPath[lang]} class="hover:text-green-primary"
+            <a href={blogPath[lang]} class="hover:text-green-ink"
               >{t.navBlog}</a
             >
           </div>
@@ -168,7 +168,7 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
           <!-- Support — from lg: up, like the links -->
           <a
             href="/support"
-            class="hidden h-11 items-center gap-1.5 rounded-full px-3 text-[16px] font-bold text-green-dark hover:text-green-primary lg:flex"
+            class="hidden h-11 items-center gap-1.5 rounded-full px-3 text-[16px] font-bold text-green-dark hover:text-green-ink lg:flex"
           >
             <!-- Headset icon (Lucide, ISC) -->
             <svg
@@ -197,7 +197,7 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
               aria-expanded="false"
               aria-controls="lang-menu"
               aria-label={t.changeLanguage}
-              class="flex h-11 cursor-pointer items-center gap-1.5 rounded-full px-3 text-[16px] font-bold text-green-dark hover:text-green-primary"
+              class="flex h-11 cursor-pointer items-center gap-1.5 rounded-full px-3 text-[16px] font-bold text-green-dark hover:text-green-ink"
             >
               <!-- Globe icon (Feather, MIT) -->
               <svg
@@ -245,7 +245,7 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
                     class:list={[
                       "block px-4 py-2.5 text-[16px]",
                       l === lang
-                        ? "font-bold text-green-primary"
+                        ? "font-bold text-green-ink"
                         : "text-green-dark hover:bg-green-light",
                     ]}
                   >
@@ -337,7 +337,7 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
           </div>
 
           <nav aria-label={t.footerLearn}>
-            <p class="text-sm font-extrabold uppercase tracking-wider text-green-primary">
+            <p class="text-sm font-extrabold uppercase tracking-wider text-green-ink">
               {t.footerLearn}
             </p>
             <ul class="mt-4 space-y-3">
@@ -353,7 +353,7 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
           </nav>
 
           <nav aria-label={t.footerBlog}>
-            <p class="text-sm font-extrabold uppercase tracking-wider text-green-primary">
+            <p class="text-sm font-extrabold uppercase tracking-wider text-green-ink">
               {t.footerBlog}
             </p>
             <ul class="mt-4 space-y-3">
@@ -369,7 +369,7 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
               <li>
                 <a
                   href={blogPath[lang]}
-                  class="text-[15px] font-extrabold text-green-primary hover:underline"
+                  class="text-[15px] font-extrabold text-green-ink hover:underline"
                   >{t.footerAllPosts} →</a
                 >
               </li>
@@ -377,7 +377,7 @@ const footerLink = "text-[15px] font-semibold text-green-dark hover:underline";
           </nav>
 
           <nav aria-label={t.footerHelp}>
-            <p class="text-sm font-extrabold uppercase tracking-wider text-green-primary">
+            <p class="text-sm font-extrabold uppercase tracking-wider text-green-ink">
               {t.footerHelp}
             </p>
             <ul class="mt-4 space-y-3">
