@@ -13,7 +13,7 @@ faq:
   - q: "¿Audible sirve para aprender inglés?"
     a: "Sí, si ya tienes un nivel alto. Sus libros son los originales, sin adaptar, y la app no traduce palabras. Si estás empezando, avanzarás más con historias adaptadas a tu nivel."
   - q: "¿Qué diferencia hay entre Owloud y Beelinguapp?"
-    a: "Las dos sincronizan el audio con el texto. Beelinguapp pone la traducción completa al lado; en Owloud lees en inglés y tocas solo la palabra que no entiendes. Owloud enseña solo inglés, con una ruta del A1 al C1 y ejercicios; Beelinguapp enseña 22 idiomas."
+    a: "Las dos sincronizan el audio con el texto. Beelinguapp pone la traducción completa al lado; en Owloud lees en inglés y tocas solo la palabra que no entiendes. Owloud enseña solo inglés, con una ruta del A1 al C1 y ejercicios; Beelinguapp enseña 23 idiomas."
 books:
   - alice-a2
   - speckled-band-a2
@@ -56,7 +56,7 @@ Owloud está hecha para hispanohablantes que aprenden inglés desde cero o desde
 
 ## Beelinguapp: para leer con la traducción al lado
 
-Beelinguapp muestra cada historia en dos idiomas, uno junto al otro, con el audio sincronizado. Tiene cuentos de hadas, clásicos como Sherlock Holmes, noticias y libros infantiles, ordenados en principiante, intermedio y avanzado. Funciona en iPhone y Android, y en 22 idiomas.
+Beelinguapp muestra cada historia en dos idiomas, uno junto al otro, con el audio sincronizado. Tiene cuentos de hadas, clásicos como Sherlock Holmes, noticias y libros infantiles, ordenados en principiante, intermedio y avanzado. Funciona en iPhone y Android, y en 23 idiomas.
 
 **Lo que debes saber:** tener la traducción siempre a la vista ayuda al principio, pero es fácil acabar leyendo en tu idioma en lugar de escuchar en inglés.
 
