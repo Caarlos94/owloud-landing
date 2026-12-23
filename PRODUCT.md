@@ -102,7 +102,7 @@ These terms appear on the site and must match the app:
 **Real material**
 - **App Store rating:** it is public and must be read from the live listing, never hardcoded. On 2026-12-22 the Mexican storefront showed 5.0 from 15 ratings.
 - **Catalog figures:** computed from `src/data/library.json`.
-- **App screenshots:** in `src/assets/features/` (one `-es` and one `-en` file per feature), plus `src/assets/hero-reader-en.png` (the hero: the App Store's first screenshot in English, with the owl cleaned off).
+- **App screenshots:** in `src/assets/features/` (per feature, one `-es` and one `-en` clip recorded in the simulator on 2.2.0: a muted 5–11 s MP4, 540 px wide, with its first frame as a `.jpg` poster and, for some, a `-still.jpg` shown when the clip can't play), plus `src/assets/hero-reader-en.png` (the hero: the App Store's first screenshot in English, with the owl cleaned off).
 - **Blog article:** it uses measured data from the 98 stories (length, words, words per minute by level) and cites real studies.
 
 **What we don't have, so it must not be invented**

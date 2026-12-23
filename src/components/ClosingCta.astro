@@ -8,7 +8,6 @@ import AppRating from "./AppRating.astro";
 import StoreButtons from "./StoreButtons.astro";
 import mascot from "../assets/owloud-mascot.png";
 import { libraryItem } from "../data/library";
-import { home } from "../i18n/home";
 import type { Lang } from "../i18n/ui";
 
 interface Props {
@@ -101,9 +100,6 @@ const fan = [
         </p>
         <StoreButtons lang={lang} class="mt-8 justify-center" />
         <AppRating lang={lang} class="mt-5 items-center" />
-        <p class="mt-3 text-balance text-sm font-bold text-green-dark/80">
-          {home[lang].heroNote}
-        </p>
       </div>
 
       <div aria-hidden="true" class="-mb-12 mt-10 flex justify-center lg:hidden">

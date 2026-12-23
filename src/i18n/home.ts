@@ -30,7 +30,6 @@ const es = {
   appStoreSmall: "Descárgalo en el",
   // Plain text next to it until the Play listing is live
   androidSoon: "Android: muy pronto",
-  heroNote: "Empieza gratis en tu iPhone\u00a0· 3 días de prueba en el plan anual",
   phoneAlt:
     "El reproductor de Owloud en un iPhone: en Alicia en el país de las maravillas, al tocar «sleepy» aparece «con sueño / soñoliento»",
   // The card floating beside the hero phone
@@ -126,7 +125,8 @@ const es = {
   featuresHint: "Toca una función para verla en acción.",
   // `short` is the pill label on phones/tablets; `title` + `text` show from lg: up.
   // `icon` names one of the icons in components/Home.astro, and `shot` its
-  // screenshot in assets/features (<shot>-es.png / <shot>-en.png)
+  // clip in assets/features (<shot>-es.mp4 / <shot>-en.mp4, recorded in the
+  // simulator); `alt` describes what the clip shows
   featureTabs: [
     {
       icon: "route",
@@ -134,7 +134,7 @@ const es = {
       short: "Ruta",
       title: "Una ruta de aprendizaje a tu nivel",
       text: `${pathCount} niveles, del ${pathFirst} al ${pathLast}. En cada lección escuchas un cuento corto y practicas sus palabras: armas frases, escribes y respondes preguntas.`,
-      alt: "La ruta de aprendizaje en Inicio: un nivel con sus cuentos y lecciones de gramática",
+      alt: "Inicio con el nivel 3, Explorador: la ruta baja por sus cuentos y vuelve arriba",
     },
     {
       icon: "headphones",
@@ -142,7 +142,7 @@ const es = {
       short: "Karaoke",
       title: "Audiolibros estilo karaoke",
       text: "El texto se ilumina palabra por palabra mientras escuchas: entrenas el oído y la vista al mismo tiempo.",
-      alt: "El reproductor con El Principito: la frase que suena se ilumina en ámbar",
+      alt: "El lector con el capítulo 1 de Peter Pan: el texto se ilumina palabra por palabra mientras suena el audio",
     },
     {
       icon: "pointer",
@@ -150,7 +150,7 @@ const es = {
       short: "Toca una palabra",
       title: "Toca cualquier palabra",
       text: "Traducción a tu idioma, pronunciación y audio con un toque, sin salir de la historia. También puedes traducir la frase completa.",
-      alt: "Al tocar «drawing» aparece «dibujo», y la frase de abajo se ve traducida al español",
+      alt: "En Alicia en el país de las maravillas, al tocar «afternoon» aparece «tarde», y la palabra se guarda en el vocabulario",
     },
     {
       icon: "cards",
@@ -158,7 +158,7 @@ const es = {
       short: "Tarjetas",
       title: "Tarjetas inteligentes",
       text: "Las palabras que guardas vuelven con repetición espaciada, justo antes de que las olvides.",
-      alt: "Una tarjeta de práctica de «sheep» con su ejemplo y la traducción «ovejas»",
+      alt: "Una tarjeta de repaso de «gloomy»: al mostrar el significado aparece «sombrío» en el ejemplo",
     },
     {
       icon: "bookmark",
@@ -166,7 +166,7 @@ const es = {
       short: "Vocabulario",
       title: "Tu vocabulario personal",
       text: "Guarda las palabras que te importan y mira cómo crece tu lista, historia tras historia.",
-      alt: "Las palabras guardadas, agrupadas por libro: cuántas están sin ver, aprendiendo y dominadas",
+      alt: "El glosario de palabras guardadas, cada una con su traducción y un ejemplo",
     },
     {
       icon: "flame",
@@ -174,7 +174,7 @@ const es = {
       short: "Rachas",
       title: "Rachas que te mantienen constante",
       text: "Unos minutos al día y una racha que crece: aprender se vuelve un hábito.",
-      alt: "Una racha de 14 días con el calendario del mes",
+      alt: "Desde Inicio se abre la racha: 12 días seguidos y el calendario de diciembre marcado",
     },
   ],
 
@@ -271,7 +271,7 @@ const es = {
     },
   ],
   // ─── Closing call to action ───
-  // The store buttons and the note under them reuse the hero's copy
+  // The store buttons under it reuse the hero's copy
   ctaTitle: "¿Con qué historia empiezas?",
   ctaText: "Escucha tu primera historia hoy, gratis.",
 };
@@ -285,7 +285,6 @@ const en: typeof es = {
     "Audiobooks at your level, with text that lights up as you listen. Tap any word to translate it.",
   appStoreSmall: "Download on the",
   androidSoon: "Android: coming soon",
-  heroNote: "Start free on your iPhone\u00a0· 3-day free trial on yearly",
   phoneAlt:
     "Owloud's player on an iPhone: in Alice in Wonderland, tapping “sleepy” shows “con sueño / soñoliento”",
   heroSync: "Synced text",
@@ -373,7 +372,7 @@ const en: typeof es = {
       short: "Path",
       title: "A learning path at your level",
       text: `${pathCount} levels, from ${pathFirst} to ${pathLast}. In each lesson you listen to a short tale and practice its words: you build sentences, write words and answer questions.`,
-      alt: "The learning path on Home: a level with its tales and grammar lessons",
+      alt: "Home at level 3, Explorer: the path scrolls through its tales and back up",
     },
     {
       icon: "headphones",
@@ -381,7 +380,7 @@ const en: typeof es = {
       short: "Karaoke",
       title: "Karaoke-style audiobooks",
       text: "The text lights up word by word as you listen — train your ears and eyes at the same time.",
-      alt: "The player with The Little Prince: the sentence being read lights up in amber",
+      alt: "The reader with chapter 1 of Peter Pan: the text lights up word by word as the audio plays",
     },
     {
       icon: "pointer",
@@ -389,7 +388,7 @@ const en: typeof es = {
       short: "Tap a word",
       title: "Tap any word",
       text: "Translation into your language, pronunciation and audio in one tap — without ever leaving the story. You can translate the whole sentence too.",
-      alt: "Tapping “drawing” shows “dibujo”, and the sentence below appears translated into Spanish",
+      alt: "In Alice in Wonderland, tapping “afternoon” shows “tarde”, and the word is saved to the vocabulary",
     },
     {
       icon: "cards",
@@ -397,7 +396,7 @@ const en: typeof es = {
       short: "Flashcards",
       title: "Smart flashcards",
       text: "Saved words come back with spaced repetition, right before you'd forget them.",
-      alt: "A flashcard for “sheep” with its example and the translation “ovejas”",
+      alt: "A review card for “gloomy”: showing the meaning fills in “sombrío” in the example",
     },
     {
       icon: "bookmark",
@@ -405,7 +404,7 @@ const en: typeof es = {
       short: "Vocabulary",
       title: "Your personal vocabulary",
       text: "Save the words that matter to you and watch your list grow, story by story.",
-      alt: "Saved words grouped by book: how many are not seen yet, learning and mastered",
+      alt: "The glossary of saved words, each with its translation and an example",
     },
     {
       icon: "flame",
@@ -413,7 +412,7 @@ const en: typeof es = {
       short: "Streaks",
       title: "Streaks that keep you going",
       text: "A few minutes a day and a growing streak — learning becomes a habit that sticks.",
-      alt: "A 14-day streak with the month's calendar",
+      alt: "The streak opens from Home: 12 days in a row and the December calendar marked",
     },
   ],
 
