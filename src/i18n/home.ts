@@ -30,12 +30,9 @@ const es = {
   androidSoon: "Android: muy pronto",
   heroNote: "Empieza gratis en tu iPhone\u00a0· 3 días de prueba en el plan anual",
   phoneAlt:
-    "El reproductor de Owloud en un iPhone: la frase que suena se ilumina y al tocar «pocket» aparece «bolsillo»",
-  // Floating cards around the hero phone
+    "El reproductor de Owloud en un iPhone: en Alicia en el país de las maravillas, al tocar «sleepy» aparece «con sueño / soñoliento»",
+  // The card floating beside the hero phone
   heroSync: "Texto sincronizado",
-  heroLevel: "a tu nivel",
-  heroNewWord: "Palabra nueva",
-  heroNewWordPos: "sustantivo",
   // The App Store rating under the buttons (components/AppRating.astro)
   ratingCount: (count: number) =>
     `${count} valoraciones en el App Store de México`,
@@ -287,11 +284,8 @@ const en: typeof es = {
   androidSoon: "Android: coming soon",
   heroNote: "Start free on your iPhone\u00a0· 3-day free trial on yearly",
   phoneAlt:
-    "Owloud's player on an iPhone: the sentence being read lights up, and tapping “pocket” shows “bolsillo”",
+    "Owloud's player on an iPhone: in Alice in Wonderland, tapping “sleepy” shows “con sueño / soñoliento”",
   heroSync: "Synced text",
-  heroLevel: "at your level",
-  heroNewWord: "New word",
-  heroNewWordPos: "noun",
   ratingCount: (count: number) => `${count} ratings on the App Store in Mexico`,
   ratingLabel: (average: string, count: number) =>
     `${average} out of 5 stars, ${count} ratings on the App Store in Mexico`,

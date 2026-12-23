@@ -9,9 +9,8 @@ import LearningPath from "./LearningPath.astro";
 import LevelTest from "./LevelTest.astro";
 import ListenDemo from "./ListenDemo.astro";
 import StoreButtons from "./StoreButtons.astro";
-import heroPlayer from "../assets/hero-player.png";
+import heroPlayer from "../assets/hero-reader-en.png";
 import curiousOwl from "../assets/owloud-curious.png";
-import { catalogLevels } from "../data/library";
 import { shelfBooks, shelfLevels } from "../data/shelf";
 import { home } from "../i18n/home";
 import {
@@ -36,16 +35,16 @@ const { faqs } = t;
 const accentWords = t.heroAccent.split(" ");
 const swooshWord = accentWords.pop();
 
-// The picture next to the hero text: the player on a phone, with book covers
-// and small cards floating around it. Sizes are in cqw (% of the picture's
-// width), so it all scales together like one image.
-const coverUrl = (bookId: string) =>
-  `https://cdn.owloud.app/${bookId}/cover/cover.jpg`;
-const heroCover =
-  "absolute z-10 aspect-[2/3] w-[25cqw] rounded-[2.5cqw] object-cover shadow-[0_14px_28px_-10px_rgba(6,60,49,0.55)]";
+// The picture next to the hero text: the player on a phone, with the synced
+// text card floating beside it. Sizes are in cqw (% of the picture's width),
+// so it all scales together like one image.
 // Cards in the app's sticker look: dark border and a hard shadow
 const heroCard =
   "absolute z-20 rounded-[3.5cqw] border-2 border-green-dark bg-white shadow-[3px_3px_0_var(--color-green-dark)]";
+
+// A book's cover on the CDN
+const coverUrl = (bookId: string) =>
+  `https://cdn.owloud.app/${bookId}/cover/cover.jpg`;
 
 // The feature showcase's simulator screenshots, one per tab and UI language
 const featureShots = import.meta.glob<{ default: ImageMetadata }>(
@@ -235,16 +234,10 @@ const schemas = [
         class="@container mx-auto w-full max-w-[460px] xl:w-[calc(100%+3rem)] xl:max-w-none"
       >
         <div class="relative h-[116cqw]">
-          <!-- Soft green glow behind the phone -->
+          <!-- Phone: the player as on the App Store's first screenshot (a word
+               tapped in Alice in Wonderland), inside a drawn frame -->
           <div
-            class="absolute inset-0 bg-[radial-gradient(closest-side,var(--color-green-light),transparent)]"
-          >
-          </div>
-
-          <!-- Phone: a simulator screenshot of the player (a word tapped while
-               the karaoke line is lit) inside a drawn frame -->
-          <div
-            class="absolute left-[24cqw] top-[3cqw] w-[52cqw] rounded-[8cqw] bg-[#1c1c1e] p-[1.5cqw] shadow-[0_30px_60px_-20px_rgba(6,60,49,0.5)]"
+            class="absolute left-[10cqw] top-[2cqw] w-[54cqw] rounded-[8cqw] bg-[#1c1c1e] p-[1.5cqw] shadow-[0_24px_48px_-24px_rgba(6,60,49,0.45)]"
           >
             <div class="relative overflow-hidden rounded-[6.6cqw]">
               <Image
@@ -252,7 +245,7 @@ const schemas = [
                 alt={t.phoneAlt}
                 width={520}
                 widths={[260, 520, 780]}
-                sizes="(min-width: 1024px) 210px, 50vw"
+                sizes="(min-width: 1024px) 300px, 50vw"
                 quality={90}
                 loading="eager"
                 class="block w-full"
@@ -265,37 +258,11 @@ const schemas = [
             </div>
           </div>
 
-          <!-- Covers -->
-          <Image
-            src={coverUrl("speckled-band-a2")}
-            alt=""
-            width={130}
-            height={195}
-            densities={[1, 2]}
-            class={`${heroCover} left-[1cqw] top-[8cqw] -rotate-8`}
-          />
-          <Image
-            src={coverUrl("dracula-b1")}
-            alt=""
-            width={130}
-            height={195}
-            densities={[1, 2]}
-            class={`${heroCover} left-[3cqw] top-[72cqw] -rotate-6`}
-          />
-          <Image
-            src={coverUrl("peter-pan-a2")}
-            alt=""
-            width={130}
-            height={195}
-            densities={[1, 2]}
-            class={`${heroCover} right-[1cqw] top-[40cqw] rotate-8`}
-          />
-
           <!-- Synced text: a line of the demo chapter lit word by word, and
                the translation of its first word popping up over it, as in the
                player -->
           <div
-            class={`${heroCard} right-0 top-[6cqw] w-[47cqw] px-[3.4cqw] pb-[2.6cqw] pt-[3cqw] motion-safe:animate-[bob_5s_ease-in-out_infinite]`}
+            class={`${heroCard} right-0 top-[30cqw] w-[50cqw] px-[3.4cqw] pb-[2.6cqw] pt-[3cqw] motion-safe:animate-[bob_5s_ease-in-out_infinite]`}
           >
             <p lang="en" class="font-lora text-[3.9cqw] leading-[1.6] text-neutral-700">
               {
@@ -348,50 +315,6 @@ const schemas = [
                 </svg>
               </span>
               {t.heroSync}
-            </p>
-          </div>
-
-          <!-- Level range -->
-          <div
-            class={`${heroCard} left-0 top-[50cqw] px-[3.4cqw] py-[2.4cqw] motion-safe:animate-[bob_6s_ease-in-out_1s_infinite]`}
-          >
-            <p class="text-[6.2cqw] font-black leading-none text-green-primary">
-              {catalogLevels[0]} → {catalogLevels[catalogLevels.length - 1]}
-            </p>
-            <p class="mt-[1.2cqw] text-[3.1cqw] font-bold text-green-dark">
-              {t.heroLevel}
-            </p>
-          </div>
-
-          <!-- A word saved from the story -->
-          <div
-            class={`${heroCard} right-0 top-[80cqw] w-[36cqw] px-[3.4cqw] py-[2.6cqw] motion-safe:animate-[bob_5.5s_ease-in-out_0.5s_infinite]`}
-          >
-            <p
-              class="flex items-center justify-between text-[2.6cqw] font-extrabold uppercase tracking-wider text-green-ink"
-            >
-              {t.heroNewWord}
-              <!-- Check icon (Lucide, ISC) -->
-              <svg
-                viewBox="0 0 24 24"
-                class="size-[3.6cqw]"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="3"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M20 6 9 17l-5-5"></path>
-              </svg>
-            </p>
-            <p
-              class="mt-[1cqw] text-[4.8cqw] font-extrabold leading-tight text-green-dark"
-            >
-              rabbit
-            </p>
-            <p class="text-[3cqw] font-semibold text-neutral-700">
-              conejo · {t.heroNewWordPos}
             </p>
           </div>
         </div>
