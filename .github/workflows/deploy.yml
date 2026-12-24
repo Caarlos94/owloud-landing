@@ -6,7 +6,13 @@ on:
   push:
     branches: [ main ]
   # Allows you to run this workflow manually from the Actions tab on GitHub.
+  # Ticking «all» there also tells Bing about every page, not just the changed ones.
   workflow_dispatch:
+    inputs:
+      all:
+        description: "Tell Bing about every page (IndexNow), not just the changed ones"
+        type: boolean
+        default: false
 
 # Allow this job to clone the repo and create a page deployment
 permissions:
@@ -17,6 +23,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      urls: ${{ steps.changed.outputs.urls }}
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v7
@@ -30,6 +38,28 @@ jobs:
         # env:
           # PUBLIC_POKEAPI: 'https://pokeapi.co/api/v2' # Use single quotation marks for the variable value. (optional)
 
+      # Which pages this push changes, for the IndexNow job below. The build is
+      # byte-for-byte the same for the same content, so a page whose new HTML
+      # differs from the one live now (or that isn't live yet) changed. Pages
+      # dropped from the sitemap go too, so Bing learns they're gone.
+      - name: List the pages this push changes
+        id: changed
+        env:
+          ALL: ${{ inputs.all }}
+        run: |
+          urls=""
+          for u in $(grep -o '<loc>[^<]*' dist/sitemap-0.xml | sed 's/<loc>//'); do
+            p="${u#https://owloud.app}"
+            f="dist${p}index.html"; [ -f "$f" ] || f="dist${p}"
+            if [ "$ALL" = "true" ] || ! curl -sf "$u" | cmp -s - "$f"; then urls="$urls $u"; fi
+          done
+          for u in $(curl -s https://owloud.app/sitemap-0.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//'); do
+            grep -q "<loc>$u</loc>" dist/sitemap-0.xml || urls="$urls $u"
+          done
+          urls=$(echo $urls)
+          echo "Pages for IndexNow:"; for u in $urls; do echo "  $u"; done; [ -n "$urls" ] || echo "  none"
+          echo "urls=$urls" >> "$GITHUB_OUTPUT"
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
@@ -41,3 +71,23 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v5
 
+  # Once the new pages are live, tells Bing (and the other IndexNow engines)
+  # which ones changed, so it visits them within hours instead of waiting for
+  # its next crawl. ChatGPT and Copilot search largely through Bing. The key
+  # file public/<key>.txt proves the ping comes from us; keep it. Google
+  # doesn't take IndexNow: it reads the sitemap. Never fails the run: a bad
+  # answer shows as a warning, the site is already deployed.
+  indexnow:
+    needs: [build, deploy]
+    if: needs.build.outputs.urls != ''
+    runs-on: ubuntu-latest
+    env:
+      KEY: a6f97064d7b8070aa86fa908fb01a365
+      URLS: ${{ needs.build.outputs.urls }}
+    steps:
+      - name: Tell Bing which pages changed
+        run: |
+          body=$(jq -n --arg key "$KEY" --arg urls "$URLS" '{host: "owloud.app", key: $key, keyLocation: ("https://owloud.app/" + $key + ".txt"), urlList: ($urls | split(" "))}')
+          code=$(curl -s -o answer.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$body")
+          echo "IndexNow answered HTTP $code for $(echo $URLS | wc -w) pages"; cat answer.txt
+          case "$code" in 200|202) ;; *) echo "::warning::IndexNow answered HTTP $code" ;; esac
