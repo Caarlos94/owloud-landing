@@ -22,7 +22,7 @@ const schema = [
     "@type": "Audiobook",
     name: item.title,
     // Its Spanish title, for the Spanish page
-    ...(lang === "es" && { alternateName: book.nameEs }),
+    ...(lang === "es" && book.nameEs && { alternateName: book.nameEs }),
     url,
     image: item.cover,
     inLanguage: "en",
@@ -34,9 +34,10 @@ const schema = [
     // The adaptation's source: the original book
     isBasedOn: {
       "@type": "Book",
-      name: item.title,
+      name: book.original ?? item.title,
       author: { "@type": "Person", name: item.author },
-      datePublished: String(book.published),
+      // A year only: the Odyssey has an era instead
+      ...(typeof book.published === "number" && { datePublished: String(book.published) }),
     },
   },
   {

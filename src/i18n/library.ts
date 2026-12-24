@@ -47,7 +47,7 @@ const es = {
   // ─── Catalog sections ───
   adaptationsTitle: "Clásicos adaptados",
   adaptationsText: (free: number) =>
-    `Las grandes historias de siempre, reescritas en un inglés más sencillo y en capítulos cortos. ${free} de ellas son gratis de principio a fin.`,
+    `Las grandes historias de siempre, reescritas en un inglés más sencillo y en capítulos cortos.${free ? ` ${free} de ellas son gratis de principio a fin.` : ""}`,
   classicsTitle: "Clásicos completos",
   classicsText:
     "Los libros originales, sin recortes, narrados capítulo por capítulo. Para escuchar cada obra tal como la escribió su autor.",
@@ -117,7 +117,7 @@ const en: typeof es = {
 
   adaptationsTitle: "Adapted classics",
   adaptationsText: (free) =>
-    `The great stories, rewritten in simpler English and short chapters. ${free} of them are free from start to finish.`,
+    `The great stories, rewritten in simpler English and short chapters.${free ? ` ${free} of them are free from start to finish.` : ""}`,
   classicsTitle: "Full-length classics",
   classicsText:
     "The original books, unabridged, narrated chapter by chapter. Hear each one exactly as its author wrote it.",

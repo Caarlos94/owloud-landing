@@ -110,7 +110,7 @@ Audible has a huge catalog of original audiobooks. With Immersion Reading, the t
 
 ## Are there free options?
 
-Owloud, LingQ and Beelinguapp have free plans. In Owloud you get 2 path chapters a day, plus chapter 1 of every book, 3 complete adapted classics and 6 short stories a week. If you just want free audiobooks, LibriVox has thousands of public-domain classics read by volunteers. They're in original English, with no synced text or translations.
+Owloud, LingQ and Beelinguapp have free plans. In Owloud you get 2 path chapters a day, plus chapter 1 of every book and 6 short stories a week. If you just want free audiobooks, LibriVox has thousands of public-domain classics read by volunteers. They're in original English, with no synced text or translations.
 
 ## Which one should you choose?
 

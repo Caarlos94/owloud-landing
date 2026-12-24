@@ -2,10 +2,13 @@
 // The pages themselves are listed in data/bookPages.ts. The level names and
 // their one-line descriptions come from the library's copy.
 
-import { minutes, type BookPage } from "../data/bookPages";
+import { minutes, publishedText, type BookPage } from "../data/bookPages";
 import type { Level } from "../data/library";
 import { library } from "./library";
 import type { Lang } from "./ui";
+
+// The author as the Spanish copy names him: Homero, not Homer
+const authorEs = (b: BookPage) => b.authorEs ?? b.item.author;
 
 // "Short sentences…" → "short sentences…", to follow a colon
 const lowerFirst = (text: string) => text.charAt(0).toLowerCase() + text.slice(1);
@@ -20,11 +23,15 @@ const es = {
   metaTitle: (b: BookPage) =>
     `${b.item.title} en inglés (${b.item.level}): audiolibro con texto · Owloud`,
   metaDescription: (b: BookPage) =>
-    `Escucha ${b.item.title}, de ${b.item.author}, en inglés fácil (nivel ${b.item.level}): ${b.chapters.length} capítulos, unos ${minutes(b.item.seconds)}, con el texto que se ilumina mientras escuchas. El capítulo 1 es gratis.`,
+    `Escucha ${b.item.title}, de ${authorEs(b)}, en inglés fácil (nivel ${b.item.level}): ${b.chapters.length} capítulos, unos ${minutes(b.item.seconds)}, con el texto que se ilumina mientras escuchas. El capítulo 1 es gratis.`,
   breadcrumb: "Ruta",
   coverAlt: (title: string) => `Portada de ${title}`,
   heroAccent: "en inglés fácil",
-  byline: (b: BookPage) => `${b.item.author} · en español, «${b.nameEs}»`,
+  // Its Spanish title when it has one ("Peter Pan" doesn't), or the year
+  byline: (b: BookPage) =>
+    b.nameEs
+      ? `${authorEs(b)} · en español, «${b.nameEs}»`
+      : `${authorEs(b)} · ${publishedText(b, "es")}`,
   statLevel: (level: Level) => `Nivel ${library.es.levelNames[level].toLowerCase()}`,
   statChapters: "Capítulos",
   statTotal: "En total",
@@ -57,7 +64,8 @@ const es = {
       {
         q: "¿Es el libro original?",
         a:
-          `Es una adaptación: ${b.work.es} de ${item.author} (${b.published}) reescrita en un inglés más sencillo.` +
+          // "la novela … reescrita", "el cuento … reescrito"
+          `Es una adaptación: ${b.work.es} de ${authorEs(b)} (${publishedText(b, "es")}) ${b.work.es.startsWith("el ") ? "reescrito" : "reescrita"} en un inglés más sencillo.` +
           (b.hasFullBook
             ? " Si ya tienes un nivel B2, en Owloud también está el texto completo original."
             : ""),
@@ -78,7 +86,7 @@ const en: typeof es = {
   breadcrumb: "Breadcrumb",
   coverAlt: (title) => `Cover of ${title}`,
   heroAccent: "in easy English",
-  byline: (b) => `${b.item.author} · ${b.published}`,
+  byline: (b) => `${b.item.author} · ${publishedText(b, "en")}`,
   statLevel: (level) => `${library.en.levelNames[level]} level`,
   statChapters: "Chapters",
   statTotal: "In total",
@@ -110,7 +118,12 @@ const en: typeof es = {
       {
         q: "Is it the original book?",
         a:
-          `It's an adaptation: ${item.author}'s ${b.published} ${b.work.en}, rewritten in simpler English.` +
+          // "Homer's 1865 novel", or with an era "Homer's epic poem (8th century BC)"
+          `It's an adaptation: ${item.author}'s ${
+            typeof b.published === "number"
+              ? `${b.published} ${b.work.en}`
+              : `${b.work.en} (${b.published.en})`
+          }, rewritten in simpler English.` +
           (b.hasFullBook
             ? " If your level is already B2, Owloud also has the complete original text."
             : ""),

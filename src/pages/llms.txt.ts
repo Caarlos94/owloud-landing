@@ -40,7 +40,7 @@ export const GET: APIRoute = async ({ site }) => {
 - Ruta de aprendizaje: ${levels} niveles con ${tales} cuentos cortos, gramática y ejercicios.
 - Biblioteca: ${books} libros (clásicos completos y adaptados) y ${stories} historias cortas.
 - Audio: unas ${appStats.hours} horas narradas en total, entre la ruta y la biblioteca.
-- Gratis: 2 capítulos de la ruta al día, el capítulo 1 de cada libro, ${freeAdaptations} clásicos adaptados completos, 6 historias cortas que cambian cada semana, tarjetas y hasta 50 palabras guardadas.
+- Gratis: 2 capítulos de la ruta al día, el capítulo 1 de cada libro, ${freeAdaptations ? `${freeAdaptations} clásicos adaptados completos, ` : ""}6 historias cortas que cambian cada semana, tarjetas y hasta 50 palabras guardadas.
 - Owloud Pro: todo sin límites; el plan anual incluye 3 días de prueba gratis.
 - Descarga para iPhone: ${appStoreUrl} (Android todavía no).
 

@@ -50,7 +50,7 @@ If you want to build the habit with something free and fun, Duolingo does the jo
 
 | App      | Free                                                                                    | With the subscription                                        |
 | -------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| Owloud   | 2 path chapters a day, chapter 1 of every book, 3 adapted classics and 6 stories a week | Everything, with no daily limit, plus practice reading aloud |
+| Owloud   | 2 path chapters a day, chapter 1 of every book and 6 stories a week | Everything, with no daily limit, plus practice reading aloud |
 | Duolingo | Every course                                                                            | No ads, Unlimited Energy and a Streak Repair every month     |
 | Babbel   | A trial lesson                                                                          | The full courses                                             |
 | Busuu    | Many of its features                                                                    | All the features                                             |
@@ -113,7 +113,7 @@ Memrise teaches with videos of native speakers and hundreds of real-life scenari
 
 ## Are there free options?
 
-Duolingo is still the broadest free option: every course is free. Owloud, Busuu and Memrise also have free plans, with limits. In Owloud you get 2 path chapters a day, plus chapter 1 of every book, 3 complete adapted classics and 6 short stories a week. Babbel only lets you try one lesson.
+Duolingo is still the broadest free option: every course is free. Owloud, Busuu and Memrise also have free plans, with limits. In Owloud you get 2 path chapters a day, plus chapter 1 of every book and 6 short stories a week. Babbel only lets you try one lesson.
 
 ## Which one should you choose?
 

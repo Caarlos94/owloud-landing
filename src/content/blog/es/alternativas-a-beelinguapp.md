@@ -109,7 +109,7 @@ Audible tiene un catálogo enorme de audiolibros originales. Con Immersion Readi
 
 ## ¿Hay alternativas gratis?
 
-Owloud, LingQ y Beelinguapp tienen plan gratis. En Owloud avanzas 2 capítulos al día en la ruta, y tienes el capítulo 1 de cada libro, 3 clásicos adaptados completos y 6 historias cortas a la semana. Si solo buscas audiolibros gratis, LibriVox tiene miles de clásicos de dominio público leídos por voluntarios, en inglés original, sin texto sincronizado ni traducciones.
+Owloud, LingQ y Beelinguapp tienen plan gratis. En Owloud avanzas 2 capítulos al día en la ruta, y tienes el capítulo 1 de cada libro y 6 historias cortas a la semana. Si solo buscas audiolibros gratis, LibriVox tiene miles de clásicos de dominio público leídos por voluntarios, en inglés original, sin texto sincronizado ni traducciones.
 
 ## ¿Cuál elegir?
 

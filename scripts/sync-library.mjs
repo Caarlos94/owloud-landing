@@ -21,7 +21,7 @@ if (!url || !key) {
 }
 
 const columns =
-  "id,kind,title,author,cefr,summary,summary_es,cover_image,hero_image,is_published,published_at,adaptation_order,free_full,chapters(duration_seconds)";
+  "id,kind,title,author,cefr,summary,summary_es,cover_image,hero_image,is_published,published_at,adaptation_order,free_full,full_book_id,chapters(number,part,title,duration_seconds)";
 const res = await fetch(
   `${url}/rest/v1/books?select=${columns}&or=(is_published.eq.true,adaptation_order.not.is.null,kind.eq.story)`,
   { headers: { apikey: key } },
@@ -51,6 +51,14 @@ const items = rows.map((row) => ({
   freeFull: row.free_full ?? false,
   // Only adaptations have one: their order on the app's shelf, by popularity
   order: row.adaptation_order,
+  // An adaptation's page (data/bookPages.ts) lists its chapters and says
+  // whether the library also has the complete original
+  ...(row.adaptation_order !== null && {
+    chapterList: row.chapters
+      .toSorted((a, b) => a.number - b.number || (a.part ?? 0) - (b.part ?? 0))
+      .map((c) => ({ title: c.title, seconds: c.duration_seconds ?? 0 })),
+    fullBook: row.full_book_id !== null,
+  }),
 }));
 
 // A stable order, so a sync with no catalog changes leaves the file untouched

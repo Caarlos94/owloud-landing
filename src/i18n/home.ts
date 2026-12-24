@@ -236,7 +236,7 @@ const es = {
     },
     {
       q: "¿Owloud es gratis?",
-      a: `Sí, puedes empezar gratis. Cada día avanzas 2 capítulos en tu ruta de aprendizaje, y tienes el capítulo 1 de cada libro de la biblioteca, ${freeAdaptations} clásicos adaptados completos, 6 historias cortas que cambian cada semana, tarjetas y hasta 50 palabras guardadas. Owloud Pro quita los límites.`,
+      a: `Sí, puedes empezar gratis. Cada día avanzas 2 capítulos en tu ruta de aprendizaje, y tienes el capítulo 1 de cada libro de la biblioteca, ${freeAdaptations ? `${freeAdaptations} clásicos adaptados completos, ` : ""}6 historias cortas que cambian cada semana, tarjetas y hasta 50 palabras guardadas. Owloud Pro quita los límites.`,
     },
     {
       q: "¿Qué incluye Owloud Pro?",
@@ -466,7 +466,7 @@ const en: typeof es = {
     },
     {
       q: "Is Owloud free?",
-      a: `Yes, you can start for free. Each day you move 2 chapters ahead on your learning path, and you get chapter 1 of every book in the library, ${freeAdaptations} adapted classics from start to finish, 6 short stories that change every week, flashcards, and up to 50 saved words. Owloud Pro removes the limits.`,
+      a: `Yes, you can start for free. Each day you move 2 chapters ahead on your learning path, and you get chapter 1 of every book in the library, ${freeAdaptations ? `${freeAdaptations} adapted classics from start to finish, ` : ""}6 short stories that change every week, flashcards, and up to 50 saved words. Owloud Pro removes the limits.`,
     },
     {
       q: "What do I get with Owloud Pro?",

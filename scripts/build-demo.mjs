@@ -33,6 +33,54 @@ const CLIPS = [
   { chapter: "great-gatsby-b1-ch1", seconds: 34.2, out: "demos/great-gatsby-b1.json" },
   // "She was also the kindest person I have ever known."
   { chapter: "pride-and-prejudice-b1-ch1", seconds: 40.6, out: "demos/pride-and-prejudice-b1.json" },
+  // "I thought you would like to hear her story from the beginning."
+  { chapter: "speckled-band-a2-ch1", seconds: 39.5, out: "demos/speckled-band-a2.json" },
+  // "A boy flew into the room, followed by a small, bright light."
+  { chapter: "peter-pan-a2-ch1", seconds: 35.4, out: "demos/peter-pan-a2.json" },
+  // "…and then men come to look for him with guns."
+  { chapter: "jungle-book-a2-ch1", seconds: 40.1, out: "demos/jungle-book-a2.json" },
+  // "Yo-ho-ho, and a bottle of rum!"
+  { chapter: "treasure-island-a2-ch1", seconds: 40.5, out: "demos/treasure-island-a2.json" },
+  // "…Mr. Fogg was never late."
+  { chapter: "around-the-world-a2-ch1", seconds: 38.4, out: "demos/around-the-world-a2.json" },
+  // "The sea will only bring you trouble."
+  { chapter: "robinson-crusoe-a2-ch1", seconds: 42.2, out: "demos/robinson-crusoe-a2.json" },
+  // "Soon the whole street was fighting."
+  { chapter: "romeo-and-juliet-a2-ch1", seconds: 39.6, out: "demos/romeo-and-juliet-a2.json" },
+  // "He was in trouble almost every day."
+  { chapter: "tom-sawyer-a2-ch1", seconds: 41.3, out: "demos/tom-sawyer-a2.json" },
+  // "He had a walking stick and an old paper."
+  { chapter: "baskervilles-a2-ch1", seconds: 36.3, out: "demos/baskervilles-a2.json" },
+  // "And slowly, they made a plan."
+  { chapter: "war-of-the-worlds-a2-ch1", seconds: 37.6, out: "demos/war-of-the-worlds-a2.json" },
+  // "But the sisters always said no."
+  { chapter: "beauty-and-the-beast-a2-ch1", seconds: 40.3, out: "demos/beauty-and-the-beast-a2.json" },
+  // "…in one of the wildest parts of Europe."
+  { chapter: "dracula-b1-ch1", seconds: 46.5, out: "demos/dracula-b1.json" },
+  // "“That door reminds me of a very strange story,” he said."
+  { chapter: "jekyll-hyde-b1-ch1", seconds: 47.8, out: "demos/jekyll-hyde-b1.json" },
+  // "…so I grew up there with the Earnshaw children."
+  { chapter: "wuthering-heights-b1-ch1", seconds: 42.2, out: "demos/wuthering-heights-b1.json" },
+  // "Mrs. Reed never loved me, and she never pretended to."
+  { chapter: "jane-eyre-b1-ch1", seconds: 47.1, out: "demos/jane-eyre-b1.json" },
+  // "Now Captain Walton sat by my bed and looked at me with kind, worried eyes."
+  { chapter: "frankenstein-b1-ch1", seconds: 38.2, out: "demos/frankenstein-b1.json" },
+  // "When there was a problem, he always found a trick to solve it."
+  { chapter: "the-odyssey-b1-ch1", seconds: 44.5, out: "demos/the-odyssey-b1.json" },
+  // "It showed a young man of wonderful beauty…"
+  { chapter: "dorian-gray-b1-ch1", seconds: 43, out: "demos/dorian-gray-b1.json" },
+  // "“It isn't fair at all.”"
+  { chapter: "little-women-b1-ch1", seconds: 43.7, out: "demos/little-women-b1.json" },
+  // "For many years, the person closest to Emma had been Miss Taylor."
+  { chapter: "emma-b1-ch1", seconds: 42, out: "demos/emma-b1.json" },
+  // "…people stopped smiling, because something was clearly wrong."
+  { chapter: "monte-cristo-b1-ch1", seconds: 45.1, out: "demos/monte-cristo-b1.json" },
+  // "I saw the ghost!”"
+  { chapter: "phantom-of-the-opera-b1-ch1", seconds: 44.9, out: "demos/phantom-of-the-opera-b1.json" },
+  // "So sit down, and I'll tell you what really happened."
+  { chapter: "don-quixote-b1-ch1", seconds: 34.7, out: "demos/don-quixote-b1.json" },
+  // "His name was Jean Valjean."
+  { chapter: "les-miserables-b1-ch1", seconds: 40.3, out: "demos/les-miserables-b1.json" },
 ];
 // The languages the demo translates into (ListenDemo.astro's menu): the
 // app's released ones, so a language still being built stays out

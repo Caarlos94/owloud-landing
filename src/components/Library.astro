@@ -467,20 +467,21 @@ const levelBadge =
         </p>
         <p data-dialog-summary class="mt-4 text-[16px] leading-relaxed"></p>
         {
-          // The books with a page of their own (data/bookPages.ts). Their links
-          // sit here from the start, so search engines find them; the card
-          // script shows the one for the book it opens.
+          // The books with a page of their own (data/bookPages.ts). Their
+          // buttons sit here from the start, so search engines find them; the
+          // card script shows the one for the book it opens, in place of the
+          // store box below (the book's page has the store buttons).
           bookPages.map((page) => (
-            <p data-dialog-page={page.item.id} hidden class="mt-3">
+            <div data-dialog-page={page.item.id} hidden class="mt-6">
               <a
                 href={bookPagePath(page.item.id, lang)}
-                class="inline-flex items-center gap-1 text-[16px] font-bold text-green-ink hover:underline"
+                class="flex min-h-14 w-full items-center justify-center gap-2 rounded-[12px] bg-green-primary px-6 py-3 text-center text-[17px] font-bold leading-tight text-white shadow-[0_10px_28px_-8px_rgba(23,129,96,0.6)] transition-transform duration-200 hover:-translate-y-0.5"
               >
                 {t.bookPageLink(page.item.title)}
                 <!-- Arrow right (Lucide, ISC) -->
                 <svg
                   viewBox="0 0 24 24"
-                  class="size-4"
+                  class="size-5 shrink-0"
                   fill="none"
                   stroke="currentColor"
                   stroke-width="2.5"
@@ -491,11 +492,11 @@ const levelBadge =
                   <path d="M5 12h14M12 5l7 7-7 7" />
                 </svg>
               </a>
-            </p>
+            </div>
           ))
         }
 
-        <div class="mt-6 rounded-2xl bg-green-light p-5">
+        <div data-dialog-listen class="mt-6 rounded-2xl bg-green-light p-5">
           <p class="text-[18px] font-extrabold text-green-dark">
             {t.listenTitle}
           </p>
@@ -591,9 +592,13 @@ const levelBadge =
       part("summary").textContent = d.summary ?? "";
       part("note").textContent = d.note ?? "";
       part("note").hidden = !d.note;
-      dialog
-        .querySelectorAll<HTMLElement>("[data-dialog-page]")
-        .forEach((link) => (link.hidden = link.dataset.dialogPage !== d.open));
+      // A book with its own page gets the button to it instead of the store box
+      let hasPage = false;
+      dialog.querySelectorAll<HTMLElement>("[data-dialog-page]").forEach((link) => {
+        link.hidden = link.dataset.dialogPage !== d.open;
+        hasPage ||= !link.hidden;
+      });
+      part("listen").hidden = hasPage;
       dialog.showModal();
     }),
   );

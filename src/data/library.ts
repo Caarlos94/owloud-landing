@@ -23,6 +23,10 @@ export interface LibraryItem {
   summary: { es: string; en: string };
   freeFull: boolean; // every chapter free, not just the first
   order: number | null;
+  // Adaptations only: their chapters in order, and whether the complete
+  // original is in the library too (for their pages, data/bookPages.ts)
+  chapterList?: { title: string; seconds: number }[];
+  fullBook?: boolean;
 }
 
 export const libraryItems = data as LibraryItem[];

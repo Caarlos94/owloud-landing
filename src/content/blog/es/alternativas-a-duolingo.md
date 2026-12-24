@@ -49,7 +49,7 @@ Si quieres crear el hábito con algo gratis y divertido, Duolingo cumple. Las al
 
 | App      | Gratis                                                                                                     | Con la suscripción                                                  |
 | -------- | ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| Owloud   | 2 capítulos al día en la ruta, el capítulo 1 de cada libro, 3 clásicos adaptados y 6 historias a la semana | Todo, sin límite diario, y practicar leyendo en voz alta            |
+| Owloud   | 2 capítulos al día en la ruta, el capítulo 1 de cada libro y 6 historias a la semana | Todo, sin límite diario, y practicar leyendo en voz alta            |
 | Duolingo | Todos los cursos                                                                                           | Sin anuncios, energía ilimitada y una reparación de racha al mes    |
 | Babbel   | Una lección de prueba                                                                                      | Los cursos completos                                                |
 | Busuu    | Muchas de sus funciones                                                                                    | Todas las funciones                                                 |
@@ -112,7 +112,7 @@ Memrise enseña con videos de hablantes nativos y cientos de situaciones de la v
 
 ## ¿Hay alternativas gratis?
 
-Duolingo sigue siendo la opción gratis más amplia: todos sus cursos son gratis. Owloud, Busuu y Memrise también tienen plan gratis, con límites. En Owloud avanzas 2 capítulos al día en la ruta, y tienes el capítulo 1 de cada libro, 3 clásicos adaptados completos y 6 historias cortas a la semana. Babbel solo te deja probar una lección.
+Duolingo sigue siendo la opción gratis más amplia: todos sus cursos son gratis. Owloud, Busuu y Memrise también tienen plan gratis, con límites. En Owloud avanzas 2 capítulos al día en la ruta, y tienes el capítulo 1 de cada libro y 6 historias cortas a la semana. Babbel solo te deja probar una lección.
 
 ## ¿Cuál elegir?
 

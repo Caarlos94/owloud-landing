@@ -13,8 +13,27 @@
       "es": "¿Qué pasa cuando sigues a un conejo blanco y caes por su madriguera? Una historia disparatada sobre gatos que sonríen, reinas que gritan y un país donde nada sigue las reglas.",
       "en": "What happens when you follow a white rabbit and fall down its hole? A wildly absurd story about grinning cats, shouting queens and a land where nothing follows the rules."
     },
-    "freeFull": true,
-    "order": 1
+    "freeFull": false,
+    "order": 1,
+    "chapterList": [
+      {
+        "title": "Down the Rabbit Hole",
+        "seconds": 356
+      },
+      {
+        "title": "Who Are You?",
+        "seconds": 336
+      },
+      {
+        "title": "A Mad Tea Party",
+        "seconds": 336
+      },
+      {
+        "title": "Off With Her Head!",
+        "seconds": 349
+      }
+    ],
+    "fullBook": true
   },
   {
     "id": "speckled-band-a2",
@@ -31,7 +50,26 @@
       "en": "What is the “speckled band” a young woman named before she died? An unsettling mystery about a whistle in the night, a locked room and the brilliance of Sherlock Holmes."
     },
     "freeFull": false,
-    "order": 2
+    "order": 2,
+    "chapterList": [
+      {
+        "title": "A Visitor at Baker Street",
+        "seconds": 339
+      },
+      {
+        "title": "The Angry Doctor",
+        "seconds": 359
+      },
+      {
+        "title": "The House at Stoke Moran",
+        "seconds": 368
+      },
+      {
+        "title": "The Speckled Band",
+        "seconds": 371
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "dracula-b1",
@@ -48,7 +86,50 @@
       "en": "What happens when you discover that your host isn't human? A chilling story about a castle in Transylvania, a prisoner and a count who never sleeps at night."
     },
     "freeFull": false,
-    "order": 3
+    "order": 3,
+    "chapterList": [
+      {
+        "title": "The Journey to the Castle",
+        "seconds": 555
+      },
+      {
+        "title": "A Prisoner",
+        "seconds": 494
+      },
+      {
+        "title": "The Box of Earth",
+        "seconds": 501
+      },
+      {
+        "title": "The Ship Without a Crew",
+        "seconds": 479
+      },
+      {
+        "title": "Lucy in the Night",
+        "seconds": 477
+      },
+      {
+        "title": "Blood and Garlic",
+        "seconds": 496
+      },
+      {
+        "title": "The Beautiful Lady",
+        "seconds": 505
+      },
+      {
+        "title": "The Hunters",
+        "seconds": 494
+      },
+      {
+        "title": "The Chase",
+        "seconds": 469
+      },
+      {
+        "title": "Before the Sun Goes Down",
+        "seconds": 478
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "peter-pan-a2",
@@ -64,8 +145,43 @@
       "es": "¿Y si pudieras volar a un lugar donde nadie crece nunca? Una aventura mágica sobre la infancia, los piratas y el temible Capitán Garfio.",
       "en": "What if you could fly to a place where no one ever grows up? A magical adventure about childhood, pirates and the fearsome Captain Hook."
     },
-    "freeFull": true,
-    "order": 4
+    "freeFull": false,
+    "order": 4,
+    "chapterList": [
+      {
+        "title": "The Boy at the Window",
+        "seconds": 335
+      },
+      {
+        "title": "Second to the Right",
+        "seconds": 352
+      },
+      {
+        "title": "The Wendy Bird",
+        "seconds": 379
+      },
+      {
+        "title": "The Mermaids' Lagoon",
+        "seconds": 376
+      },
+      {
+        "title": "The Open Window",
+        "seconds": 365
+      },
+      {
+        "title": "Do You Believe in Fairies?",
+        "seconds": 369
+      },
+      {
+        "title": "Hook or Me",
+        "seconds": 388
+      },
+      {
+        "title": "When Wendy Grew Up",
+        "seconds": 382
+      }
+    ],
+    "fullBook": true
   },
   {
     "id": "jungle-book-a2",
@@ -82,7 +198,26 @@
       "en": "Can a boy raised by wolves survive in the jungle with a tiger on his trail? An unforgettable adventure about friendship, courage and finding your place."
     },
     "freeFull": false,
-    "order": 5
+    "order": 5,
+    "chapterList": [
+      {
+        "title": "The Man-Cub",
+        "seconds": 333
+      },
+      {
+        "title": "The Monkey People",
+        "seconds": 310
+      },
+      {
+        "title": "The Red Flower",
+        "seconds": 301
+      },
+      {
+        "title": "The Tiger's Skin",
+        "seconds": 329
+      }
+    ],
+    "fullBook": true
   },
   {
     "id": "treasure-island-a2",
@@ -98,8 +233,35 @@
       "es": "¿Qué harías si encontraras el mapa de un tesoro pirata? Una aventura clásica sobre el mar, la traición y un cocinero que no es lo que parece.",
       "en": "What would you do if you found a pirate's treasure map? A classic adventure about the sea, betrayal and a cook who isn't what he seems."
     },
-    "freeFull": true,
-    "order": 6
+    "freeFull": false,
+    "order": 6,
+    "chapterList": [
+      {
+        "title": "The Old Sea Captain",
+        "seconds": 397
+      },
+      {
+        "title": "Long John Silver",
+        "seconds": 389
+      },
+      {
+        "title": "Alone on the Island",
+        "seconds": 375
+      },
+      {
+        "title": "The Stockade",
+        "seconds": 352
+      },
+      {
+        "title": "My Sea Adventure",
+        "seconds": 371
+      },
+      {
+        "title": "Captain Silver",
+        "seconds": 371
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "around-the-world-a2",
@@ -116,7 +278,26 @@
       "en": "Can you travel around the world in just eighty days? A race against the clock about a big bet, a stubborn detective and a journey full of surprises."
     },
     "freeFull": false,
-    "order": 7
+    "order": 7,
+    "chapterList": [
+      {
+        "title": "The Bet",
+        "seconds": 337
+      },
+      {
+        "title": "The Young Woman in Danger",
+        "seconds": 335
+      },
+      {
+        "title": "The Attack on the Train",
+        "seconds": 325
+      },
+      {
+        "title": "The Last Five Minutes",
+        "seconds": 358
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "jekyll-hyde-b1",
@@ -133,7 +314,30 @@
       "en": "Why does a respected doctor protect a cruel man? A dark mystery about friendship, secrets and the two sides we all carry inside."
     },
     "freeFull": false,
-    "order": 8
+    "order": 8,
+    "chapterList": [
+      {
+        "title": "The Door",
+        "seconds": 348
+      },
+      {
+        "title": "The Murder",
+        "seconds": 333
+      },
+      {
+        "title": "The Last Night",
+        "seconds": 373
+      },
+      {
+        "title": "Lanyon's Letter",
+        "seconds": 349
+      },
+      {
+        "title": "Jekyll's Story",
+        "seconds": 375
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "great-gatsby-b1",
@@ -150,7 +354,38 @@
       "en": "Who is the mysterious man who throws the best parties in New York? A dazzling story about money, dreams and a love that can't be forgotten."
     },
     "freeFull": false,
-    "order": 9
+    "order": 9,
+    "chapterList": [
+      {
+        "title": "The Green Light",
+        "seconds": 411
+      },
+      {
+        "title": "The Valley of Ashes",
+        "seconds": 419
+      },
+      {
+        "title": "The Party",
+        "seconds": 428
+      },
+      {
+        "title": "Gatsby's Story",
+        "seconds": 411
+      },
+      {
+        "title": "Tea at Nick's House",
+        "seconds": 434
+      },
+      {
+        "title": "The Hottest Day",
+        "seconds": 462
+      },
+      {
+        "title": "Boats Against the Current",
+        "seconds": 421
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "pride-and-prejudice-b1",
@@ -167,7 +402,38 @@
       "en": "Can love grow out of a terrible first impression? A witty story about pride, misunderstandings and two people who judged each other too soon."
     },
     "freeFull": false,
-    "order": 10
+    "order": 10,
+    "chapterList": [
+      {
+        "title": "The Man Who Would Not Dance",
+        "seconds": 403
+      },
+      {
+        "title": "Muddy Shoes",
+        "seconds": 383
+      },
+      {
+        "title": "A Charming Stranger",
+        "seconds": 375
+      },
+      {
+        "title": "Mr Collins Chooses a Wife",
+        "seconds": 352
+      },
+      {
+        "title": "An Unexpected Question",
+        "seconds": 394
+      },
+      {
+        "title": "The House in Derbyshire",
+        "seconds": 388
+      },
+      {
+        "title": "The Same Question Again",
+        "seconds": 383
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "wuthering-heights-b1",
@@ -184,7 +450,38 @@
       "en": "Can a love be so strong that it destroys everything? A stormy story about passion, revenge and two souls no one could tear apart."
     },
     "freeFull": false,
-    "order": 11
+    "order": 11,
+    "chapterList": [
+      {
+        "title": "The Boy from Liverpool",
+        "seconds": 405
+      },
+      {
+        "title": "I Am Heathcliff",
+        "seconds": 410
+      },
+      {
+        "title": "The Stranger Returns",
+        "seconds": 395
+      },
+      {
+        "title": "I Cannot Live Without My Soul",
+        "seconds": 393
+      },
+      {
+        "title": "The Girl Behind the Walls",
+        "seconds": 403
+      },
+      {
+        "title": "Locked Doors",
+        "seconds": 379
+      },
+      {
+        "title": "The Quiet Earth",
+        "seconds": 373
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "jane-eyre-b1",
@@ -201,7 +498,38 @@
       "en": "Whose strange laugh comes from the top floor? A gripping story about a brave young woman, a mansion full of secrets and an unexpected love."
     },
     "freeFull": false,
-    "order": 12
+    "order": 12,
+    "chapterList": [
+      {
+        "title": "The Girl Nobody Wanted",
+        "seconds": 404
+      },
+      {
+        "title": "A Friend at Lowood",
+        "seconds": 408
+      },
+      {
+        "title": "The Master of Thornfield",
+        "seconds": 453
+      },
+      {
+        "title": "Strange Guests",
+        "seconds": 396
+      },
+      {
+        "title": "I Am No Bird",
+        "seconds": 424
+      },
+      {
+        "title": "Alone on the Moors",
+        "seconds": 398
+      },
+      {
+        "title": "Reader, I Married Him",
+        "seconds": 400
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "frankenstein-b1",
@@ -218,7 +546,38 @@
       "en": "What happens when a scientist manages to create life with his own hands? An unforgettable story about ambition, loneliness and a creature nobody wanted."
     },
     "freeFull": false,
-    "order": 13
+    "order": 13,
+    "chapterList": [
+      {
+        "title": "A Dangerous Dream",
+        "seconds": 441
+      },
+      {
+        "title": "The Yellow Eye",
+        "seconds": 432
+      },
+      {
+        "title": "A Face in the Lightning",
+        "seconds": 428
+      },
+      {
+        "title": "The Family in the Cottage",
+        "seconds": 464
+      },
+      {
+        "title": "A Promise on the Mountain",
+        "seconds": 452
+      },
+      {
+        "title": "On Your Wedding Night",
+        "seconds": 459
+      },
+      {
+        "title": "Lost in the Darkness",
+        "seconds": 409
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "christmas-carol-a2",
@@ -235,7 +594,30 @@
       "en": "Can the coldest man in London change in a single night? A heartwarming story about three ghosts, second chances and the true meaning of Christmas."
     },
     "freeFull": false,
-    "order": 14
+    "order": 14,
+    "chapterList": [
+      {
+        "title": "The Coldest Man in London",
+        "seconds": 327
+      },
+      {
+        "title": "Christmas Long Ago",
+        "seconds": 316
+      },
+      {
+        "title": "God Bless Us, Every One",
+        "seconds": 330
+      },
+      {
+        "title": "The Ghost in Black",
+        "seconds": 267
+      },
+      {
+        "title": "The Happiest Man in London",
+        "seconds": 261
+      }
+    ],
+    "fullBook": true
   },
   {
     "id": "robinson-crusoe-a2",
@@ -252,7 +634,34 @@
       "en": "How does a man survive alone on a desert island? A gripping story about ingenuity, loneliness and a footprint in the sand that changes everything."
     },
     "freeFull": false,
-    "order": 15
+    "order": 15,
+    "chapterList": [
+      {
+        "title": "Away to Sea",
+        "seconds": 311
+      },
+      {
+        "title": "Everything from the Ship",
+        "seconds": 331
+      },
+      {
+        "title": "Poor Robin Crusoe!",
+        "seconds": 306
+      },
+      {
+        "title": "A Footprint in the Sand",
+        "seconds": 310
+      },
+      {
+        "title": "A Friend Called Friday",
+        "seconds": 327
+      },
+      {
+        "title": "The Ship That Took Me Home",
+        "seconds": 309
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "the-odyssey-b1",
@@ -269,7 +678,42 @@
       "en": "How long can the journey home last? An epic adventure about giants, goddesses, furious gods and a hero who never gives up."
     },
     "freeFull": false,
-    "order": 16
+    "order": 16,
+    "chapterList": [
+      {
+        "title": "The Long Way Home",
+        "seconds": 362
+      },
+      {
+        "title": "The Giant with One Eye",
+        "seconds": 405
+      },
+      {
+        "title": "So Close to Home",
+        "seconds": 370
+      },
+      {
+        "title": "Tied to the Mast",
+        "seconds": 351
+      },
+      {
+        "title": "The Cows of the Sun",
+        "seconds": 375
+      },
+      {
+        "title": "The Stranger from the Sea",
+        "seconds": 405
+      },
+      {
+        "title": "The Dog Who Waited",
+        "seconds": 374
+      },
+      {
+        "title": "Penelope's Test",
+        "seconds": 421
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "romeo-and-juliet-a2",
@@ -286,7 +730,30 @@
       "en": "What happens when you fall in love with the son of your worst enemy? An unforgettable story about first love, the hatred between two families and a dangerous secret."
     },
     "freeFull": false,
-    "order": 17
+    "order": 17,
+    "chapterList": [
+      {
+        "title": "The Girl at the Party",
+        "seconds": 320
+      },
+      {
+        "title": "What's in a Name?",
+        "seconds": 312
+      },
+      {
+        "title": "A Hot Day in Verona",
+        "seconds": 321
+      },
+      {
+        "title": "The Friar's Plan",
+        "seconds": 303
+      },
+      {
+        "title": "The Letter That Never Came",
+        "seconds": 307
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "dorian-gray-b1",
@@ -303,7 +770,38 @@
       "en": "What price would you pay to never grow old? A fascinating story about beauty, vanity and a portrait hidden under lock and key."
     },
     "freeFull": false,
-    "order": 18
+    "order": 18,
+    "chapterList": [
+      {
+        "title": "Youth Is Everything",
+        "seconds": 366
+      },
+      {
+        "title": "The Girl in the Little Theater",
+        "seconds": 370
+      },
+      {
+        "title": "The Night She Couldn't Act",
+        "seconds": 374
+      },
+      {
+        "title": "The Only Key",
+        "seconds": 377
+      },
+      {
+        "title": "The Face of His Soul",
+        "seconds": 368
+      },
+      {
+        "title": "A Sailor in the Fog",
+        "seconds": 376
+      },
+      {
+        "title": "The True Face",
+        "seconds": 366
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "little-women-b1",
@@ -320,7 +818,38 @@
       "en": "Which path does each sister choose when it's time to grow up? A warm story about family, dreams and four very different sisters."
     },
     "freeFull": false,
-    "order": 19
+    "order": 19,
+    "chapterList": [
+      {
+        "title": "The Breakfast They Gave Away",
+        "seconds": 397
+      },
+      {
+        "title": "The Shy Girl and the Old Man",
+        "seconds": 371
+      },
+      {
+        "title": "Thin Ice",
+        "seconds": 364
+      },
+      {
+        "title": "Twenty-Five Dollars",
+        "seconds": 370
+      },
+      {
+        "title": "Meg Says Yes, Jo Says No",
+        "seconds": 363
+      },
+      {
+        "title": "A Story for Beth",
+        "seconds": 357
+      },
+      {
+        "title": "In the Rain",
+        "seconds": 363
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "emma-b1",
@@ -337,7 +866,38 @@
       "en": "What could go wrong when a young woman decides to find her friend a husband? A charming comedy about love, mistakes and how little we know ourselves."
     },
     "freeFull": false,
-    "order": 20
+    "order": 20,
+    "chapterList": [
+      {
+        "title": "Emma Makes a Match",
+        "seconds": 386
+      },
+      {
+        "title": "A Riddle for Harriet",
+        "seconds": 394
+      },
+      {
+        "title": "A Piano for Jane",
+        "seconds": 392
+      },
+      {
+        "title": "Mr Knightley Dances",
+        "seconds": 383
+      },
+      {
+        "title": "The Picnic on Box Hill",
+        "seconds": 406
+      },
+      {
+        "title": "Two Secrets",
+        "seconds": 371
+      },
+      {
+        "title": "Three Weddings",
+        "seconds": 382
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "tom-sawyer-a2",
@@ -354,7 +914,34 @@
       "en": "What happens when a mischievous boy shows up at his own funeral? A funny story about friendship, pranks and the dream of being a pirate."
     },
     "freeFull": false,
-    "order": 21
+    "order": 21,
+    "chapterList": [
+      {
+        "title": "The Best Job in Town",
+        "seconds": 355
+      },
+      {
+        "title": "The New Girl",
+        "seconds": 341
+      },
+      {
+        "title": "A Dead Cat at Midnight",
+        "seconds": 337
+      },
+      {
+        "title": "The Pirates Come Home",
+        "seconds": 339
+      },
+      {
+        "title": "Tom Tells the Truth",
+        "seconds": 323
+      },
+      {
+        "title": "Lost in the Dark",
+        "seconds": 372
+      }
+    ],
+    "fullBook": true
   },
   {
     "id": "monte-cristo-b1",
@@ -371,7 +958,42 @@
       "en": "What does an innocent man do when he gets out of prison fourteen years later? An intense story about betrayal, patience and a revenge planned step by step."
     },
     "freeFull": false,
-    "order": 22
+    "order": 22,
+    "chapterList": [
+      {
+        "title": "The Pharaon Comes Home",
+        "seconds": 436
+      },
+      {
+        "title": "A Letter in the Fire",
+        "seconds": 426
+      },
+      {
+        "title": "The Man Behind the Wall",
+        "seconds": 444
+      },
+      {
+        "title": "A Sack in the Sea",
+        "seconds": 388
+      },
+      {
+        "title": "The Red Purse",
+        "seconds": 404
+      },
+      {
+        "title": "The Count Comes to Paris",
+        "seconds": 389
+      },
+      {
+        "title": "One by One",
+        "seconds": 380
+      },
+      {
+        "title": "A Sail on the Horizon",
+        "seconds": 386
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "baskervilles-a2",
@@ -388,7 +1010,34 @@
       "en": "Is there really a giant hound hunting a family? A classic mystery about an ancient curse, footprints on the moor and the most famous case of Holmes and Watson."
     },
     "freeFull": false,
-    "order": 23
+    "order": 23,
+    "chapterList": [
+      {
+        "title": "The Curse of the Baskervilles",
+        "seconds": 311
+      },
+      {
+        "title": "The Man with the Black Beard",
+        "seconds": 332
+      },
+      {
+        "title": "A Strange Warning",
+        "seconds": 325
+      },
+      {
+        "title": "A Candle at Midnight",
+        "seconds": 333
+      },
+      {
+        "title": "The Stone Hut",
+        "seconds": 337
+      },
+      {
+        "title": "Out of the Fog",
+        "seconds": 338
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "phantom-of-the-opera-b1",
@@ -405,7 +1054,38 @@
       "en": "Who is speaking in a dressing room where there's no one? A mysterious story about music, obsession and a secret beneath the Paris Opera."
     },
     "freeFull": false,
-    "order": 24
+    "order": 24,
+    "chapterList": [
+      {
+        "title": "The Girl from the Chorus",
+        "seconds": 365
+      },
+      {
+        "title": "The Red Scarf",
+        "seconds": 414
+      },
+      {
+        "title": "Box Five",
+        "seconds": 376
+      },
+      {
+        "title": "Through the Mirror",
+        "seconds": 383
+      },
+      {
+        "title": "A Promise on the Roof",
+        "seconds": 372
+      },
+      {
+        "title": "A Forest of Mirrors",
+        "seconds": 386
+      },
+      {
+        "title": "A Kiss on the Forehead",
+        "seconds": 376
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "don-quixote-b1",
@@ -422,7 +1102,42 @@
       "en": "Is the promise of an island worth following a madman? A heartwarming comedy about windmills that look like giants, inns that look like castles and a very patient squire."
     },
     "freeFull": false,
-    "order": 25
+    "order": 25,
+    "chapterList": [
+      {
+        "title": "Armor From the Attic",
+        "seconds": 406
+      },
+      {
+        "title": "How I Became a Squire",
+        "seconds": 422
+      },
+      {
+        "title": "Giants on the Hill",
+        "seconds": 413
+      },
+      {
+        "title": "The Barber's Basin",
+        "seconds": 410
+      },
+      {
+        "title": "A Book About Us",
+        "seconds": 389
+      },
+      {
+        "title": "The Knight of the Mirrors",
+        "seconds": 406
+      },
+      {
+        "title": "My Island at Last",
+        "seconds": 379
+      },
+      {
+        "title": "The Last Adventure",
+        "seconds": 353
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "war-of-the-worlds-a2",
@@ -439,7 +1154,34 @@
       "en": "Will a man see his wife again when the Martians arrive? A gripping story about a cylinder from Mars, huge machines and a long road home."
     },
     "freeFull": false,
-    "order": 26
+    "order": 26,
+    "chapterList": [
+      {
+        "title": "A Falling Star",
+        "seconds": 321
+      },
+      {
+        "title": "The Thing in the Sand",
+        "seconds": 313
+      },
+      {
+        "title": "Machines in the Storm",
+        "seconds": 339
+      },
+      {
+        "title": "The Battle at the River",
+        "seconds": 307
+      },
+      {
+        "title": "The Hole in the Wall",
+        "seconds": 317
+      },
+      {
+        "title": "The Empty City",
+        "seconds": 325
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "les-miserables-b1",
@@ -456,7 +1198,42 @@
       "en": "Can a man really change? An unforgettable story about nineteen years in prison for a loaf of bread, a bishop who treats him like a friend and an inspector who never forgets a face."
     },
     "freeFull": false,
-    "order": 27
+    "order": 27,
+    "chapterList": [
+      {
+        "title": "A Door With No Lock",
+        "seconds": 433
+      },
+      {
+        "title": "A Promise He Never Made",
+        "seconds": 419
+      },
+      {
+        "title": "The Mayor and the Inspector",
+        "seconds": 408
+      },
+      {
+        "title": "The Wrong Man",
+        "seconds": 405
+      },
+      {
+        "title": "Christmas Eve",
+        "seconds": 403
+      },
+      {
+        "title": "The Girl in the Garden",
+        "seconds": 409
+      },
+      {
+        "title": "One Night in June",
+        "seconds": 391
+      },
+      {
+        "title": "The Last Light",
+        "seconds": 412
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "beauty-and-the-beast-a2",
@@ -473,7 +1250,34 @@
       "en": "What question does the Beast ask Beauty every night at nine? A magical tale about a brave daughter, a lonely castle and an answer that can change everything."
     },
     "freeFull": false,
-    "order": 28
+    "order": 28,
+    "chapterList": [
+      {
+        "title": "Three Daughters",
+        "seconds": 285
+      },
+      {
+        "title": "A Table for One",
+        "seconds": 291
+      },
+      {
+        "title": "The Price of a Rose",
+        "seconds": 314
+      },
+      {
+        "title": "Supper at Nine",
+        "seconds": 316
+      },
+      {
+        "title": "A Week at Home",
+        "seconds": 300
+      },
+      {
+        "title": "The Beast in the Garden",
+        "seconds": 300
+      }
+    ],
+    "fullBook": false
   },
   {
     "id": "christmas-carol",
