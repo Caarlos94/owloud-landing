@@ -3,18 +3,27 @@
 // karaoke text, as the app plays it. Tapping a word pauses the audio and
 // shows its translation in the language picked at the top. The audio, the
 // timed words and the translations come from scripts/build-demo.mjs
-// (public/demo/ and src/data/demo.json); nothing is fetched until play.
+// (public/demo/ and src/data/demo.json, or a book page's clip in
+// src/data/demos/); nothing is fetched until play.
 import { Image } from "astro:assets";
-import demo from "../data/demo.json";
+import defaultDemo from "../data/demo.json";
+import type { Demo } from "../data/bookPages";
 import { libraryItem } from "../data/library";
 import { home } from "../i18n/home";
 import { appStoreButtonUrl, type Lang } from "../i18n/ui";
 
 interface Props {
   lang: Lang;
+  // A book page's own clip (scripts/build-demo.mjs); the home's by default
+  data?: Demo;
+  // The book page's heading and the end card's question, in place of the home's
+  title?: string;
+  text?: string;
+  endTitle?: string;
 }
 
-const { lang } = Astro.props;
+const { lang, data, title, text, endTitle } = Astro.props;
+const demo = data ?? defaultDemo;
 const t = home[lang];
 const book = libraryItem(demo.book);
 
@@ -35,7 +44,7 @@ const languages = [
 // that ends a sentence ("Chapter 1 Down the Rabbit Hole."), drawn apart.
 const words = demo.words as [string, number, number, string?][];
 const titleEnd = words.findIndex(([text]) => /[.!?]$/.test(text)) + 1;
-const clipTime = `0:${String(demo.seconds).padStart(2, "0")}`;
+const clipTime = `0:${String(Math.round(demo.seconds)).padStart(2, "0")}`;
 
 const wordClass =
   "-mx-[3px] rounded-md px-[3px] transition-colors duration-150 data-on:bg-amber data-on:text-white";
@@ -46,9 +55,9 @@ const wordClass =
     <h2
       class="text-[clamp(30px,4vw,48px)] font-black leading-tight tracking-[-0.02em] text-green-dark"
     >
-      {t.demoTitle}
+      {title ?? t.demoTitle}
     </h2>
-    <p class="mt-4 text-[17px] md:text-[19px]">{t.demoText}</p>
+    <p class="mt-4 text-[17px] md:text-[19px]">{text ?? t.demoText}</p>
   </div>
 
   <div
@@ -209,7 +218,7 @@ const wordClass =
     >
       <div class="sticky top-[max(96px,calc(50vh-130px))] mx-auto max-w-sm">
         <p class="text-[26px] font-black leading-tight text-green-dark">
-          {t.demoEndTitle}
+          {endTitle ?? t.demoEndTitle}
         </p>
         <p class="mt-2 text-[17px] font-semibold">{t.demoEndText}</p>
         <div class="mt-6 flex flex-wrap justify-center gap-3">
@@ -260,23 +269,28 @@ const wordClass =
     {t.demoHint}
   </p>
 
-  <!-- What the script needs: the parts of speech in the page's language -->
+  <!-- What the script needs: the parts of speech in the page's language, and
+       this clip's timed words and translations -->
   <script type="application/json" data-demo-pos set:html={JSON.stringify(t.demoPos)} />
+  <script
+    type="application/json"
+    data-demo-data
+    set:html={JSON.stringify({ words: demo.words, entries: demo.entries, seconds: demo.seconds })}
+  />
 </section>
 
 <script>
   // ─── Listening demo ───
   // A requestAnimationFrame loop reads the audio's clock while it plays and
   // lights the word being read; a tap on a word pauses and shows its card.
-  import demo from "../data/demo.json";
-
   type Word = [string, number, number, string?];
   type Entry = { pos: string; tr: Record<string, string> };
 
   const root = document.querySelector<HTMLElement>("[data-demo]");
   if (root) {
-    const words = demo.words as Word[];
-    const entries = demo.entries as Record<string, Entry>;
+    const demo: { words: Word[]; entries: Record<string, Entry>; seconds: number } =
+      JSON.parse(document.querySelector("[data-demo-data]")?.textContent ?? "{}");
+    const { words, entries } = demo;
     const pos: Record<string, string> = JSON.parse(
       document.querySelector("[data-demo-pos]")?.textContent ?? "{}",
     );

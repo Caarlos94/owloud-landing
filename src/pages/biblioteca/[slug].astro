@@ -1,0 +1,111 @@
+---
+// ─── A book's page, /biblioteca/<slug>/ ──────────────────────────────────────
+// A short centered hero with the facts, and right under it the real opening
+// of chapter 1 playing with its karaoke text; then the chapters, the usual
+// questions and more books at the level. Spanish only for now: the books and
+// their copy are in src/data/bookPages.ts.
+import { Image } from "astro:assets";
+import Base from "../../layouts/Base.astro";
+import StoreButtons from "../../components/StoreButtons.astro";
+import ClosingCta from "../../components/ClosingCta.astro";
+import ListenDemo from "../../components/ListenDemo.astro";
+import BookCrumbs from "../../components/book/BookCrumbs.astro";
+import BookChapters from "../../components/book/BookChapters.astro";
+import BookFaq from "../../components/book/BookFaq.astro";
+import BookRelated from "../../components/book/BookRelated.astro";
+import BookSchema from "../../components/book/BookSchema.astro";
+import { bookPages, levelName, minutes, type BookPage } from "../../data/bookPages";
+
+export function getStaticPaths() {
+  return bookPages.map((book) => ({ params: { slug: book.slug }, props: { book } }));
+}
+
+interface Props {
+  book: BookPage;
+}
+
+const { book } = Astro.props;
+const { item } = book;
+const path = `/biblioteca/${book.slug}/`;
+const level = levelName(book);
+const stats = [
+  { value: item.level, label: `Nivel ${level}` },
+  { value: String(book.chapters.length), label: "Capítulos" },
+  { value: minutes(item.seconds), label: "En total" },
+  { value: "Gratis", label: "El capítulo 1" },
+];
+// The clip's length, to the nearest 5 seconds: "Los primeros 35 segundos"
+const clipSeconds = Math.round(book.demo.seconds / 5) * 5;
+---
+
+<Base
+  lang="es"
+  title={`${item.title} en inglés (${item.level}): audiolibro con texto · Owloud`}
+  description={`Escucha ${item.title}, de ${item.author}, en inglés fácil (nivel ${item.level}): ${book.chapters.length} capítulos, unos ${minutes(item.seconds)}, con el texto que se ilumina mientras escuchas. El capítulo 1 es gratis.`}
+  image={item.hero}
+>
+  <BookSchema book={book} path={path} />
+  <main class="overflow-x-hidden">
+    <!-- ─── Hero ─── -->
+    <section class="mx-auto max-w-6xl px-6 pt-32 text-center lg:pt-40">
+      <BookCrumbs title={item.title} class="flex justify-center" />
+      <Image
+        src={item.cover}
+        alt={`Portada de ${item.title}`}
+        widths={[150, 300]}
+        sizes="150px"
+        width={300}
+        height={450}
+        loading="eager"
+        class="mx-auto mt-8 aspect-[2/3] w-[150px] -rotate-2 rounded-xl bg-green-light object-cover shadow-[0_22px_36px_-16px_rgba(6,60,49,0.6)]"
+      />
+      <h1
+        class="mx-auto mt-8 max-w-4xl text-[clamp(38px,5.4vw,64px)] font-black leading-[1.04] tracking-[-0.03em] text-green-dark"
+      >
+        <span lang="en">{item.title}</span>
+        <span class="block text-green-primary">en inglés fácil</span>
+      </h1>
+      <p class="mt-3 text-[17px] font-semibold">
+        {item.author} · en español, «{book.nameEs}»
+      </p>
+      <p
+        class="mx-auto mt-5 max-w-2xl text-[18px] font-semibold leading-[1.45] text-green-dark md:text-[20px]"
+      >
+        {item.summary.es}
+      </p>
+      <div class="card-sticker mx-auto mt-10 max-w-3xl overflow-hidden text-left">
+        <dl class="grid grid-cols-2 gap-px bg-green-dark/15 md:grid-cols-4">
+          {
+            stats.map((stat) => (
+              <div class="flex flex-col-reverse bg-white px-4 py-5">
+                <dt class="text-[14px] font-bold">{stat.label}</dt>
+                <dd class="text-[30px] font-black leading-tight text-green-dark">
+                  {stat.value}
+                </dd>
+              </div>
+            ))
+          }
+        </dl>
+      </div>
+      <StoreButtons lang="es" class="mt-8 justify-center" />
+    </section>
+
+    <!-- ─── Listen: the opening of chapter 1 ─── -->
+    <ListenDemo
+      lang="es"
+      data={book.demo}
+      title="Escucha cómo empieza"
+      text={`Los primeros ${clipSeconds} segundos del capítulo 1, como suenan en la app. Toca cualquier palabra para ver su traducción.`}
+      endTitle={book.demoEnd}
+    />
+
+    <BookChapters book={book} class="pb-16" />
+    <BookFaq book={book} class="pb-16" />
+    <BookRelated book={book} class="pb-20" />
+    <ClosingCta
+      lang="es"
+      title="Sigue la historia en Owloud"
+      text="El capítulo 1 es gratis. Descarga la app y escucha cómo sigue."
+    />
+  </main>
+</Base>

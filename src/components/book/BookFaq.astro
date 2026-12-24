@@ -1,0 +1,45 @@
+---
+// A book page's questions, open by default so they read as plain text to
+// search engines and AIs (the same answers go into the FAQPage data).
+import { bookFaq, type BookPage } from "../../data/bookPages";
+
+interface Props {
+  book: BookPage;
+  class?: string;
+}
+
+const { book, class: className } = Astro.props;
+const faq = bookFaq(book);
+---
+
+<section class:list={["mx-auto max-w-3xl px-6", className]}>
+  <h2
+    class="text-[clamp(26px,3.4vw,34px)] font-extrabold leading-tight text-green-dark"
+  >
+    Preguntas frecuentes
+  </h2>
+  <div class="mt-6 space-y-3">
+    {
+      faq.map(({ q, a }) => (
+        <details open class="card-sticker group px-5 py-4">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-[17px] font-extrabold leading-snug text-green-dark">
+            {q}
+            <svg
+              viewBox="0 0 24 24"
+              class="size-5 shrink-0 transition-transform group-open:rotate-180"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </summary>
+          <p class="mt-2 text-[16px] leading-relaxed">{a}</p>
+        </details>
+      ))
+    }
+  </div>
+</section>

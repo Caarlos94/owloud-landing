@@ -1,0 +1,63 @@
+---
+// A book page's structured data: the audiobook, its FAQ and the breadcrumb.
+import { bookFaq, type BookPage } from "../../data/bookPages";
+import { organization } from "../../i18n/ui";
+
+interface Props {
+  book: BookPage;
+  path: string;
+}
+
+const { book, path } = Astro.props;
+const { item } = book;
+const url = new URL(path, Astro.site).href;
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Audiobook",
+    name: item.title,
+    alternateName: book.nameEs,
+    url,
+    image: item.cover,
+    inLanguage: "en",
+    author: { "@type": "Person", name: item.author },
+    educationalLevel: item.level,
+    duration: `PT${Math.round(item.seconds / 60)}M`,
+    description: item.summary.es,
+    publisher: { "@id": organization["@id"] },
+    // The adaptation's source: the original book
+    isBasedOn: {
+      "@type": "Book",
+      name: item.title,
+      author: { "@type": "Person", name: item.author },
+      datePublished: String(book.published),
+    },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: bookFaq(book).map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      ["Inicio", "/"],
+      ["Biblioteca", "/biblioteca/"],
+      [item.title, path],
+    ].map(([name, p], i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name,
+      item: new URL(p, Astro.site).href,
+    })),
+  },
+];
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

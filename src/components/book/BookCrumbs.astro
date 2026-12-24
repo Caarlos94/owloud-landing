@@ -1,0 +1,18 @@
+---
+// Inicio / Biblioteca / <title>, as on the library page
+interface Props {
+  title: string;
+  class?: string;
+}
+const { title, class: className } = Astro.props;
+---
+
+<nav aria-label="Ruta" class={className}>
+  <ol class="flex flex-wrap items-center gap-2 text-[14px] font-bold text-green-dark/65">
+    <li><a href="/" class="hover:text-green-ink">Inicio</a></li>
+    <li aria-hidden="true">/</li>
+    <li><a href="/biblioteca/" class="hover:text-green-ink">Biblioteca</a></li>
+    <li aria-hidden="true">/</li>
+    <li aria-current="page" class="text-green-dark">{title}</li>
+  </ol>
+</nav>
