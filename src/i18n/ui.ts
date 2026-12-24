@@ -41,6 +41,23 @@ export const socialLinks = [
   { name: "TikTok", handle: "@owloud.learn.engli", url: "https://www.tiktok.com/@owloud.learn.engli" },
 ];
 
+// Owloud as one organization in the structured data (JSON-LD) of the home,
+// the blog and the about page. The same @id everywhere tells search engines
+// and AIs it's one brand, and sameAs ties it to its official pages elsewhere
+// (the App Store listing and the accounts above), so they read them all as
+// Owloud's. Only official profiles go here, never a persona account. The
+// Facebook page isn't in the footer, so it's listed on its own (its id link,
+// which keeps working if the page is renamed).
+const facebookPageUrl = "https://www.facebook.com/profile.php?id=61594295852738";
+export const organization = {
+  "@type": "Organization",
+  "@id": "https://owloud.app/#organization",
+  name: "Owloud",
+  url: "https://owloud.app/",
+  logo: "https://owloud.app/owloud-mascot.png",
+  sameAs: [appStoreUrl, ...socialLinks.map((s) => s.url), facebookPageUrl],
+};
+
 // Each language written in itself, for the language menu
 export const languageNames: Record<Lang, string> = {
   es: "Español",

@@ -14,7 +14,7 @@ import {
 } from "../data/blog";
 import { libraryItem } from "../data/library";
 import { blog } from "../i18n/blog";
-import { blogPath, homePath, type Lang } from "../i18n/ui";
+import { blogPath, homePath, organization, type Lang } from "../i18n/ui";
 
 interface Props {
   lang: Lang;
@@ -25,7 +25,7 @@ const t = blog[lang];
 const posts = await blogPosts(lang);
 const [latest, ...older] = posts;
 
-const owloud = { "@type": "Organization", name: "Owloud", url: Astro.site!.href };
+const owloud = organization;
 const schemas = [
   {
     "@context": "https://schema.org",

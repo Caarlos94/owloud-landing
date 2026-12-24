@@ -8,7 +8,13 @@ import ClosingCta from "./ClosingCta.astro";
 import { catalogLevels } from "../data/library";
 import { appStats } from "../data/path";
 import { about } from "../i18n/about";
-import { aboutPath, homePath, socialLinks, type Lang } from "../i18n/ui";
+import {
+  aboutPath,
+  homePath,
+  organization,
+  socialLinks,
+  type Lang,
+} from "../i18n/ui";
 
 interface Props {
   lang: Lang;
@@ -40,6 +46,15 @@ const stats = [
   },
 ];
 
+// The page is about Owloud: the organization, with its official profiles
+const aboutSchema = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  url: new URL(aboutPath[lang], Astro.site).href,
+  inLanguage: lang,
+  mainEntity: organization,
+};
+
 // Breadcrumb structured data, for the "Owloud › Nosotros" line in Google
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -68,7 +83,7 @@ const sectionTitle =
 >
   <script
     type="application/ld+json"
-    set:html={JSON.stringify(breadcrumbSchema)}
+    set:html={JSON.stringify([aboutSchema, breadcrumbSchema])}
   />
   <main class="overflow-x-hidden">
     <!-- ─── Hero ────────────────────────────────────────────────────────── -->

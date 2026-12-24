@@ -18,6 +18,7 @@ import {
   appStoreUrl,
   homePath,
   libraryPath,
+  organization,
   ui,
   type Lang,
 } from "../i18n/ui";
@@ -171,10 +172,12 @@ const icons: Record<string, string[]> = {
 //   },
 // ];
 
-// Structured data: the app itself (what it is, where it runs, free to
-// download; no rating, which lives on the App Store listing) and the FAQ,
-// which makes the answers eligible for rich results in Google search
+// Structured data: Owloud the organization and its profiles, the app itself
+// (what it is, where it runs, free to download; no rating, which lives on the
+// App Store listing) and the FAQ, which makes the answers eligible for rich
+// results in Google search
 const schemas = [
+  { "@context": "https://schema.org", ...organization },
   {
     "@context": "https://schema.org",
     "@type": "MobileApplication",
@@ -185,6 +188,7 @@ const schemas = [
     operatingSystem: "iOS",
     applicationCategory: "EducationalApplication",
     offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
+    publisher: { "@id": organization["@id"] },
   },
   {
     "@context": "https://schema.org",
