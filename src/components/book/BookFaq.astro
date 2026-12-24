@@ -1,6 +1,7 @@
 ---
 // A book page's questions, open by default so they read as plain text to
-// search engines and AIs (the same answers go into the FAQPage data).
+// search engines and AIs (the same answers go into the FAQPage data). An
+// answer may end in a link to the book's other version, on the page only.
 import type { BookPage } from "../../data/bookPages";
 import { book as copy } from "../../i18n/book";
 import type { Lang } from "../../i18n/ui";
@@ -24,7 +25,7 @@ const faq = t.faq(book);
   </h2>
   <div class="mt-6 space-y-3">
     {
-      faq.map(({ q, a }) => (
+      faq.map(({ q, a, link }) => (
         <details open class="card-sticker group px-5 py-4">
           <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-[17px] font-extrabold leading-snug text-green-dark">
             {q}
@@ -41,7 +42,17 @@ const faq = t.faq(book);
               <path d="m6 9 6 6 6-6" />
             </svg>
           </summary>
-          <p class="mt-2 text-[16px] leading-relaxed">{a}</p>
+          <p class="mt-2 text-[16px] leading-relaxed">
+            {a}
+            {link && (
+              <>
+                {" "}
+                <a href={link.href} class="font-bold text-green-ink underline decoration-2 underline-offset-4 hover:text-green-dark">
+                  {link.text}
+                </a>
+              </>
+            )}
+          </p>
         </details>
       ))
     }

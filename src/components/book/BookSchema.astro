@@ -31,7 +31,7 @@ const schema = [
     duration: `PT${Math.round(item.seconds / 60)}M`,
     description: item.summary[lang],
     publisher: { "@id": organization["@id"] },
-    // The adaptation's source: the original book
+    // The book it reads: a classic as written, or an adaptation's source
     isBasedOn: {
       "@type": "Book",
       name: book.original ?? item.title,

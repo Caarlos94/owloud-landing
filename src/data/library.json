@@ -33,7 +33,7 @@
         "seconds": 349
       }
     ],
-    "fullBook": true
+    "fullBookId": "alice-wonderland"
   },
   {
     "id": "speckled-band-a2",
@@ -69,7 +69,7 @@
         "seconds": 371
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "dracula-b1",
@@ -129,7 +129,7 @@
         "seconds": 478
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "peter-pan-a2",
@@ -181,7 +181,7 @@
         "seconds": 382
       }
     ],
-    "fullBook": true
+    "fullBookId": "peter-pan"
   },
   {
     "id": "jungle-book-a2",
@@ -217,7 +217,7 @@
         "seconds": 329
       }
     ],
-    "fullBook": true
+    "fullBookId": "jungle-book"
   },
   {
     "id": "treasure-island-a2",
@@ -261,7 +261,7 @@
         "seconds": 371
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "around-the-world-a2",
@@ -297,7 +297,7 @@
         "seconds": 358
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "jekyll-hyde-b1",
@@ -337,7 +337,7 @@
         "seconds": 375
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "great-gatsby-b1",
@@ -385,7 +385,7 @@
         "seconds": 421
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "pride-and-prejudice-b1",
@@ -433,7 +433,7 @@
         "seconds": 383
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "wuthering-heights-b1",
@@ -481,7 +481,7 @@
         "seconds": 373
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "jane-eyre-b1",
@@ -529,7 +529,7 @@
         "seconds": 400
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "frankenstein-b1",
@@ -577,7 +577,7 @@
         "seconds": 409
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "christmas-carol-a2",
@@ -617,7 +617,7 @@
         "seconds": 261
       }
     ],
-    "fullBook": true
+    "fullBookId": "christmas-carol"
   },
   {
     "id": "robinson-crusoe-a2",
@@ -661,7 +661,7 @@
         "seconds": 309
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "the-odyssey-b1",
@@ -713,7 +713,7 @@
         "seconds": 421
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "romeo-and-juliet-a2",
@@ -753,7 +753,7 @@
         "seconds": 307
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "dorian-gray-b1",
@@ -801,7 +801,7 @@
         "seconds": 366
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "little-women-b1",
@@ -849,7 +849,7 @@
         "seconds": 363
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "emma-b1",
@@ -897,7 +897,7 @@
         "seconds": 382
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "tom-sawyer-a2",
@@ -941,7 +941,7 @@
         "seconds": 372
       }
     ],
-    "fullBook": true
+    "fullBookId": "tom-sawyer"
   },
   {
     "id": "monte-cristo-b1",
@@ -993,7 +993,7 @@
         "seconds": 386
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "baskervilles-a2",
@@ -1037,7 +1037,7 @@
         "seconds": 338
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "phantom-of-the-opera-b1",
@@ -1085,7 +1085,7 @@
         "seconds": 376
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "don-quixote-b1",
@@ -1137,7 +1137,7 @@
         "seconds": 353
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "war-of-the-worlds-a2",
@@ -1181,7 +1181,7 @@
         "seconds": 325
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "les-miserables-b1",
@@ -1233,7 +1233,7 @@
         "seconds": 412
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "beauty-and-the-beast-a2",
@@ -1277,7 +1277,7 @@
         "seconds": 300
       }
     ],
-    "fullBook": false
+    "fullBookId": null
   },
   {
     "id": "christmas-carol",
@@ -1294,7 +1294,40 @@
       "en": "What would you see if a ghost showed you your past, your present and your future? A heartwarming story about an old miser, one Christmas Eve and the chance to change."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "Marley's Ghost",
+        "seconds": 623,
+        "part": 1
+      },
+      {
+        "title": "The Face on the Door",
+        "seconds": 741,
+        "part": 2
+      },
+      {
+        "title": "Marley's Warning",
+        "seconds": 725,
+        "part": 3
+      },
+      {
+        "title": "The First of the Three Spirits",
+        "seconds": 2005
+      },
+      {
+        "title": "The Second of the Three Spirits",
+        "seconds": 2673
+      },
+      {
+        "title": "The Last of the Spirits",
+        "seconds": 1682
+      },
+      {
+        "title": "The End of It",
+        "seconds": 748
+      }
+    ]
   },
   {
     "id": "aesop-fables",
@@ -1311,7 +1344,61 @@
       "en": "What can a clever fox, a proud lion and a hardworking ant teach us? Short fables about wit, vanity and lessons that still ring true."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "The Goose with the Golden Eggs",
+        "seconds": 676
+      },
+      {
+        "title": "The Wolf Turned Shepherd",
+        "seconds": 852
+      },
+      {
+        "title": "The Two Pots",
+        "seconds": 1058
+      },
+      {
+        "title": "The Old Man and the Three Young Men",
+        "seconds": 952
+      },
+      {
+        "title": "The Wolf and the Lion",
+        "seconds": 911
+      },
+      {
+        "title": "The Bear and the Two Travelers",
+        "seconds": 814
+      },
+      {
+        "title": "The Laborer and the Snake",
+        "seconds": 1065
+      },
+      {
+        "title": "The Boar and the Ass",
+        "seconds": 1071
+      },
+      {
+        "title": "The Father and His Sons",
+        "seconds": 900
+      },
+      {
+        "title": "The Wolves and the Sheep",
+        "seconds": 983
+      },
+      {
+        "title": "The Viper and the File",
+        "seconds": 1045
+      },
+      {
+        "title": "The Peacock and the Magpie",
+        "seconds": 986
+      },
+      {
+        "title": "The Hunter and the Wolf",
+        "seconds": 911
+      }
+    ]
   },
   {
     "id": "alice-wonderland",
@@ -1328,7 +1415,57 @@
       "en": "Where does the hole of a rabbit in a hurry, with a pocket watch, lead? A wildly absurd story about a grinning cat, a furious queen and a land where nothing makes sense."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "Down the Rabbit-Hole",
+        "seconds": 770
+      },
+      {
+        "title": "The Pool of Tears",
+        "seconds": 756
+      },
+      {
+        "title": "A Caucus-Race and a Long Tale",
+        "seconds": 614
+      },
+      {
+        "title": "The Rabbit Sends in a Little Bill",
+        "seconds": 917
+      },
+      {
+        "title": "Advice from a Caterpillar",
+        "seconds": 811
+      },
+      {
+        "title": "Pig and Pepper",
+        "seconds": 967
+      },
+      {
+        "title": "A Mad Tea-Party",
+        "seconds": 875
+      },
+      {
+        "title": "The Queen's Croquet-Ground",
+        "seconds": 897
+      },
+      {
+        "title": "The Mock Turtle's Story",
+        "seconds": 891
+      },
+      {
+        "title": "The Lobster Quadrille",
+        "seconds": 812
+      },
+      {
+        "title": "Who Stole the Tarts?",
+        "seconds": 712
+      },
+      {
+        "title": "Alice's Evidence",
+        "seconds": 778
+      }
+    ]
   },
   {
     "id": "old-mother-west-wind",
@@ -1345,7 +1482,73 @@
       "en": "What happens in the meadow when no one is looking? Cheerful tales about playful breezes, mischievous animals and the little adventures of every day."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "Mrs. Redwing's Speckled Egg",
+        "seconds": 284
+      },
+      {
+        "title": "Why Grandfather Frog Has No Tail",
+        "seconds": 277
+      },
+      {
+        "title": "How Reddy Fox Was Surprised",
+        "seconds": 367
+      },
+      {
+        "title": "Why Jimmy Skunk Wears Stripes",
+        "seconds": 542
+      },
+      {
+        "title": "The Wilful Little Breeze",
+        "seconds": 346
+      },
+      {
+        "title": "Reddy Fox Goes Fishing",
+        "seconds": 393
+      },
+      {
+        "title": "Jimmy Skunk Looks for Beetles",
+        "seconds": 360
+      },
+      {
+        "title": "Billy Mink's Swimming Party",
+        "seconds": 321
+      },
+      {
+        "title": "Peter Rabbit Plays a Joke",
+        "seconds": 363
+      },
+      {
+        "title": "How Sammy Jay Was Found Out",
+        "seconds": 422
+      },
+      {
+        "title": "Jerry Muskrat's Party",
+        "seconds": 246
+      },
+      {
+        "title": "Bobby Coon and Reddy Fox Play Tricks",
+        "seconds": 435
+      },
+      {
+        "title": "Johnny Chuck Finds the Best Thing in the World",
+        "seconds": 291
+      },
+      {
+        "title": "Little Joe Otter's Slippery Slide",
+        "seconds": 301
+      },
+      {
+        "title": "The Tail of Tommy Trout Who Did Not Mind",
+        "seconds": 185
+      },
+      {
+        "title": "Spotty the Turtle Wins a Race",
+        "seconds": 630
+      }
+    ]
   },
   {
     "id": "from-the-heart",
@@ -1362,7 +1565,37 @@
       "en": "Can your thoughts change your whole life? A short, wise book about character, habits and the change that begins within."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "The Heart and the Life",
+        "seconds": 174
+      },
+      {
+        "title": "The Nature and Power of Mind",
+        "seconds": 302
+      },
+      {
+        "title": "Formation of Habit",
+        "seconds": 379
+      },
+      {
+        "title": "Doing and Knowing",
+        "seconds": 375
+      },
+      {
+        "title": "First Steps in the Higher Life",
+        "seconds": 1558
+      },
+      {
+        "title": "Mental Conditions and Their Effects",
+        "seconds": 483
+      },
+      {
+        "title": "Exhortation",
+        "seconds": 236
+      }
+    ]
   },
   {
     "id": "peter-pan",
@@ -1379,7 +1612,83 @@
       "en": "What happens when a boy who doesn't want to grow up flies in through your window? A magical adventure about Neverland, fairies and Captain Hook."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "Peter Breaks Through",
+        "seconds": 545,
+        "part": 1
+      },
+      {
+        "title": "The Boy at the Window",
+        "seconds": 684,
+        "part": 2
+      },
+      {
+        "title": "The Shadow",
+        "seconds": 1241
+      },
+      {
+        "title": "Come Away, Come Away",
+        "seconds": 1710
+      },
+      {
+        "title": "The Flight",
+        "seconds": 1158
+      },
+      {
+        "title": "The Island Come True",
+        "seconds": 1519
+      },
+      {
+        "title": "The Little House",
+        "seconds": 1096
+      },
+      {
+        "title": "The Home Under the Ground",
+        "seconds": 929
+      },
+      {
+        "title": "The Mermaid's Lagoon",
+        "seconds": 1676
+      },
+      {
+        "title": "The Never Bird",
+        "seconds": 454
+      },
+      {
+        "title": "The Happy Home",
+        "seconds": 838
+      },
+      {
+        "title": "Wendy's Story",
+        "seconds": 1015
+      },
+      {
+        "title": "The Children Are Carried Off",
+        "seconds": 683
+      },
+      {
+        "title": "Do You Believe in Fairies?",
+        "seconds": 1181
+      },
+      {
+        "title": "The Pirate Ship",
+        "seconds": 1003
+      },
+      {
+        "title": "Hook or Me This Time",
+        "seconds": 1383
+      },
+      {
+        "title": "The Return Home",
+        "seconds": 1221
+      },
+      {
+        "title": "When Wendy Grew Up",
+        "seconds": 1440
+      }
+    ]
   },
   {
     "id": "danny-meadow-mouse",
@@ -1396,7 +1705,105 @@
       "en": "Can a small, shy mouse escape a fox and an owl? A charming adventure about wit, fear and the courage of the smallest."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "Danny Meadow Mouse Is Worried",
+        "seconds": 225
+      },
+      {
+        "title": "Danny Meadow Mouse and His Short Tail",
+        "seconds": 215
+      },
+      {
+        "title": "Danny Meadow Mouse Plays Hide-and-Seek",
+        "seconds": 296
+      },
+      {
+        "title": "Old Granny Fox Tries for Danny Meadow Mouse",
+        "seconds": 229
+      },
+      {
+        "title": "What Happened on the Green Meadows",
+        "seconds": 264
+      },
+      {
+        "title": "Danny Meadow Mouse Remembers, Reddy Fox Forgets",
+        "seconds": 255
+      },
+      {
+        "title": "Old Granny Fox Tries a New Plan",
+        "seconds": 255
+      },
+      {
+        "title": "Brother North Wind Proves a Friend",
+        "seconds": 299
+      },
+      {
+        "title": "Danny Meadow Mouse Is Caught at Last",
+        "seconds": 265
+      },
+      {
+        "title": "A Strange Ride and How It Ended",
+        "seconds": 304
+      },
+      {
+        "title": "Peter Rabbit Gets a Fright",
+        "seconds": 241
+      },
+      {
+        "title": "The Old Briar-Patch Has a New Tenant",
+        "seconds": 275
+      },
+      {
+        "title": "Peter Rabbit Visits the Peach Orchard",
+        "seconds": 247
+      },
+      {
+        "title": "Farmer Brown Sets a Trap",
+        "seconds": 281
+      },
+      {
+        "title": "Peter Rabbit Is Caught in a Snare",
+        "seconds": 259
+      },
+      {
+        "title": "Peter Rabbit's Hard Journey",
+        "seconds": 304
+      },
+      {
+        "title": "Danny Meadow Mouse Becomes Worried",
+        "seconds": 298
+      },
+      {
+        "title": "Danny Meadow Mouse Returns a Kindness",
+        "seconds": 255
+      },
+      {
+        "title": "Peter Rabbit and Danny Meadow Mouse Live High",
+        "seconds": 259
+      },
+      {
+        "title": "Timid Danny Meadow Mouse",
+        "seconds": 322
+      },
+      {
+        "title": "An Exciting Day for Danny Meadow Mouse",
+        "seconds": 293
+      },
+      {
+        "title": "What Happened Next to Danny Meadow Mouse",
+        "seconds": 214
+      },
+      {
+        "title": "Reddy Fox Grows Curious",
+        "seconds": 280
+      },
+      {
+        "title": "Reddy Fox Loses His Temper",
+        "seconds": 308
+      }
+    ]
   },
   {
     "id": "tom-sawyer",
@@ -1413,7 +1820,153 @@
       "en": "What do you do when you see something you shouldn't in a graveyard at midnight? A classic adventure about a mischievous boy, a dangerous secret and a hidden treasure."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "Tom Plays, Fights, and Hides",
+        "seconds": 807
+      },
+      {
+        "title": "The Glorious Whitewasher",
+        "seconds": 699
+      },
+      {
+        "title": "Busy at War and Love",
+        "seconds": 774
+      },
+      {
+        "title": "Showing Off in Sunday School",
+        "seconds": 1204
+      },
+      {
+        "title": "The Pinchbug and His Prey",
+        "seconds": 677
+      },
+      {
+        "title": "Tom Meets Becky",
+        "seconds": 1224
+      },
+      {
+        "title": "Tick-Running and a Heartbreak",
+        "seconds": 645
+      },
+      {
+        "title": "A Pirate Bold to Be",
+        "seconds": 623
+      },
+      {
+        "title": "Tragedy in the Graveyard",
+        "seconds": 725
+      },
+      {
+        "title": "Dire Prophecy of the Howling Dog",
+        "seconds": 684
+      },
+      {
+        "title": "Conscience Racks Tom",
+        "seconds": 524
+      },
+      {
+        "title": "The Cat and the Painkiller",
+        "seconds": 603
+      },
+      {
+        "title": "The Pirate Crew Set Sail",
+        "seconds": 839
+      },
+      {
+        "title": "Happy Camp of the Freebooters",
+        "seconds": 715
+      },
+      {
+        "title": "Tom's Stealthy Visit Home",
+        "seconds": 557
+      },
+      {
+        "title": "First Pipes: I've Lost My Knife",
+        "seconds": 1065
+      },
+      {
+        "title": "Pirates at Their Own Funeral",
+        "seconds": 414
+      },
+      {
+        "title": "Tom Reveals His Dream Secret",
+        "seconds": 945
+      },
+      {
+        "title": "The Cruelty of \"I Didn't Think\"",
+        "seconds": 240
+      },
+      {
+        "title": "Tom Takes Becky's Punishment",
+        "seconds": 535
+      },
+      {
+        "title": "Eloquence and the Master's Gilded Dome",
+        "seconds": 835
+      },
+      {
+        "title": "Huck Finn Quotes Scriptures",
+        "seconds": 355
+      },
+      {
+        "title": "The Salvation of Muff Potter",
+        "seconds": 689
+      },
+      {
+        "title": "Splendid Days and Fearsome Nights",
+        "seconds": 154
+      },
+      {
+        "title": "Seeking the Buried Treasure",
+        "seconds": 705
+      },
+      {
+        "title": "Real Robbers Seize the Box of Gold",
+        "seconds": 908
+      },
+      {
+        "title": "Trembling on the Trail",
+        "seconds": 329
+      },
+      {
+        "title": "In the Lair of Injun Joe",
+        "seconds": 347
+      },
+      {
+        "title": "Huck Saves the Widow",
+        "seconds": 876
+      },
+      {
+        "title": "Tom and Becky in the Cave",
+        "seconds": 1008
+      },
+      {
+        "title": "Found and Lost Again",
+        "seconds": 1037
+      },
+      {
+        "title": "Turn Out, They're Found!",
+        "seconds": 337
+      },
+      {
+        "title": "The Fate of Injun Joe",
+        "seconds": 1081
+      },
+      {
+        "title": "Floods of Gold",
+        "seconds": 287
+      },
+      {
+        "title": "Respectable Huck Joins the Gang",
+        "seconds": 586
+      },
+      {
+        "title": "Conclusion",
+        "seconds": 51
+      }
+    ]
   },
   {
     "id": "call-of-the-wild",
@@ -1430,7 +1983,43 @@
       "en": "What wakes up in a house dog when he's taken to the frozen North? A powerful adventure about survival, loyalty and the wild instinct."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "Into the Primitive",
+        "seconds": 830,
+        "part": 1
+      },
+      {
+        "title": "The Man in the Red Sweater",
+        "seconds": 740,
+        "part": 2
+      },
+      {
+        "title": "The Law of Club and Fang",
+        "seconds": 1476
+      },
+      {
+        "title": "The Dominant Primordial Beast",
+        "seconds": 2265
+      },
+      {
+        "title": "Who Has Won to Mastership",
+        "seconds": 1361
+      },
+      {
+        "title": "The Toil of Trace and Trail",
+        "seconds": 2292
+      },
+      {
+        "title": "For the Love of a Man",
+        "seconds": 2093
+      },
+      {
+        "title": "The Sounding of the Call",
+        "seconds": 2675
+      }
+    ]
   },
   {
     "id": "the-canterville-ghost",
@@ -1447,7 +2036,37 @@
       "en": "What does a ghost do when no one is afraid of him? A delightful comedy about an English mansion, an American family and a phantom on the brink of despair."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "The Bloodstain in the Library",
+        "seconds": 644
+      },
+      {
+        "title": "The Ghost Meets His Match",
+        "seconds": 513
+      },
+      {
+        "title": "The Twins Declare War",
+        "seconds": 1003
+      },
+      {
+        "title": "A Ghost Grown Weary",
+        "seconds": 696
+      },
+      {
+        "title": "Virginia and the Ghost",
+        "seconds": 688
+      },
+      {
+        "title": "The Search for Virginia",
+        "seconds": 581
+      },
+      {
+        "title": "The Funeral of Sir Simon",
+        "seconds": 598
+      }
+    ]
   },
   {
     "id": "the-invisible-man",
@@ -1464,7 +2083,59 @@
       "en": "What would you do if no one could see you? An unsettling story about a brilliant scientist, a dangerous invention and the road from ambition to madness."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "The Strange Man's Arrival",
+        "seconds": 711,
+        "part": 1
+      },
+      {
+        "title": "Mr. Teddy Henfrey's First Impressions",
+        "seconds": 631,
+        "part": 2
+      },
+      {
+        "title": "The Thousand and One Bottles",
+        "seconds": 1465
+      },
+      {
+        "title": "The Burglary at the Vicarage",
+        "seconds": 1796
+      },
+      {
+        "title": "In Transit",
+        "seconds": 1534
+      },
+      {
+        "title": "The Invisible Man Loses His Temper",
+        "seconds": 1619
+      },
+      {
+        "title": "The Man Who Was Running",
+        "seconds": 1655
+      },
+      {
+        "title": "The Invisible Man Sleeps",
+        "seconds": 1186
+      },
+      {
+        "title": "At the House in Great Portland Street",
+        "seconds": 1893
+      },
+      {
+        "title": "In the Emporium",
+        "seconds": 2022
+      },
+      {
+        "title": "The Plan That Failed",
+        "seconds": 1319
+      },
+      {
+        "title": "The Siege of Kemp's House",
+        "seconds": 2060
+      }
+    ]
   },
   {
     "id": "jungle-book",
@@ -1481,7 +2152,59 @@
       "en": "What laws rule the jungle and those who live in it? Unforgettable tales about Mowgli and the tiger Shere Khan, a brave mongoose and a white seal."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "Mowgli's Brothers",
+        "seconds": 612,
+        "part": 1
+      },
+      {
+        "title": "The Council Rock",
+        "seconds": 608,
+        "part": 2
+      },
+      {
+        "title": "The Red Flower",
+        "seconds": 1614
+      },
+      {
+        "title": "Kaa's Hunting (part 1)",
+        "seconds": 1994
+      },
+      {
+        "title": "Kaa's Hunting (part 2)",
+        "seconds": 1671
+      },
+      {
+        "title": "Tiger! Tiger! (part 1)",
+        "seconds": 1483
+      },
+      {
+        "title": "Tiger! Tiger! (part 2)",
+        "seconds": 1126
+      },
+      {
+        "title": "The White Seal (part 1)",
+        "seconds": 1588
+      },
+      {
+        "title": "The White Seal (part 2)",
+        "seconds": 1227
+      },
+      {
+        "title": "Rikki-Tikki-Tavi",
+        "seconds": 2239
+      },
+      {
+        "title": "Toomai of the Elephants",
+        "seconds": 2871
+      },
+      {
+        "title": "Her Majesty's Servants",
+        "seconds": 2273
+      }
+    ]
   },
   {
     "id": "the-little-prince",
@@ -1498,7 +2221,117 @@
       "en": "What can a boy from another planet teach a pilot lost in the desert? An unforgettable story about friendship, a rose and what grown-ups forget."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "The Drawing No One Understood",
+        "seconds": 213
+      },
+      {
+        "title": "A Strange Meeting in the Desert",
+        "seconds": 293
+      },
+      {
+        "title": "The Little Prince's Home",
+        "seconds": 178
+      },
+      {
+        "title": "Asteroid B-612",
+        "seconds": 339
+      },
+      {
+        "title": "The Danger of the Baobabs",
+        "seconds": 321
+      },
+      {
+        "title": "The Beauty of Sunsets",
+        "seconds": 98
+      },
+      {
+        "title": "Flowers and Their Thorns",
+        "seconds": 333
+      },
+      {
+        "title": "The Birth of the Rose",
+        "seconds": 307
+      },
+      {
+        "title": "Farewell to the Rose",
+        "seconds": 181
+      },
+      {
+        "title": "The King Without Subjects",
+        "seconds": 515
+      },
+      {
+        "title": "The Vain Man",
+        "seconds": 135
+      },
+      {
+        "title": "The Man Who Drank to Forget",
+        "seconds": 75
+      },
+      {
+        "title": "The Businessman and the Stars",
+        "seconds": 361
+      },
+      {
+        "title": "The Faithful Lamplighter",
+        "seconds": 293
+      },
+      {
+        "title": "The Geographer",
+        "seconds": 358
+      },
+      {
+        "title": "The Planet Earth",
+        "seconds": 119
+      },
+      {
+        "title": "The Snake in the Desert",
+        "seconds": 232
+      },
+      {
+        "title": "The Lonely Desert Flower",
+        "seconds": 50
+      },
+      {
+        "title": "The Echo of the Mountains",
+        "seconds": 75
+      },
+      {
+        "title": "A Garden Full of Roses",
+        "seconds": 99
+      },
+      {
+        "title": "The Secret of the Fox",
+        "seconds": 543
+      },
+      {
+        "title": "The Railway Switchman",
+        "seconds": 112
+      },
+      {
+        "title": "The Merchant of Time-Saving Pills",
+        "seconds": 56
+      },
+      {
+        "title": "Searching for Water",
+        "seconds": 287
+      },
+      {
+        "title": "The Well in the Desert",
+        "seconds": 316
+      },
+      {
+        "title": "The Little Prince's Departure",
+        "seconds": 603
+      },
+      {
+        "title": "The Stars That Remember",
+        "seconds": 175
+      }
+    ]
   },
   {
     "id": "the-monkeys-paw",
@@ -1515,7 +2348,24 @@
       "en": "What would you ask for if you had three wishes? A chilling tale about a monkey's paw, an ordinary family and the terrible price of getting what you want."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "The Monkey's Paw",
+        "seconds": 654,
+        "part": 1
+      },
+      {
+        "title": "Two Hundred Pounds",
+        "seconds": 366,
+        "part": 2
+      },
+      {
+        "title": "The Knock at the Door",
+        "seconds": 493,
+        "part": 3
+      }
+    ]
   },
   {
     "id": "the-time-machine",
@@ -1532,7 +2382,77 @@
       "en": "What will the world be like eight hundred thousand years from now? An unsettling adventure about a future that seems perfect and what hides underground, far from the light."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "Introduction",
+        "seconds": 670
+      },
+      {
+        "title": "The Machine",
+        "seconds": 510
+      },
+      {
+        "title": "The Time Traveller Returns",
+        "seconds": 745
+      },
+      {
+        "title": "Time Travelling",
+        "seconds": 787
+      },
+      {
+        "title": "In the Golden Age",
+        "seconds": 629
+      },
+      {
+        "title": "The Sunset of Mankind",
+        "seconds": 864
+      },
+      {
+        "title": "A Sudden Shock",
+        "seconds": 864
+      },
+      {
+        "title": "Explanation",
+        "seconds": 1550
+      },
+      {
+        "title": "The Morlocks",
+        "seconds": 769
+      },
+      {
+        "title": "When Night Came",
+        "seconds": 938
+      },
+      {
+        "title": "The Palace of Green Porcelain",
+        "seconds": 909
+      },
+      {
+        "title": "In the Darkness",
+        "seconds": 924
+      },
+      {
+        "title": "The Trap of the White Sphinx",
+        "seconds": 415
+      },
+      {
+        "title": "The Further Vision",
+        "seconds": 717
+      },
+      {
+        "title": "The Time Traveller's Return",
+        "seconds": 191
+      },
+      {
+        "title": "After the Story",
+        "seconds": 511
+      },
+      {
+        "title": "Epilogue",
+        "seconds": 114
+      }
+    ]
   },
   {
     "id": "velveteen-rabbit",
@@ -1549,7 +2469,24 @@
       "en": "How does a stuffed rabbit become Real? A tender story about a boy, his favorite toy and the power of loving someone for a long time."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "The Velveteen Rabbit",
+        "seconds": 647,
+        "part": 1
+      },
+      {
+        "title": "The Wild Rabbits",
+        "seconds": 566,
+        "part": 2
+      },
+      {
+        "title": "The Nursery Magic Fairy",
+        "seconds": 480,
+        "part": 3
+      }
+    ]
   },
   {
     "id": "wizard-of-oz",
@@ -1566,7 +2503,101 @@
       "en": "How do you get back home when a cyclone drops you in a magical land? A classic adventure about friendship, courage and a wizard who keeps a secret."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "The Cyclone",
+        "seconds": 436
+      },
+      {
+        "title": "The Council with the Munchkins",
+        "seconds": 716
+      },
+      {
+        "title": "How Dorothy Saved the Scarecrow",
+        "seconds": 709
+      },
+      {
+        "title": "The Road Through the Forest",
+        "seconds": 518
+      },
+      {
+        "title": "The Rescue of the Tin Woodman",
+        "seconds": 716
+      },
+      {
+        "title": "The Cowardly Lion",
+        "seconds": 548
+      },
+      {
+        "title": "The Journey to the Great Oz",
+        "seconds": 668
+      },
+      {
+        "title": "The Deadly Poppy Field",
+        "seconds": 709
+      },
+      {
+        "title": "The Queen of the Field Mice",
+        "seconds": 517
+      },
+      {
+        "title": "The Guardian of the Gate",
+        "seconds": 727
+      },
+      {
+        "title": "The Wonderful City of Oz",
+        "seconds": 1332
+      },
+      {
+        "title": "The Search for the Wicked Witch",
+        "seconds": 1344
+      },
+      {
+        "title": "The Rescue",
+        "seconds": 422
+      },
+      {
+        "title": "The Winged Monkeys",
+        "seconds": 671
+      },
+      {
+        "title": "The Discovery of Oz, the Terrible",
+        "seconds": 994
+      },
+      {
+        "title": "The Magic Art of the Great Humbug",
+        "seconds": 345
+      },
+      {
+        "title": "How the Balloon Was Launched",
+        "seconds": 411
+      },
+      {
+        "title": "Away to the South",
+        "seconds": 425
+      },
+      {
+        "title": "Attacked by the Fighting Trees",
+        "seconds": 369
+      },
+      {
+        "title": "The Dainty China Country",
+        "seconds": 561
+      },
+      {
+        "title": "The Lion Becomes the King of Beasts",
+        "seconds": 350
+      },
+      {
+        "title": "The Country of the Quadlings",
+        "seconds": 353
+      },
+      {
+        "title": "Glinda The Good Witch Grants Dorothy's Wish",
+        "seconds": 521
+      }
+    ]
   },
   {
     "id": "white-fang",
@@ -1583,7 +2614,109 @@
       "en": "Can an animal taught only to hate learn to trust? A moving story about a wolf, the snows of Canada and the power of kindness."
     },
     "freeFull": false,
-    "order": null
+    "order": null,
+    "chapterList": [
+      {
+        "title": "Part 1, Ch 1 - The Trail of the Meat",
+        "seconds": 1019
+      },
+      {
+        "title": "Part 1, Ch 2 - The She-Wolf",
+        "seconds": 1285
+      },
+      {
+        "title": "Part 1, Ch 3 - The Hunger Cry",
+        "seconds": 1402
+      },
+      {
+        "title": "Part 2, Ch 1 - The Battle of the Fangs",
+        "seconds": 1309
+      },
+      {
+        "title": "Part 2, Ch 2 - The Lair",
+        "seconds": 1101
+      },
+      {
+        "title": "Part 2, Ch 3 - The Grey Cub",
+        "seconds": 706
+      },
+      {
+        "title": "Part 2, Ch 4 - The Wall of the World",
+        "seconds": 1431
+      },
+      {
+        "title": "Part 2, Ch 5 - The Law of Meat",
+        "seconds": 744
+      },
+      {
+        "title": "Part 3, Ch 1 - The Makers of Fire",
+        "seconds": 1499
+      },
+      {
+        "title": "Part 3, Ch 2 - The Bondage",
+        "seconds": 1160
+      },
+      {
+        "title": "Part 3, Ch 3 - The Outcast",
+        "seconds": 622
+      },
+      {
+        "title": "Part 3, Ch 4 - The Trail of the Gods",
+        "seconds": 692
+      },
+      {
+        "title": "Part 3, Ch 5 - The Covenant",
+        "seconds": 1150
+      },
+      {
+        "title": "Part 3, Ch 6 - The Famine",
+        "seconds": 1167
+      },
+      {
+        "title": "Part 4, Ch 1 - The Enemy of His Kind",
+        "seconds": 1283
+      },
+      {
+        "title": "Part 4, Ch 2 - The Mad God",
+        "seconds": 1146
+      },
+      {
+        "title": "Part 4, Ch 3 - The Reign of Hate",
+        "seconds": 695
+      },
+      {
+        "title": "Part 4, Ch 4 - The Clinging Death",
+        "seconds": 1451
+      },
+      {
+        "title": "Part 4, Ch 5 - The Indomitable",
+        "seconds": 681
+      },
+      {
+        "title": "Part 4, Ch 6 - The Love-Master",
+        "seconds": 1894
+      },
+      {
+        "title": "Part 5, Ch 1 - The Long Trail",
+        "seconds": 659
+      },
+      {
+        "title": "Part 5, Ch 2 - The Southland",
+        "seconds": 861
+      },
+      {
+        "title": "Part 5, Ch 3 - The God's Domain",
+        "seconds": 1438
+      },
+      {
+        "title": "Part 5, Ch 4 - The Call of Kind",
+        "seconds": 835
+      },
+      {
+        "title": "Part 5, Ch 5 - The Sleeping Wolf",
+        "seconds": 1126
+      }
+    ]
   },
   {
     "id": "spain-sagrada",

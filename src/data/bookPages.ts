@@ -1,5 +1,6 @@
 // ─── Book pages: one page per book, at /biblioteca/<slug>/ and /en/library/<slug>/
-// So a search for a book (or an AI asked about it) finds Owloud. Each page
+// So a search for a book (or an AI asked about it) finds Owloud. There's one
+// for every adaptation and every complete classic. Each page
 // plays the opening of chapter 1 with its karaoke text, lists the chapters and
 // answers the usual questions. What a page adds to its library.json entry
 // lives here; the chapters come from library.json (the `chapters` table), the
@@ -35,6 +36,7 @@ interface PageInfo {
   // the original's year, or its era when it has none (the Odyssey)
   published: number | Record<Lang, string>;
   work: Record<Lang, string>; // what the original is: "la novela", "novel"
+  translated?: boolean; // a classic read in an English translation (Le Petit Prince)
   demoEnd: Record<Lang, string>; // the question when the clip ends
 }
 
@@ -325,36 +327,253 @@ const pages: Record<string, PageInfo> = {
       en: "Who is Jean Valjean?",
     },
   },
+
+  // ─── The complete classics, by level ───
+  // ─── B1 ───
+  "alice-wonderland": {
+    slug: "alice-in-wonderland-b1",
+    nameEs: "Alicia en el país de las maravillas",
+    published: 1865,
+    work: { es: "la novela", en: "novel" },
+    demoEnd: {
+      es: "¿Seguirá Alicia al conejo blanco?",
+      en: "Will Alice follow the white rabbit?",
+    },
+  },
+  "wizard-of-oz": {
+    slug: "the-wonderful-wizard-of-oz-b1",
+    nameEs: "El maravilloso mago de Oz",
+    published: 1900,
+    work: { es: "la novela", en: "novel" },
+    demoEnd: {
+      es: "¿Qué le pasará a esta casita cuando llegue el ciclón?",
+      en: "What will happen to this little house when the cyclone comes?",
+    },
+  },
+  "danny-meadow-mouse": {
+    slug: "the-adventures-of-danny-meadow-mouse-b1",
+    published: 1915,
+    work: { es: "el libro infantil", en: "children's book" },
+    demoEnd: {
+      es: "¿Qué preocupa tanto a Danny?",
+      en: "What is Danny so worried about?",
+    },
+  },
+  "old-mother-west-wind": {
+    slug: "old-mother-west-wind-b1",
+    published: 1910,
+    work: { es: "el libro de cuentos", en: "story collection" },
+    demoEnd: {
+      es: "¿Qué sale de la bolsa?",
+      en: "What comes out of the bag?",
+    },
+  },
+  "the-little-prince": {
+    slug: "the-little-prince-b1",
+    nameEs: "El principito",
+    original: "Le Petit Prince",
+    published: 1943,
+    work: { es: "la novela corta", en: "novella" },
+    translated: true,
+    demoEnd: {
+      es: "¿Qué dibujó, y qué vieron los adultos?",
+      en: "What did he draw, and what did the grown-ups see?",
+    },
+  },
+  "velveteen-rabbit": {
+    slug: "the-velveteen-rabbit-b1",
+    nameEs: "El conejo de terciopelo",
+    published: 1922,
+    work: { es: "el cuento", en: "story" },
+    demoEnd: {
+      es: "¿Cómo puede un juguete volverse real?",
+      en: "How can a toy become real?",
+    },
+  },
+  // ─── B2 ───
+  "the-time-machine": {
+    slug: "the-time-machine-b2",
+    nameEs: "La máquina del tiempo",
+    published: 1895,
+    work: { es: "la novela corta", en: "novella" },
+    demoEnd: {
+      es: "¿Qué idea tan extraña les va a explicar?",
+      en: "What strange idea is he about to explain?",
+    },
+  },
+  "christmas-carol": {
+    slug: "a-christmas-carol-b2",
+    nameEs: "Cuento de Navidad",
+    published: 1843,
+    work: { es: "la novela corta", en: "novella" },
+    demoEnd: {
+      es: "Si Marley está muerto, ¿por qué el narrador insiste tanto?",
+      en: "If Marley is dead, why does the narrator keep saying so?",
+    },
+  },
+  "the-invisible-man": {
+    slug: "the-invisible-man-b2",
+    nameEs: "El hombre invisible",
+    published: 1897,
+    work: { es: "la novela", en: "novel" },
+    demoEnd: {
+      es: "¿Quién es este extraño que esconde la cara?",
+      en: "Who is this stranger who hides his face?",
+    },
+  },
+  "peter-pan": {
+    slug: "peter-pan-b2",
+    original: "Peter and Wendy",
+    published: 1911,
+    work: { es: "la novela", en: "novel" },
+    demoEnd: {
+      es: "¿Y el único niño que nunca crece?",
+      en: "And the one child who never grows up?",
+    },
+  },
+  "the-monkeys-paw": {
+    slug: "the-monkeys-paw-b2",
+    nameEs: "La pata de mono",
+    published: 1902,
+    work: { es: "el cuento", en: "short story" },
+    demoEnd: {
+      es: "¿Qué tiene que ver una pata de mono con esta familia?",
+      en: "What does a monkey's paw have to do with this family?",
+    },
+  },
+  "jungle-book": {
+    slug: "the-jungle-book-b2",
+    nameEs: "El libro de la selva",
+    published: 1894,
+    work: { es: "el libro de cuentos", en: "story collection" },
+    demoEnd: {
+      es: "¿Qué encontrarán los lobos esta noche en la selva?",
+      en: "What will the wolves find in the jungle tonight?",
+    },
+  },
+  "aesop-fables": {
+    slug: "aesops-fables-b2",
+    nameEs: "Fábulas de Esopo",
+    authorEs: "Esopo",
+    published: { es: "siglo VI a. C.", en: "6th century BC" },
+    work: { es: "las fábulas", en: "fables" },
+    translated: true,
+    demoEnd: {
+      es: "¿Le gustará al ratón de ciudad la vida del campo?",
+      en: "Will the town mouse like life in the country?",
+    },
+  },
+  // ─── C1 ───
+  "the-canterville-ghost": {
+    slug: "the-canterville-ghost-c1",
+    nameEs: "El fantasma de Canterville",
+    published: 1887,
+    work: { es: "la novela corta", en: "novella" },
+    demoEnd: {
+      es: "¿Por qué nadie quiere vivir en esa casa?",
+      en: "Why won't anyone live in that house?",
+    },
+  },
+  "from-the-heart": {
+    slug: "out-from-the-heart-c1",
+    published: 1904,
+    work: { es: "el libro", en: "book" },
+    demoEnd: {
+      es: "¿Cómo cambian tus pensamientos tu vida?",
+      en: "How do your thoughts shape your life?",
+    },
+  },
+  "tom-sawyer": {
+    slug: "the-adventures-of-tom-sawyer-c1",
+    nameEs: "Las aventuras de Tom Sawyer",
+    published: 1876,
+    work: { es: "la novela", en: "novel" },
+    demoEnd: {
+      es: "¿Dónde se esconde Tom?",
+      en: "Where is Tom hiding?",
+    },
+  },
+  "white-fang": {
+    slug: "white-fang-c1",
+    nameEs: "Colmillo Blanco",
+    published: 1906,
+    work: { es: "la novela", en: "novel" },
+    demoEnd: {
+      es: "¿Qué espera a quien cruce esta tierra helada?",
+      en: "What waits for anyone who crosses this frozen land?",
+    },
+  },
+  "call-of-the-wild": {
+    slug: "the-call-of-the-wild-c1",
+    nameEs: "El llamado de la selva",
+    published: 1903,
+    work: { es: "la novela", en: "novel" },
+    demoEnd: {
+      es: "¿Qué tiene que ver el oro con un perro como Buck?",
+      en: "What does gold have to do with a dog like Buck?",
+    },
+  },
 };
+
+// A row of the chapter list. A long chapter is split into parts, each on
+// its own row under the chapter's number, as in the app: 1 · Part 1, 1 · Part 2
+export interface ChapterRow {
+  number: number;
+  part?: number;
+  title: string;
+  seconds: number;
+}
 
 export interface BookPage extends PageInfo {
   item: LibraryItem;
-  hasFullBook: boolean; // the complete original is in the library too (B2)
-  chapters: { title: string; seconds: number }[];
+  // The same book's other version in the library, if any: an adaptation's
+  // complete original, or the adaptation of a complete classic
+  pair?: LibraryItem;
+  chapters: ChapterRow[];
+  chapterCount: number; // chapters, not rows: a split one counts once
+  splitFirst: number; // the parts chapter 1 comes in, 0 when it's whole
   demo: Demo;
-  related: string[]; // library ids, same level
+  related: string[]; // library ids, same level and kind
 }
 
-// The 4 adaptations that come after it at its level, in the library's order,
-// starting over at the end, so each page links to different books
+// The 4 books of its kind that come after it at its level, in the library's
+// order, starting over at the end, so each page links to different books
 const relatedTo = (item: LibraryItem) => {
   const shelf = libraryItems
-    .filter((i) => i.kind === "adaptation" && i.level === item.level)
+    .filter((i) => i.kind === item.kind && i.level === item.level)
     .toSorted((a, b) => (a.order ?? 0) - (b.order ?? 0));
   const at = shelf.findIndex((i) => i.id === item.id);
   const count = Math.min(4, shelf.length - 1);
   return Array.from({ length: count }, (_, n) => shelf[(at + n + 1) % shelf.length].id);
 };
 
+const pairOf = (item: LibraryItem) =>
+  item.kind === "adaptation"
+    ? libraryItems.find((i) => i.id === item.fullBookId)
+    : libraryItems.find((i) => i.fullBookId === item.id);
+
+// Numbers the rows as the app does: a part after the first keeps its
+// chapter's number
+const numbered = (list: NonNullable<LibraryItem["chapterList"]>): ChapterRow[] => {
+  let laterParts = 0;
+  return list.map((row, i) => {
+    if ((row.part ?? 1) > 1) laterParts += 1;
+    return { ...row, number: i + 1 - laterParts };
+  });
+};
+
 export const bookPages: BookPage[] = Object.entries(pages).map(([id, info]) => {
   const item = libraryItem(id);
   const demo = demos[id];
   if (!demo) throw new Error(`No clip for ${id}: add it to scripts/build-demo.mjs`);
+  const chapters = numbered(item.chapterList ?? []);
   return {
     ...info,
     item,
-    hasFullBook: item.fullBook ?? false,
-    chapters: item.chapterList ?? [],
+    pair: pairOf(item),
+    chapters,
+    chapterCount: chapters.filter((c) => (c.part ?? 1) === 1).length,
+    splitFirst: chapters.filter((c) => c.number === 1 && c.part).length,
     demo,
     related: relatedTo(item),
   };
@@ -373,3 +592,17 @@ export const bookPagePath = (id: string, lang: Lang) => {
 // "5 min" (a chapter) or "25 min" (the book); same rounding as the library
 export const minutes = (seconds: number) =>
   `${Math.max(1, Math.round(seconds / 60))} min`;
+
+// A book of an hour and a half or more, to the nearest half hour: [2, true]
+// is 2½ hours. Shorter ones are undefined, and go in minutes ("78 min").
+export const hours = (seconds: number): [number, boolean] | undefined => {
+  if (seconds < 90 * 60) return undefined;
+  const halves = Math.round(seconds / 1800);
+  return [Math.floor(halves / 2), halves % 2 === 1];
+};
+
+// The book's length for its stats: "45 min" or "2½ h"
+export const bookLength = (seconds: number) => {
+  const h = hours(seconds);
+  return h ? `${h[0]}${h[1] ? "½" : ""} h` : minutes(seconds);
+};

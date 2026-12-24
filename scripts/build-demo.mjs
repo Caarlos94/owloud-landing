@@ -81,6 +81,43 @@ const CLIPS = [
   { chapter: "don-quixote-b1-ch1", seconds: 34.7, out: "demos/don-quixote-b1.json" },
   // "His name was Jean Valjean."
   { chapter: "les-miserables-b1-ch1", seconds: 40.3, out: "demos/les-miserables-b1.json" },
+  // ─── The complete classics ───
+  // "…when suddenly a white rabbit with pink eyes ran close by her."
+  { chapter: "alice-wonderland-ch1", seconds: 46, out: "demos/alice-wonderland.json" },
+  // "…and Dorothy a little bed in another corner."
+  { chapter: "wizard-of-oz-ch1", seconds: 41.8, out: "demos/wizard-of-oz.json" },
+  // "The fact is, Danny Meadow Mouse was worried."
+  { chapter: "danny-meadow-mouse-ch1", seconds: 53.1, out: "demos/danny-meadow-mouse.json" },
+  // "…opened her bag, turned it upside down and shook it."
+  { chapter: "old-mother-west-wind-ch1", seconds: 44.9, out: "demos/old-mother-west-wind.json" },
+  // "My drawing number one."
+  { chapter: "the-little-prince-ch1", seconds: 50.5, out: "demos/the-little-prince.json" },
+  // "…with a sprig of holly between his paws, the effect was charming."
+  { chapter: "velveteen-rabbit-ch1", seconds: 45.5, out: "demos/velveteen-rabbit.json" },
+  // "…when thought runs gracefully free of the trammels of precision."
+  { chapter: "the-time-machine-ch1", seconds: 43.9, out: "demos/the-time-machine.json" },
+  // "…Marley was as dead as a door-nail."
+  { chapter: "christmas-carol-ch1", seconds: 51.2, out: "demos/christmas-carol.json" },
+  // "He staggered into the coach and horses, more dead than alive…"
+  { chapter: "the-invisible-man-ch1", seconds: 48.2, out: "demos/the-invisible-man.json" },
+  // "Two is the beginning of the end."
+  { chapter: "peter-pan-ch1", seconds: 52.2, out: "demos/peter-pan.json" },
+  // "Check!"
+  { chapter: "the-monkeys-paw-ch1", seconds: 50.4, out: "demos/the-monkeys-paw.json" },
+  // "…when Father Wolf woke up from his day's rest…"
+  { chapter: "jungle-book-ch1", seconds: 46.1, out: "demos/jungle-book.json" },
+  // "A country mouse invited a town mouse… to partake of his country fare."
+  { chapter: "aesop-fables-ch1", seconds: 40.8, out: "demos/aesop-fables.json" },
+  // "“We have not cared to live in the place ourselves,” said Lord Canterville."
+  { chapter: "the-canterville-ghost-ch1", seconds: 38.7, out: "demos/the-canterville-ghost.json" },
+  // "…his deeds bear the fruitage of character and destiny."
+  { chapter: "from-the-heart-ch1", seconds: 40.9, out: "demos/from-the-heart.json" },
+  // "She could have seen through a pair of stove lids just as well."
+  { chapter: "tom-sawyer-ch1", seconds: 34.7, out: "demos/tom-sawyer.json" },
+  // "…so lone and cold that the spirit of it was not even that of sadness."
+  { chapter: "white-fang-ch1", seconds: 36.54, out: "demos/white-fang.json" },
+  // "Because men, groping in the arctic darkness, had found a yellow metal."
+  { chapter: "call-of-the-wild-ch1", seconds: 45, out: "demos/call-of-the-wild.json" },
 ];
 // The languages the demo translates into (ListenDemo.astro's menu): the
 // app's released ones, so a language still being built stays out

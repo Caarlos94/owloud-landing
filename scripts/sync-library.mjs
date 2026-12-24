@@ -51,14 +51,19 @@ const items = rows.map((row) => ({
   freeFull: row.free_full ?? false,
   // Only adaptations have one: their order on the app's shelf, by popularity
   order: row.adaptation_order,
-  // An adaptation's page (data/bookPages.ts) lists its chapters and says
-  // whether the library also has the complete original
-  ...(row.adaptation_order !== null && {
+  // A book's page (data/bookPages.ts) lists its chapters, each part of a
+  // split one on its own row as in the app
+  ...(row.kind !== "story" && {
     chapterList: row.chapters
       .toSorted((a, b) => a.number - b.number || (a.part ?? 0) - (b.part ?? 0))
-      .map((c) => ({ title: c.title, seconds: c.duration_seconds ?? 0 })),
-    fullBook: row.full_book_id !== null,
+      .map((c) => ({
+        title: c.title,
+        seconds: c.duration_seconds ?? 0,
+        ...(c.part !== null && { part: c.part }),
+      })),
   }),
+  // and links an adaptation to its complete original, when the library has it
+  ...(row.adaptation_order !== null && { fullBookId: row.full_book_id }),
 }));
 
 // A stable order, so a sync with no catalog changes leaves the file untouched
