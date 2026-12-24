@@ -1,0 +1,109 @@
+---
+// ─── A book's page, shared by src/pages/biblioteca/[slug].astro (Spanish)
+// and src/pages/en/library/[slug].astro (English) ───
+// A short centered hero with the facts, and right under it the real opening
+// of chapter 1 playing with its karaoke text; then the chapters, the usual
+// questions and more books at the level. The books are listed in
+// data/bookPages.ts; the copy lives in i18n/book.ts.
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import StoreButtons from "./StoreButtons.astro";
+import ClosingCta from "./ClosingCta.astro";
+import ListenDemo from "./ListenDemo.astro";
+import BookCrumbs from "./book/BookCrumbs.astro";
+import BookChapters from "./book/BookChapters.astro";
+import BookFaq from "./book/BookFaq.astro";
+import BookRelated from "./book/BookRelated.astro";
+import BookSchema from "./book/BookSchema.astro";
+import { bookPagePath, minutes, type BookPage } from "../data/bookPages";
+import { book as copy } from "../i18n/book";
+import type { Lang } from "../i18n/ui";
+
+interface Props {
+  lang: Lang;
+  book: BookPage;
+}
+
+const { lang, book } = Astro.props;
+const { item } = book;
+const t = copy[lang];
+const alternates = {
+  es: bookPagePath(item.id, "es")!,
+  en: bookPagePath(item.id, "en")!,
+};
+const stats = [
+  { value: item.level, label: t.statLevel(item.level) },
+  { value: String(book.chapters.length), label: t.statChapters },
+  { value: minutes(item.seconds), label: t.statTotal },
+  { value: t.statFree, label: t.statFreeLabel },
+];
+// The clip's length, to the nearest 5 seconds: "The first 35 seconds"
+const clipSeconds = Math.round(book.demo.seconds / 5) * 5;
+---
+
+<Base
+  lang={lang}
+  title={t.metaTitle(book)}
+  description={t.metaDescription(book)}
+  alternates={alternates}
+  image={item.hero}
+>
+  <BookSchema lang={lang} book={book} path={alternates[lang]} />
+  <main class="overflow-x-hidden">
+    <!-- ─── Hero ─── -->
+    <section class="mx-auto max-w-6xl px-6 pt-32 text-center lg:pt-40">
+      <BookCrumbs lang={lang} title={item.title} class="flex justify-center" />
+      <Image
+        src={item.cover}
+        alt={t.coverAlt(item.title)}
+        widths={[150, 300]}
+        sizes="150px"
+        width={300}
+        height={450}
+        loading="eager"
+        class="mx-auto mt-8 aspect-[2/3] w-[150px] -rotate-2 rounded-xl bg-green-light object-cover shadow-[0_22px_36px_-16px_rgba(6,60,49,0.6)]"
+      />
+      <h1
+        class="mx-auto mt-8 max-w-4xl text-[clamp(38px,5.4vw,64px)] font-black leading-[1.04] tracking-[-0.03em] text-green-dark"
+      >
+        <span lang="en">{item.title}</span>
+        <span class="block text-green-primary">{t.heroAccent}</span>
+      </h1>
+      <p class="mt-3 text-[17px] font-semibold">{t.byline(book)}</p>
+      <p
+        class="mx-auto mt-5 max-w-2xl text-[18px] font-semibold leading-[1.45] text-green-dark md:text-[20px]"
+      >
+        {item.summary[lang]}
+      </p>
+      <div class="card-sticker mx-auto mt-10 max-w-3xl overflow-hidden">
+        <dl class="grid grid-cols-2 gap-px bg-green-dark/15 md:grid-cols-4">
+          {
+            stats.map((stat) => (
+              <div class="flex flex-col-reverse bg-white px-4 py-5">
+                <dt class="text-[14px] font-bold">{stat.label}</dt>
+                <dd class="text-[30px] font-black leading-tight text-green-dark">
+                  {stat.value}
+                </dd>
+              </div>
+            ))
+          }
+        </dl>
+      </div>
+      <StoreButtons lang={lang} class="mt-8 justify-center" />
+    </section>
+
+    <!-- ─── Listen: the opening of chapter 1 ─── -->
+    <ListenDemo
+      lang={lang}
+      data={book.demo}
+      title={t.demoTitle}
+      text={t.demoText(clipSeconds)}
+      endTitle={book.demoEnd[lang]}
+    />
+
+    <BookChapters lang={lang} book={book} class="pb-16" />
+    <BookFaq lang={lang} book={book} class="pb-16" />
+    <BookRelated lang={lang} book={book} class="pb-20" />
+    <ClosingCta lang={lang} title={t.ctaTitle} text={t.ctaText} />
+  </main>
+</Base>

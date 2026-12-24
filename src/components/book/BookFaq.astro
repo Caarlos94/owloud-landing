@@ -1,22 +1,26 @@
 ---
 // A book page's questions, open by default so they read as plain text to
 // search engines and AIs (the same answers go into the FAQPage data).
-import { bookFaq, type BookPage } from "../../data/bookPages";
+import type { BookPage } from "../../data/bookPages";
+import { book as copy } from "../../i18n/book";
+import type { Lang } from "../../i18n/ui";
 
 interface Props {
+  lang: Lang;
   book: BookPage;
   class?: string;
 }
 
-const { book, class: className } = Astro.props;
-const faq = bookFaq(book);
+const { lang, book, class: className } = Astro.props;
+const t = copy[lang];
+const faq = t.faq(book);
 ---
 
 <section class:list={["mx-auto max-w-3xl px-6", className]}>
   <h2
     class="text-[clamp(26px,3.4vw,34px)] font-extrabold leading-tight text-green-dark"
   >
-    Preguntas frecuentes
+    {t.faqTitle}
   </h2>
   <div class="mt-6 space-y-3">
     {

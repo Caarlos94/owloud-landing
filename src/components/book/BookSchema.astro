@@ -1,15 +1,19 @@
 ---
 // A book page's structured data: the audiobook, its FAQ and the breadcrumb.
-import { bookFaq, type BookPage } from "../../data/bookPages";
-import { organization } from "../../i18n/ui";
+import type { BookPage } from "../../data/bookPages";
+import { book as copy } from "../../i18n/book";
+import { library } from "../../i18n/library";
+import { homePath, libraryPath, organization, type Lang } from "../../i18n/ui";
 
 interface Props {
+  lang: Lang;
   book: BookPage;
   path: string;
 }
 
-const { book, path } = Astro.props;
+const { lang, book, path } = Astro.props;
 const { item } = book;
+const t = library[lang];
 const url = new URL(path, Astro.site).href;
 
 const schema = [
@@ -17,14 +21,15 @@ const schema = [
     "@context": "https://schema.org",
     "@type": "Audiobook",
     name: item.title,
-    alternateName: book.nameEs,
+    // Its Spanish title, for the Spanish page
+    ...(lang === "es" && { alternateName: book.nameEs }),
     url,
     image: item.cover,
     inLanguage: "en",
     author: { "@type": "Person", name: item.author },
     educationalLevel: item.level,
     duration: `PT${Math.round(item.seconds / 60)}M`,
-    description: item.summary.es,
+    description: item.summary[lang],
     publisher: { "@id": organization["@id"] },
     // The adaptation's source: the original book
     isBasedOn: {
@@ -37,7 +42,7 @@ const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: bookFaq(book).map(({ q, a }) => ({
+    mainEntity: copy[lang].faq(book).map(({ q, a }) => ({
       "@type": "Question",
       name: q,
       acceptedAnswer: { "@type": "Answer", text: a },
@@ -47,8 +52,8 @@ const schema = [
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      ["Inicio", "/"],
-      ["Biblioteca", "/biblioteca/"],
+      [t.breadcrumbHome, homePath[lang]],
+      [t.breadcrumb, libraryPath[lang]],
       [item.title, path],
     ].map(([name, p], i) => ({
       "@type": "ListItem",

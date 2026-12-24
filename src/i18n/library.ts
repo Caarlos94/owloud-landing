@@ -67,8 +67,8 @@ const es = {
   // ─── Detail dialog ───
   close: "Cerrar",
   listenTitle: "Escúchalo en Owloud",
-  // The detail card's link to a book's own page (Spanish only for now)
-  bookPageLink: "Escucha cómo empieza y ve sus capítulos",
+  // The detail card's link to a book's own page
+  bookPageLink: (title: string) => `Descubre más sobre ${title}`,
   freeFullNote: "Gratis de principio a fin.",
   storyNote: "Cada semana hay 6 historias gratis.",
 
@@ -136,7 +136,7 @@ const en: typeof es = {
 
   close: "Close",
   listenTitle: "Listen on Owloud",
-  bookPageLink: "Hear how it begins and see its chapters",
+  bookPageLink: (title) => `Discover more about ${title}`,
   freeFullNote: "Free from start to finish.",
   storyNote: "6 stories are free every week.",
 

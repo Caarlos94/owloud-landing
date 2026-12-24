@@ -1,0 +1,16 @@
+---
+// A book's page in English, /en/library/<slug>/ (components/BookDetail.astro).
+// The Spanish one at /biblioteca/<slug>/ is the main version.
+import BookDetail from "../../../components/BookDetail.astro";
+import { bookPages, type BookPage } from "../../../data/bookPages";
+
+export function getStaticPaths() {
+  return bookPages.map((book) => ({ params: { slug: book.slug }, props: { book } }));
+}
+
+interface Props {
+  book: BookPage;
+}
+---
+
+<BookDetail lang="en" book={Astro.props.book} />

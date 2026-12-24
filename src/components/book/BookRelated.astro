@@ -4,13 +4,17 @@
 import { Image } from "astro:assets";
 import { libraryItem } from "../../data/library";
 import { bookPagePath, type BookPage } from "../../data/bookPages";
+import { book as copy } from "../../i18n/book";
+import { libraryPath, type Lang } from "../../i18n/ui";
 
 interface Props {
+  lang: Lang;
   book: BookPage;
   class?: string;
 }
 
-const { book, class: className } = Astro.props;
+const { lang, book, class: className } = Astro.props;
+const t = copy[lang];
 const items = book.related.map(libraryItem);
 ---
 
@@ -19,17 +23,17 @@ const items = book.related.map(libraryItem);
     <h2
       class="text-[clamp(26px,3.4vw,34px)] font-extrabold leading-tight text-green-dark"
     >
-      Más clásicos de nivel {book.item.level}
+      {t.relatedTitle(book.item.level)}
     </h2>
-    <a href="/biblioteca/" class="text-[15px] font-bold text-green-ink hover:underline"
-      >Ver toda la biblioteca</a
+    <a href={libraryPath[lang]} class="text-[15px] font-bold text-green-ink hover:underline"
+      >{t.relatedAll}</a
     >
   </div>
   <ul class="mt-6 grid grid-cols-2 gap-x-5 gap-y-8 sm:grid-cols-4">
     {
       items.map((item) => (
         <li>
-          <a href={bookPagePath(item.id) ?? "/biblioteca/"} class="group block">
+          <a href={bookPagePath(item.id, lang) ?? libraryPath[lang]} class="group block">
             <span class="relative block">
               <Image
                 src={item.cover}
@@ -42,7 +46,7 @@ const items = book.related.map(libraryItem);
               />
               {item.freeFull && (
                 <span class="absolute right-2 top-2 rounded-full border-2 border-green-dark bg-amber px-2 py-0.5 text-[12px] font-black leading-none text-white">
-                  Gratis
+                  {t.free}
                 </span>
               )}
             </span>

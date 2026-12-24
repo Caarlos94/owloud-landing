@@ -3,14 +3,17 @@
 // or comes with Owloud Pro (a lock). Chapter 1 of every book is free; a
 // freeFull book is free throughout.
 import { minutes, type BookPage } from "../../data/bookPages";
+import { book as copy } from "../../i18n/book";
+import type { Lang } from "../../i18n/ui";
 
 interface Props {
+  lang: Lang;
   book: BookPage;
-  title?: string;
   class?: string;
 }
 
-const { book, title = "Los capítulos", class: className } = Astro.props;
+const { lang, book, class: className } = Astro.props;
+const t = copy[lang];
 const free = (i: number) => i === 0 || book.item.freeFull;
 ---
 
@@ -18,7 +21,7 @@ const free = (i: number) => i === 0 || book.item.freeFull;
   <h2
     class="text-[clamp(26px,3.4vw,34px)] font-extrabold leading-tight text-green-dark"
   >
-    {title}
+    {t.chaptersTitle}
   </h2>
   <ol class="card-sticker mt-6 divide-y-2 divide-green-dark/10 overflow-hidden">
     {
@@ -37,7 +40,7 @@ const free = (i: number) => i === 0 || book.item.freeFull;
           </span>
           {free(i) ? (
             <span class="rounded-full border-2 border-green-dark bg-amber px-2.5 py-0.5 text-[12px] font-black text-white">
-              Gratis
+              {t.free}
             </span>
           ) : (
             <span class="text-green-dark/60">
@@ -55,7 +58,7 @@ const free = (i: number) => i === 0 || book.item.freeFull;
                 <rect width="18" height="11" x="3" y="11" rx="2" />
                 <path d="M7 11V7a5 5 0 0 1 10 0v4" />
               </svg>
-              <span class="sr-only">Con Owloud Pro</span>
+              <span class="sr-only">{t.withPro}</span>
             </span>
           )}
         </li>
