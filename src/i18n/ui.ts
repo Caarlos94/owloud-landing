@@ -67,7 +67,7 @@ export const languageNames: Record<Lang, string> = {
 const es = {
   title: "Owloud — Aprende inglés con audiolibros",
   description:
-    "Escucha audiolibros en inglés con el texto sincronizado estilo karaoke, toca cualquier palabra para ver su traducción y domina tu vocabulario con tarjetas inteligentes.",
+    "Aprende inglés con audiolibros y cuentos de tu nivel: texto estilo karaoke, la traducción de cualquier palabra con un toque y tarjetas para repasar.",
   navHome: "Inicio",
   navFeatures: "Funciones",
   navAbout: "Nosotros",
